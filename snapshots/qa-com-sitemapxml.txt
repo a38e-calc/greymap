@@ -1153,7 +1153,6 @@ https://www.qa.com/course-catalogue/courses/dama-dmbok-data-governance-specialis
 https://www.qa.com/course-catalogue/courses/dama-dmbok-data-integration-interoperability-specialist-tpcdmp-dii/
 https://www.qa.com/course-catalogue/courses/dama-dmbok-data-management-fundamentals-tpcdmp-dmf/
 https://www.qa.com/course-catalogue/courses/dama-dmbok-data-modelling-specialist-tpcdmp-dmd/
-https://www.qa.com/course-catalogue/courses/dama-dmbok-data-quality-specialist-tpcdmp-dq/
 https://www.qa.com/course-catalogue/courses/dama-dmbok-data-warehousing-business-intelligence-specialist-tpcdmp-dwbis/
 https://www.qa.com/course-catalogue/courses/dama-dmbok-metadata-specialist-tpcdmp-md/
 https://www.qa.com/course-catalogue/courses/dama-dmbok-reference-and-master-data-management-specialist-tpcdmp-rmdm/
@@ -1197,7 +1196,6 @@ https://www.qa.com/course-catalogue/courses/delegate-work-with-ai-mab6008/
 https://www.qa.com/course-catalogue/courses/delivering-products-using-azure-devops-and-scrum-qadpads/
 https://www.qa.com/course-catalogue/courses/deploy-and-administer-linux-virtual-machines-on-azure-maz1007/
 https://www.qa.com/course-catalogue/courses/deploy-and-configure-azure-monitor-applied-skills-workshop-maz1004/
-https://www.qa.com/course-catalogue/courses/deploy-and-manage-azure-arc-enabled-servers-applied-skills-workshop-maz1010/
 https://www.qa.com/course-catalogue/courses/deploy-cloud-native-apps-using-azure-container-apps-applied-skills-workshop-maz2003/
 https://www.qa.com/course-catalogue/courses/design-and-build-integrated-ai-agent-solutions-in-copilot-studio-mab620/
 https://www.qa.com/course-catalogue/courses/design-and-implement-microsoft-azure-network-solutions-az-700-maz700/
@@ -1495,6 +1493,7 @@ https://www.qa.com/course-catalogue/courses/introduction-to-the-junos-operating-
 https://www.qa.com/course-catalogue/courses/investigating-crypto-currencies-qacryptoi/
 https://www.qa.com/course-catalogue/courses/ip-security-foundation-for-engineers-tpipse/
 https://www.qa.com/course-catalogue/courses/isaca-cism-exam-prep-cismxprep/
+https://www.qa.com/course-catalogue/courses/isaca-cobit-7-foundation-cobit7f/
 https://www.qa.com/course-catalogue/courses/isaiec-62443-lead-implementer-qa62443li/
 https://www.qa.com/course-catalogue/courses/isc2-certified-cloud-security-professional-ccsp/
 https://www.qa.com/course-catalogue/courses/isc2-certified-in-cybersecurity-certcyb/
@@ -1772,16 +1771,15 @@ https://www.qa.com/course-catalogue/courses/oracle-database-performance-manageme
 https://www.qa.com/course-catalogue/courses/oracle-database-plsql-workshop-ocdbplsqlw/
 https://www.qa.com/course-catalogue/courses/organisational-transformation-masterclass-tplssmbbotm/
 https://www.qa.com/course-catalogue/courses/organising-work-and-time-mpdowt/
-https://www.qa.com/course-catalogue/courses/palo-alto-networks-cortex-xdr-investigation-and-response-edu-262-tppan-edu-262/
-https://www.qa.com/course-catalogue/courses/palo-alto-networks-cortex-xdr-security-operations-and-integration-tppan-cxdrsoi/
-https://www.qa.com/course-catalogue/courses/palo-alto-networks-cortex-xsiam-for-investigation-and-analysis-tppan-xsiam-ia/
-https://www.qa.com/course-catalogue/courses/palo-alto-networks-cortex-xsoar-engineering-security-automation-solutions-tppan-cxsoaresas/
+https://www.qa.com/course-catalogue/courses/palo-alto-networks-cortex-xdr-security-operations-and-integration-cxdr-tppan-cxdrsoi/
+https://www.qa.com/course-catalogue/courses/palo-alto-networks-cortex-xsiam-for-investigation-and-analysis-xsiam-ia-tppan-xsiam-ia/
+https://www.qa.com/course-catalogue/courses/palo-alto-networks-cortex-xsoar-engineering-security-automation-solutions-cxsoar-tppan-cxsoaresas/
 https://www.qa.com/course-catalogue/courses/palo-alto-networks-firewall-essentials-configuration-and-management-edu-210-tppan-edu-210/
 https://www.qa.com/course-catalogue/courses/palo-alto-networks-firewall-troubleshooting-edu-330-tppan-edu-330/
-https://www.qa.com/course-catalogue/courses/palo-alto-networks-panorama-centralized-network-security-administration-tppan-pcns-admin/
-https://www.qa.com/course-catalogue/courses/palo-alto-networks-panorama-ngfw-management-tppan-pngfwm/
-https://www.qa.com/course-catalogue/courses/palo-alto-networks-prisma-access-sse-configuration-and-deployment-tppan-passecd/
-https://www.qa.com/course-catalogue/courses/palo-alto-networks-prisma-sd-wan-design-and-operation-tppan-edu-238/
+https://www.qa.com/course-catalogue/courses/palo-alto-networks-panorama-centralized-network-security-administration-pcns-admin-tppan-pcns-admin/
+https://www.qa.com/course-catalogue/courses/palo-alto-networks-panorama-ngfw-management-pngfwm-tppan-pngfwm/
+https://www.qa.com/course-catalogue/courses/palo-alto-networks-prisma-access-sse-configuration-and-deployment-passecd-tppan-passecd/
+https://www.qa.com/course-catalogue/courses/palo-alto-networks-prisma-sd-wan-design-and-operation-edu-238-tppan-edu-238/
 https://www.qa.com/course-catalogue/courses/parallel-sysplex-concepts-facilities-tppsx1/
 https://www.qa.com/course-catalogue/courses/parallel-sysplex-operations-troubleshooting-recovery-tpmpor/
 https://www.qa.com/course-catalogue/courses/pathway-system-management-for-hpe-nonstop-systems-tpu4194s/
@@ -2031,7 +2029,6 @@ https://www.qa.com/course-catalogue/courses/time-series-and-forecasting-with-r-q
 https://www.qa.com/course-catalogue/courses/togaf-enterprise-architecture-foundation-and-practitioner-level-1-2-togafeac/
 https://www.qa.com/course-catalogue/courses/togaf-enterprise-architecture-foundation-level-1-togafeal1/
 https://www.qa.com/course-catalogue/courses/togaf-enterprise-architecture-practitioner-level-2-togafeal2/
-https://www.qa.com/course-catalogue/courses/total-bgp-for-engineers-tpbgp/
 https://www.qa.com/course-catalogue/courses/total-iptv-for-engineers-tpiptv/
 https://www.qa.com/course-catalogue/courses/total-smpte-2110-for-engineers-tpsmpte/
 https://www.qa.com/course-catalogue/courses/transform-business-workflows-with-generative-ai-ab-730t00-a-mab730/
