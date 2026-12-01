@@ -136,6 +136,7 @@ https://www.qa.com/apprenticeships/apprenticeships-for-employers/supporting-gove
 https://www.qa.com/apprenticeships/become-an-apprentice/
 https://www.qa.com/apprenticeships/become-an-apprentice/applying-for-an-apprenticeship/
 https://www.qa.com/apprenticeships/become-an-apprentice/apprentice-stories/
+https://www.qa.com/apprenticeships/become-an-apprentice/can-you-do-an-apprenticeship-if-you-have-a-degree/
 https://www.qa.com/apprenticeships/become-an-apprentice/careers-advice/
 https://www.qa.com/apprenticeships/become-an-apprentice/careers-advice/a-lateral-move-can-benefit-your-career/
 https://www.qa.com/apprenticeships/become-an-apprentice/careers-advice/apprenticeship-vs-university-which-route-is-right-for-you/
@@ -1484,8 +1485,6 @@ https://www.qa.com/course-catalogue/courses/introduction-to-ms-365-loop-qaloop/
 https://www.qa.com/course-catalogue/courses/introduction-to-networking-qaintnet/
 https://www.qa.com/course-catalogue/courses/introduction-to-red-hat-jboss-enterprise-application-platform-8-ad258ls-ad258ls/
 https://www.qa.com/course-catalogue/courses/introduction-to-risk-based-tprb/
-https://www.qa.com/course-catalogue/courses/introduction-to-sales-in-dynamics-365-mab6003/
-https://www.qa.com/course-catalogue/courses/introduction-to-service-in-dynamics-365-mab6004/
 https://www.qa.com/course-catalogue/courses/introduction-to-supply-chain-management-in-dynamics-365-mab6005/
 https://www.qa.com/course-catalogue/courses/introduction-to-test-automation-tpia/
 https://www.qa.com/course-catalogue/courses/introduction-to-test-engineering-tpie/
@@ -1884,6 +1883,7 @@ https://www.qa.com/course-catalogue/courses/red-hat-high-availability-clustering
 https://www.qa.com/course-catalogue/courses/red-hat-jboss-application-administration-ad248ls-ad248ls/
 https://www.qa.com/course-catalogue/courses/red-hat-jboss-application-administration-i-with-exam-classroom-training-ad249/
 https://www.qa.com/course-catalogue/courses/red-hat-openshift-administration-i-operating-a-production-cluster-do180ls-do180ls/
+https://www.qa.com/course-catalogue/courses/red-hat-openshift-administration-ii-configuring-a-production-cluster-classroom-training-do280/
 https://www.qa.com/course-catalogue/courses/red-hat-openshift-administration-ii-configuring-a-production-cluster-do280ls-do280ls/
 https://www.qa.com/course-catalogue/courses/red-hat-openshift-administration-ii-configuring-a-production-cluster-with-exam-classroom-training-do281/
 https://www.qa.com/course-catalogue/courses/red-hat-openshift-administration-iii-scaling-deployments-in-the-enterprise-do380ls-do380ls/
@@ -2194,6 +2194,7 @@ https://www.qa.com/course-catalogue/micro/turn-an-idea-into-a-functional-app-usi
 https://www.qa.com/course-catalogue/micro/why-people-push-back-on-change-and-what-to-do-about-it-qawppbc-m/
 https://www.qa.com/course-catalogue/platform-courses/
 https://www.qa.com/course-catalogue/products/
+https://www.qa.com/course-catalogue/products/ai-literacy-safe-and-compliant-ai-use-for-all-staff-qaailel/
 https://www.qa.com/course-catalogue/products/apm-project-fundamentals-qualification-pfq-elearning-qapfqel/
 https://www.qa.com/course-catalogue/products/apm-project-management-qualification-pmq-elearning-qapmqel/
 https://www.qa.com/course-catalogue/products/apm-project-risk-certificate-level-1-elearning-qaprcel/
@@ -2445,6 +2446,7 @@ https://www.qa.com/resources/blog/vibe-coding-and-the-ai-security-governance-gap
 https://www.qa.com/resources/blog/vr-vs-ar-vs-mr-what-s-the-difference/
 https://www.qa.com/resources/blog/we-must-create-opportunity-at-every-career-stage/
 https://www.qa.com/resources/blog/web-hosting-vs-cloud-hosting-whats-the-difference/
+https://www.qa.com/resources/blog/what-2026-taught-us-about-using-ai-well/
 https://www.qa.com/resources/blog/what-are-azure-blueprints/
 https://www.qa.com/resources/blog/what-are-iaas-paas-and-saas/
 https://www.qa.com/resources/blog/what-does-rachel-reeves-2026-budget-mean-for-skills/

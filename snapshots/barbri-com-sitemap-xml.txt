@@ -3539,6 +3539,7 @@ https://www.barbri.com/course/professional-development/cle/preventing-mitigating
 https://www.barbri.com/course/professional-development/cle/preventing-runaway-verdicts-in-highstakes-cases-by-making-it_2024-04-24
 https://www.barbri.com/course/professional-development/cle/preventing-runaway-verdicts-in-highstakes-cases-by-making-it_2026-04-22
 https://www.barbri.com/course/professional-development/cle/preventive-care-coverage-postbraidwood-implications-for-empl_2023-06-21
+https://www.barbri.com/course/professional-development/cle/price-escalation-clauses-in-construction-contracts-anticipat_2027-01-12
 https://www.barbri.com/course/professional-development/cle/price-escalation-clauses-in-construction-contracts-mitigatin_2023-07-25
 https://www.barbri.com/course/professional-development/cle/price-premium-damages-in-class-actions-establishing-whether_2023-06-22
 https://www.barbri.com/course/professional-development/cle/price-structuring-in-construction-contracts-advantages-and-p_2020-04-30
@@ -3714,6 +3715,7 @@ https://www.barbri.com/course/professional-development/cle/real-estate-private-e
 https://www.barbri.com/course/professional-development/cle/real-estate-provisions-of-the-2021-appropriations-act-emerge_2021-03-30
 https://www.barbri.com/course/professional-development/cle/real-estate-purchase-and-sale-contracts-in-2021-new-closing_2020-12-15
 https://www.barbri.com/course/professional-development/cle/real-estate-secondary-transactions-generating-liquidity-mana_2025-06-03
+https://www.barbri.com/course/professional-development/cle/real-estate-transactions-and-tax-deferral-tactics-1031s-bonu_2027-01-13
 https://www.barbri.com/course/professional-development/cle/real-property-sales-with-open-insurance-claim-avoiding-closi_2022-04-14
 https://www.barbri.com/course/professional-development/cle/real-property-transfers-for-elder-law-and-estate-planning-pu_2023-06-15
 https://www.barbri.com/course/professional-development/cle/real-property-transfers-in-estate-planning-tax-rules-transfe_2021-02-02
@@ -5426,6 +5428,7 @@ https://www.barbri.com/global-legal-qualifications
 https://www.barbri.com/global-qualifications/sqe-dual-qualification
 https://www.barbri.com/law-firms-organizations-programs
 https://www.barbri.com/law-firms-organizations/cle
+https://www.barbri.com/law-firms-organizations/cpe
 https://www.barbri.com/law-firms-organizations/custom-elearning-development
 https://www.barbri.com/law-firms-organizations/qualification-and-early-career-development
 https://www.barbri.com/law-firms-organizations/specialization-and-advanced-practice
@@ -5934,6 +5937,7 @@ https://www.barbri.com/resources/eight-influential-black-lawyers-and-their-endur
 https://www.barbri.com/resources/eight-smart-hacks-for-civil-procedure-outlines
 https://www.barbri.com/resources/elevating-legal-proficiency-aceds-and-strafford-unite-to-provide-a-new-standard-in-cle-webinars
 https://www.barbri.com/resources/employer-insights-sqe-webinar
+https://www.barbri.com/resources/employment-workers-comp-cle
 https://www.barbri.com/resources/empowering-success-the-role-of-senior-partners-in-mentorship-programs
 https://www.barbri.com/resources/empowering-the-next-generation-of-civil-rights-lawyers-barbri-partners-with-marshall-motley-scholars-program
 https://www.barbri.com/resources/enhancing-legal-expertise-allbrights-successful-partnership-with-barbri
@@ -5944,6 +5948,7 @@ https://www.barbri.com/resources/esg-how-dual-qualification-sets-you-apart
 https://www.barbri.com/resources/essay-self-assessment-a-key-to-bar-exam-success
 https://www.barbri.com/resources/essential-career-milestones-every-lawyer-should-plan-for
 https://www.barbri.com/resources/essential-law-school-casebooks-every-student-should-know
+https://www.barbri.com/resources/essential-negotiation-tips-for-new-attorneys
 https://www.barbri.com/resources/excelling-in-law-school-with-barbri
 https://www.barbri.com/resources/expert-interview-dennis-kennedy-and-the-generational-ai-education-mismatch
 https://www.barbri.com/resources/expert-interview-kayla-broom-and-the-role-of-professional-development-in-newer-lawyers-success

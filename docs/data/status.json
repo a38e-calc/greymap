@@ -1,11 +1,12 @@
 {
-  "last_checked": "2026-11-30",
-  "last_checked_at": "2026-11-30T19:40+00:00",
+  "last_checked": "2026-12-01",
+  "last_checked_at": "2026-12-01T20:41+00:00",
   "errors": [],
   "notices": [],
-  "pending": 1,
-  "pages_visited_last_run": 13,
+  "pending": 6,
+  "pages_visited_last_run": 29,
   "text_files": [
-    "2026-11.csv"
+    "2026-11.csv",
+    "2026-12.csv"
   ]
 }
