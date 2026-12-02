@@ -503,6 +503,7 @@ https://mmu.ac.uk/about-us/professional-services/finance-and-procurement
 https://mmu.ac.uk/about-us/professional-services/finance-and-procurement/employer-sponsor-funding
 https://mmu.ac.uk/about-us/professional-services/finance-and-procurement/ethical-investment
 https://mmu.ac.uk/about-us/professional-services/finance-and-procurement/financial-policies-and-documents
+https://mmu.ac.uk/about-us/professional-services/finance-and-procurement/financial-policies-and-documents/treasury-management-policy-statement
 https://mmu.ac.uk/about-us/professional-services/finance-and-procurement/financial-regulations
 https://mmu.ac.uk/about-us/professional-services/finance-and-procurement/financial-statement
 https://mmu.ac.uk/about-us/professional-services/finance-and-procurement/payment-card-industry-data-security-standards-pci-dss
@@ -1380,7 +1381,6 @@ https://mmu.ac.uk/drupal_dev/template-main-page/template-sub-page
 https://mmu.ac.uk/drupal_dev/test
 https://mmu.ac.uk/drupal_dev/test-degree-apprenticeship-clusters-page
 https://mmu.ac.uk/drupal_dev/think-manchester-met
-https://mmu.ac.uk/drupal_dev/tmps
 https://mmu.ac.uk/drupal_dev/utm-testing
 https://mmu.ac.uk/drupal_dev/visit-day/subpage
 https://mmu.ac.uk/drupal_dev/visitor-information-copy-tracy
@@ -3245,6 +3245,7 @@ https://mmu.ac.uk/individual-profile/moreen-litha-banda
 https://mmu.ac.uk/individual-profile/morgan-mcdermott
 https://mmu.ac.uk/individual-profile/mostafa-hussein
 https://mmu.ac.uk/individual-profile/mr-anton-roberts
+https://mmu.ac.uk/individual-profile/mr-joshua-ogbeni
 https://mmu.ac.uk/individual-profile/musab-vohra
 https://mmu.ac.uk/individual-profile/nadia-coggin
 https://mmu.ac.uk/individual-profile/nafisa-hassan

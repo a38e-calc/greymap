@@ -1596,6 +1596,7 @@ https://www.solent.ac.uk/media-hub/events/business-solutions-webinar-developing-
 https://www.solent.ac.uk/media-hub/events/careers-at-sea-on-campus-open-day
 https://www.solent.ac.uk/media-hub/events/careers-at-sea-on-campus-open-day-1
 https://www.solent.ac.uk/media-hub/events/careers-at-sea-on-campus-open-day-2
+https://www.solent.ac.uk/media-hub/events/careers-at-sea-on-campus-open-day-3
 https://www.solent.ac.uk/media-hub/events/careers-at-sea-virtual-open-day
 https://www.solent.ac.uk/media-hub/events/careers-in-maritime-on-campus-open-day-18
 https://www.solent.ac.uk/media-hub/events/celebrating-equality-and-wellbeing-at-solent
@@ -1633,6 +1634,7 @@ https://www.solent.ac.uk/media-hub/events/general-open-day
 https://www.solent.ac.uk/media-hub/events/general-open-day-1
 https://www.solent.ac.uk/media-hub/events/general-open-day-2
 https://www.solent.ac.uk/media-hub/events/general-open-day-3
+https://www.solent.ac.uk/media-hub/events/general-open-day-4
 https://www.solent.ac.uk/media-hub/events/get-into-the-groove-the-rhythmic-secrets-of-early-funk-an-online-music-taster-session
 https://www.solent.ac.uk/media-hub/events/get-ready-for-uni-all-about-southampton-and-solent-1
 https://www.solent.ac.uk/media-hub/events/get-ready-for-uni-all-about-student-finance
@@ -1861,6 +1863,7 @@ https://www.solent.ac.uk/media-hub/events/postgraduate-virtual-open-afternoon
 https://www.solent.ac.uk/media-hub/events/postgraduate-virtual-open-afternoon-1
 https://www.solent.ac.uk/media-hub/events/postgraduate-virtual-open-afternoon-2
 https://www.solent.ac.uk/media-hub/events/postgraduate-virtual-open-afternoon-3
+https://www.solent.ac.uk/media-hub/events/postgraduate-virtual-open-afternoon-4
 https://www.solent.ac.uk/media-hub/events/preview-screening-sexual-violence-resource
 https://www.solent.ac.uk/media-hub/events/psychology-taster-day
 https://www.solent.ac.uk/media-hub/events/psychology-taster-day-1
@@ -2018,6 +2021,7 @@ https://www.solent.ac.uk/media-hub/events/undergraduate-on-campus-open-day-43
 https://www.solent.ac.uk/media-hub/events/undergraduate-on-campus-open-day-44
 https://www.solent.ac.uk/media-hub/events/undergraduate-open-evening
 https://www.solent.ac.uk/media-hub/events/undergraduate-open-evening-1
+https://www.solent.ac.uk/media-hub/events/undergraduate-open-evening-2
 https://www.solent.ac.uk/media-hub/events/venturefest-south-2023-festival-of-innovation
 https://www.solent.ac.uk/media-hub/events/virtual-production-studio-cpd-session-for-teachers-and-careers-advisers
 https://www.solent.ac.uk/media-hub/events/virtual-production-studio-cpd-session-for-teachers-and-careers-advisers-copy

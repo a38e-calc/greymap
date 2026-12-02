@@ -1,10 +1,12 @@
 {
-  "last_checked": "2026-12-01",
-  "last_checked_at": "2026-12-01T20:41+00:00",
+  "last_checked": "2026-12-02",
+  "last_checked_at": "2026-12-02T20:38+00:00",
   "errors": [],
-  "notices": [],
-  "pending": 6,
-  "pages_visited_last_run": 29,
+  "notices": [
+    "kaplan.co.uk: 1778 new URLs in one run, so page text was not fetched (limit is 500). The URLs are still in new_urls.csv."
+  ],
+  "pending": 20,
+  "pages_visited_last_run": 17,
   "text_files": [
     "2026-11.csv",
     "2026-12.csv"

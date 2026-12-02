@@ -739,6 +739,7 @@ https://www.barbri.com/course/professional-development/cle/antitrust-issues-with
 https://www.barbri.com/course/professional-development/cle/antitrust-remedies-divestiture-actions-pre-and-postmerger-im_2021-09-23
 https://www.barbri.com/course/professional-development/cle/antitrust-risks-for-trade-associations-and-members-ensuring_2017-05-16
 https://www.barbri.com/course/professional-development/cle/antitrust-risks-in-ecommerce-distribution-avoiding-rpm-map-a_2017-03-16
+https://www.barbri.com/course/professional-development/cle/antitrust-risks-of-competitor-collaborations-information-sha_2027-01-14
 https://www.barbri.com/course/professional-development/cle/antitrust-tips-for-corporate-counsel-executing-compliance-pr_2024-02-15
 https://www.barbri.com/course/professional-development/cle/apparent-agency-liability-and-gig-economy-defendants-critica_2026-04-10
 https://www.barbri.com/course/professional-development/cle/appellate-advocacy-and-citing-authority-in-briefs-and-oral-a_2021-11-30
@@ -1445,6 +1446,7 @@ https://www.barbri.com/course/professional-development/cle/defending-and-defeati
 https://www.barbri.com/course/professional-development/cle/defending-brain-injury-cases-measuring-loss-of-function_2025-09-09
 https://www.barbri.com/course/professional-development/cle/defending-cases-rooted-in-circumstantial-evidence-excluding_2022-09-20
 https://www.barbri.com/course/professional-development/cle/defending-class-actions-using-absent-class-member-discovery_2023-09-14
+https://www.barbri.com/course/professional-development/cle/defending-clean-air-act-enforcement-actions-nsr-title-v-pena_2027-01-12
 https://www.barbri.com/course/professional-development/cle/defending-complex-preference-claims-involving-workouts-insid_2023-11-01
 https://www.barbri.com/course/professional-development/cle/defending-erisa-class-actions-amid-an-evolving-litigation-la_2022-08-24
 https://www.barbri.com/course/professional-development/cle/defending-erisa-sect-510-retaliation-and-interference-claims_2017-12-19
@@ -1635,6 +1637,7 @@ https://www.barbri.com/course/professional-development/cle/dol-final-erisa-regul
 https://www.barbri.com/course/professional-development/cle/dol-final-regs-on-esg-investments-and-proxyrelated-rules-key_2023-02-08
 https://www.barbri.com/course/professional-development/cle/dol-final-regulations-on-shareholder-rights-in-erisa-plans-n_2021-03-10
 https://www.barbri.com/course/professional-development/cle/dol-final-rule-for-worker-classification-impact-on-retiremen_2024-03-26
+https://www.barbri.com/course/professional-development/cle/dol-final-transparency-rules-for-pharmacy-benefit-managers_2027-01-12
 https://www.barbri.com/course/professional-development/cle/dol-investigations-of-employee-benefit-plans-responding-to-e_2024-11-12
 https://www.barbri.com/course/professional-development/cle/dol-investigations-of-employee-benefit-plans-responding-to-e_2026-11-10
 https://www.barbri.com/course/professional-development/cle/dol-recent-amendment-to-the-qpam-exemption-key-provisions-an_2024-06-04
@@ -2209,6 +2212,7 @@ https://www.barbri.com/course/professional-development/cle/fre-404b-in-personal-
 https://www.barbri.com/course/professional-development/cle/fre-702-gatekeeping-and-specific-causation-in-toxic-torts-ad_2026-12-17
 https://www.barbri.com/course/professional-development/cle/fre-803-hearsay-evidence-leveraging-the-rules-and-exceptions_2024-09-24
 https://www.barbri.com/course/professional-development/cle/fre-90213-and-14-selfauthentication-of-esi-best-practices-fr_2024-02-13
+https://www.barbri.com/course/professional-development/cle/freedom-to-operate-opinions-reducing-risk-of-patent-infringe_2027-01-12
 https://www.barbri.com/course/professional-development/cle/freight-broker-liability-after-montgomery-v-caribe-transport_2026-07-14
 https://www.barbri.com/course/professional-development/cle/freight-brokers-freight-forwarders-nvoccs-and-indirect-air-c_2020-11-12
 https://www.barbri.com/course/professional-development/cle/frontend-documents-in-ma-drafting-confidentiality-agreements_2025-06-18
@@ -2285,6 +2289,7 @@ https://www.barbri.com/course/professional-development/cle/handling-friend-and-f
 https://www.barbri.com/course/professional-development/cle/handling-insurance-renewals-avoiding-traps-in-policy-wording_2020-09-23
 https://www.barbri.com/course/professional-development/cle/handling-medicare-and-medicaid-overpayments-provider-refund_2025-07-30
 https://www.barbri.com/course/professional-development/cle/handling-nonmedicaid-compliant-annuities-in-medicaid-plannin_2023-10-25
+https://www.barbri.com/course/professional-development/cle/harassment-and-discrimination-in-legal-practice-attorney-eth_2027-01-13
 https://www.barbri.com/course/professional-development/cle/hardtoprove-personal-injuries-practical-strategies-for-estab_2026-04-14
 https://www.barbri.com/course/professional-development/cle/hashtag-trademarks-legal-and-practical-implications-of-use-b_2023-03-21
 https://www.barbri.com/course/professional-development/cle/hatchwaxman-litigation-and-30month-stays-multiple-stays-late_2020-10-29
@@ -2987,7 +2992,7 @@ https://www.barbri.com/course/professional-development/cle/modern-prenuptial-and
 https://www.barbri.com/course/professional-development/cle/modern-removal-and-remand-strategies-forum-defendant-rule-sn_2023-02-28
 https://www.barbri.com/course/professional-development/cle/modernizing-the-community-reinvestment-act-new-proposed-regu_2022-11-02
 https://www.barbri.com/course/professional-development/cle/modifying-aia-contract-documents-advanced-strategies-for-own_2025-09-30
-https://www.barbri.com/course/professional-development/cle/modifying-irrevocable-trusts-methods-governing-law-consent-r_2025-07-29
+https://www.barbri.com/course/professional-development/cle/modifying-irrevocable-trusts-methods-governing-law-consent-r_2027-02-23
 https://www.barbri.com/course/professional-development/cle/modifying-irrevocable-trusts-using-nonjudicial-settlement-ag_2025-10-14
 https://www.barbri.com/course/professional-development/cle/modular-construction-contracts-integrating-components-and-de_2025-03-12
 https://www.barbri.com/course/professional-development/cle/monetary-damages-for-misappropriation-of-trade-secrets-tradi_2026-01-15
@@ -3943,6 +3948,7 @@ https://www.barbri.com/course/professional-development/cle/secured-lending-to-fo
 https://www.barbri.com/course/professional-development/cle/secured-lending-transactions-antiassignment-provisions-best_2019-05-23
 https://www.barbri.com/course/professional-development/cle/secured-lending-transactions-identifying-property-the-debtor_2026-08-26
 https://www.barbri.com/course/professional-development/cle/securities-class-certification-under-inflationmaintenance-th_2025-11-20
+https://www.barbri.com/course/professional-development/cle/securities-fraud-fundamentals-criminal-vs-civil-proceedings_2026-12-09
 https://www.barbri.com/course/professional-development/cle/securities-issues-for-transaction-attorneys-mitigating-risk_2023-04-19
 https://www.barbri.com/course/professional-development/cle/securities-law-101-fundamental-terms-regulatory-framework-co_2025-05-20
 https://www.barbri.com/course/professional-development/cle/securities-law-considerations-in-ma-deals-deal-structures-du_2024-07-24
@@ -3986,6 +3992,7 @@ https://www.barbri.com/course/professional-development/cle/ship-finance-deal-str
 https://www.barbri.com/course/professional-development/cle/shipperbrokercarrier-transportation-agreements-drafting-liab_2026-12-16
 https://www.barbri.com/course/professional-development/cle/shock-and-electrocution-cases-against-utilities-duties-of-ca_2026-09-16
 https://www.barbri.com/course/professional-development/cle/shotgun-agreements-advantages-and-disadvantages-to-breaking_2023-07-13
+https://www.barbri.com/course/professional-development/cle/shotgun-buysell-provisions-drafting-triggering-and-enforceme_2027-01-28
 https://www.barbri.com/course/professional-development/cle/shutting-down-a-business-minimizing-personal-liability-and-s_2020-09-08
 https://www.barbri.com/course/professional-development/cle/side-letters-in-venture-capital-financing-drafting-and-negot_2025-04-08
 https://www.barbri.com/course/professional-development/cle/significant-expansion-of-afida-covered-entities-disclosure-a_2026-10-08
@@ -4436,6 +4443,7 @@ https://www.barbri.com/course/professional-development/cle/trump-v-casa-employer
 https://www.barbri.com/course/professional-development/cle/trust-administration-controlling-protecting-and-distributing_2023-03-14
 https://www.barbri.com/course/professional-development/cle/trust-administration-controlling-protecting-and-distributing_2026-01-27
 https://www.barbri.com/course/professional-development/cle/trust-and-probate-challenges-minimizing-and-litigating-claim_2018-01-18
+https://www.barbri.com/course/professional-development/cle/trust-and-probate-challenges-minimizing-and-litigating-claim_2027-01-12
 https://www.barbri.com/course/professional-development/cle/trust-decanting-recent-state-laws-and-challenges-for-estate_2020-02-13
 https://www.barbri.com/course/professional-development/cle/trust-dispositions-of-iras-and-qualified-plans-conduit-vs-ac_2026-09-29
 https://www.barbri.com/course/professional-development/cle/trust-distribution-in-elder-law-planning-and-administration_2021-08-17
@@ -4709,6 +4717,7 @@ https://www.barbri.com/course/professional-development/cpe/changing-state-reside
 https://www.barbri.com/course/professional-development/cpe/charitable-donations-of-llc-and-limited-partnership-interest_2024-11-25
 https://www.barbri.com/course/professional-development/cpe/charitable-gifts-of-complex-assets-valuation-substantiation_2026-08-06
 https://www.barbri.com/course/professional-development/cpe/charitable-giving-after-obbba-itemizers-and-nonitemizers-con_2025-12-10
+https://www.barbri.com/course/professional-development/cpe/charitable-planning-for-estates-and-trusts-bequests-retireme_2027-02-05
 https://www.barbri.com/course/professional-development/cpe/charitable-remainder-trusts-utilizing-crats-and-cruts-to-min_2025-08-08
 https://www.barbri.com/course/professional-development/cpe/charitable-remainder-trusts-utilizing-crats-and-cruts-to-min_2026-06-04
 https://www.barbri.com/course/professional-development/cpe/checkthebox-elections-for-foreign-subsidiaries-and-branches_2025-05-05
@@ -5193,6 +5202,7 @@ https://www.barbri.com/course/professional-development/cpe/salt-taxation-of-shor
 https://www.barbri.com/course/professional-development/cpe/salt-update-for-the-northeast-significant-developments-in-ne_2025-12-18
 https://www.barbri.com/course/professional-development/cpe/sampling-strategies-in-financial-statement-audits-methodolog_2023-08-14
 https://www.barbri.com/course/professional-development/cpe/sas-145-assessing-the-risks-of-material-misstatement_2024-12-04
+https://www.barbri.com/course/professional-development/cpe/sas-145-assessing-the-risks-of-material-misstatement_2027-02-04
 https://www.barbri.com/course/professional-development/cpe/satisfying-due-diligence-requirements-for-tax-returns-form-8_2025-10-24
 https://www.barbri.com/course/professional-development/cpe/scam-losses-distinguishing-theft-personal-casualty-and-nonde_2026-02-25
 https://www.barbri.com/course/professional-development/cpe/schedule-k1-disclosures-for-passthrough-entities-atrisk-basi_2024-02-22
@@ -5384,6 +5394,7 @@ https://www.barbri.com/course/professional-development/cpe/us-tax-reporting-of-f
 https://www.barbri.com/course/professional-development/cpe/us-taxation-of-common-visa-types-h1b-f1j1-b1b2-tn-eb1-and-ot_2027-01-19
 https://www.barbri.com/course/professional-development/cpe/usaustralian-dual-taxation-issues-superannuation-funds-and-t_2020-12-03
 https://www.barbri.com/course/professional-development/cpe/usaustralian-dual-taxation-issues-superannuation-funds-and-t_2025-11-18
+https://www.barbri.com/course/professional-development/cpe/usbelgium-crossborder-tax-planning_2027-02-04
 https://www.barbri.com/course/professional-development/cpe/uscanadian-dual-taxation-pitfalls-reporting-issues-and-plann_2024-01-19
 https://www.barbri.com/course/professional-development/cpe/uscanadian-dual-taxation-pitfalls-reporting-issues-and-plann_2027-01-07
 https://www.barbri.com/course/professional-development/cpe/usgermany-dual-taxation-treaty-rules-residency-and-relief-st_2026-07-13
@@ -6229,6 +6240,7 @@ https://www.barbri.com/resources/india-s-leading-law-firm-partners-with-barbri-t
 https://www.barbri.com/resources/industry-insights-legal-career-pathways-top-tips-for-securing-qwe-from-specialist-legal-recruiters
 https://www.barbri.com/resources/inside-in-house-2025-legal-talent-outlook
 https://www.barbri.com/resources/insights-and-experiences-following-recent-sqe-exams
+https://www.barbri.com/resources/insurance-law-cle
 https://www.barbri.com/resources/integrating-legal-education-and-training-through-apprenticeships-and-experiential-learning
 https://www.barbri.com/resources/international-law-cle
 https://www.barbri.com/resources/international-lawyers-guide-to-dual-qualifying-in-england-wales
@@ -6879,6 +6891,7 @@ https://www.barbri.com/resources/what-undergrad-classes-should-i-take-if-i-m-thi
 https://www.barbri.com/resources/what-we-learned-from-our-first-skillburst-showcase
 https://www.barbri.com/resources/what-we-wish-our-friends-and-family-knew-about-bar-prep
 https://www.barbri.com/resources/what-you-should-do-the-day-before-and-morning-of-the-lsat
+https://www.barbri.com/resources/whats-next-together-in-barbris-client-ai-lab
 https://www.barbri.com/resources/whats-tested-on-the-nevada-fle-a-breakdown-of-all-7-subjects
 https://www.barbri.com/resources/whats-the-best-approach-to-mbe-questions
 https://www.barbri.com/resources/whats-the-deal-with-addenda
