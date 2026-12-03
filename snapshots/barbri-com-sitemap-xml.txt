@@ -1571,7 +1571,7 @@ https://www.barbri.com/course/professional-development/cle/discovery-of-insuranc
 https://www.barbri.com/course/professional-development/cle/discovery-on-discovery-disputes-about-a-litigants-efforts-to_2021-12-02
 https://www.barbri.com/course/professional-development/cle/discovery-requests-in-construction-litigation-proportionalit_2026-03-03
 https://www.barbri.com/course/professional-development/cle/discovery-requests-in-employment-litigation-under-the-height_2025-09-17
-https://www.barbri.com/course/professional-development/cle/discovery-strategies-in-wage-and-hour-class-and-collective-a_2023-03-01
+https://www.barbri.com/course/professional-development/cle/discovery-strategies-in-wage-and-hour-class-actions-strategi_2027-03-15
 https://www.barbri.com/course/professional-development/cle/discoveryondiscovery-disputes-about-a-litigants-efforts-to-s_2024-03-12
 https://www.barbri.com/course/professional-development/cle/discrediting-deceptive-witnesses-during-deposition-preparati_2021-08-05
 https://www.barbri.com/course/professional-development/cle/discretionary-denials-in-iprs-new-framework-navigating-the-e_2025-11-20
@@ -1952,6 +1952,7 @@ https://www.barbri.com/course/professional-development/cle/esi-protocols-in-empl
 https://www.barbri.com/course/professional-development/cle/esignature-econtract-and-remote-notarization-regulatory-deve_2024-08-06
 https://www.barbri.com/course/professional-development/cle/esignatures-and-electronic-documentation-in-real-estate-fina_2025-02-21
 https://www.barbri.com/course/professional-development/cle/esignatures-and-electronic-documents-in-commercial-lending-c_2025-02-26
+https://www.barbri.com/course/professional-development/cle/esignatures-and-electronic-documents-in-commercial-lending-c_2027-03-23
 https://www.barbri.com/course/professional-development/cle/esignatures-and-international-econtracting-navigating-issues_2017-04-25
 https://www.barbri.com/course/professional-development/cle/esop-litigation-recent-cases-legal-theories-prohibited-trans_2023-11-29
 https://www.barbri.com/course/professional-development/cle/esop-litigation-recent-cases-legal-theories-prohibited-trans_2026-09-08
@@ -4690,6 +4691,7 @@ https://www.barbri.com/course/professional-development/cpe/calculating-estate-ta
 https://www.barbri.com/course/professional-development/cpe/calculating-s-corp-accumulated-adjustment-accounts-mastering_2025-12-05
 https://www.barbri.com/course/professional-development/cpe/calculating-s-corp-stock-and-debt-basis-avoiding-loss-limita_2024-05-17
 https://www.barbri.com/course/professional-development/cpe/calculating-s-corp-stock-and-debt-basis-avoiding-loss-limita_2026-05-12
+https://www.barbri.com/course/professional-development/cpe/calculating-section-263a-capitalized-inventory-costs-allocat_2027-02-08
 https://www.barbri.com/course/professional-development/cpe/calculating-section-263a-capitalized-inventory-costs_2025-01-27
 https://www.barbri.com/course/professional-development/cpe/calculating-trust-accounting-income-under-uniform-principal_2024-08-21
 https://www.barbri.com/course/professional-development/cpe/calculating-trust-accounting-income-under-uniform-principal_2025-08-13
@@ -5092,6 +5094,7 @@ https://www.barbri.com/course/professional-development/cpe/preparing-for-employe
 https://www.barbri.com/course/professional-development/cpe/preparing-form-1040-for-2025-revisions-for-obbba-new-schedul_2026-03-10
 https://www.barbri.com/course/professional-development/cpe/preparing-form-1041-for-a-decedents-estate-section-67e-deduc_2026-05-13
 https://www.barbri.com/course/professional-development/cpe/preparing-form-1041-post-mortem-tax-saving-strategies_2024-09-17
+https://www.barbri.com/course/professional-development/cpe/preparing-form-1118-for-corporate-foreign-tax-credits-after_2027-02-11
 https://www.barbri.com/course/professional-development/cpe/preparing-form-1120f-for-foreign-corporations-2021-revisions_2022-10-24
 https://www.barbri.com/course/professional-development/cpe/preparing-form-1120f-for-foreign-corporations-form-revisions_2025-07-11
 https://www.barbri.com/course/professional-development/cpe/preparing-form-3115-for-changes-in-accounting-method-reporti_2025-08-15
@@ -5359,7 +5362,6 @@ https://www.barbri.com/course/professional-development/cpe/taxing-joint-ventures
 https://www.barbri.com/course/professional-development/cpe/texas-franchise-tax-sourcing-rules-cogs-calculations-entity_2025-05-05
 https://www.barbri.com/course/professional-development/cpe/texas-sales-and-use-taxes-nexus-guidelines-reporting-and-reg_2025-06-12
 https://www.barbri.com/course/professional-development/cpe/the-audit-process-types-of-examinations-irs-representatives_2026-02-11
-https://www.barbri.com/course/professional-development/cpe/the-impact-of-obbba-on-trusts-and-estates-new-planning-oppor_2026-01-26
 https://www.barbri.com/course/professional-development/cpe/the-interplay-of-pl-86272-and-economic-nexus_2026-06-16
 https://www.barbri.com/course/professional-development/cpe/the-legislative-process-for-tax-bills-2026-tax-policy-update_2026-05-13
 https://www.barbri.com/course/professional-development/cpe/the-new-financial-landscape-inflation-tax-policy-markets-and_2026-07-28
@@ -5370,6 +5372,7 @@ https://www.barbri.com/course/professional-development/cpe/transfer-pricing-arra
 https://www.barbri.com/course/professional-development/cpe/transfer-pricing-practical-strategies-and-cashsaving-insight_2026-02-03
 https://www.barbri.com/course/professional-development/cpe/trump-accounts-navigating-form-4547-elections-auto-accounts_2027-01-13
 https://www.barbri.com/course/professional-development/cpe/trump-accounts-new-form-4547-1000-initial-deposit-eligibilit_2026-05-12
+https://www.barbri.com/course/professional-development/cpe/trust-and-estate-planning-after-obbba-section-1202-qsbs-item_2027-01-25
 https://www.barbri.com/course/professional-development/cpe/trust-decanting-income-and-transfer-tax-ramifications-and-re_2024-03-13
 https://www.barbri.com/course/professional-development/cpe/trust-distributions-to-foreign-beneficiaries-complex-plannin_2022-12-14
 https://www.barbri.com/course/professional-development/cpe/trust-distributions-to-foreign-beneficiaries-complex-plannin_2025-11-05
@@ -6050,6 +6053,7 @@ https://www.barbri.com/resources/how-do-i-write-my-law-school-application-person
 https://www.barbri.com/resources/how-do-law-firms-develop-a-brand-
 https://www.barbri.com/resources/how-do-law-schools-look-at-graduate-work
 https://www.barbri.com/resources/how-do-peers-influence-learning
+https://www.barbri.com/resources/how-do-we-address-age-bias-in-law-firms
 https://www.barbri.com/resources/how-do-you-get-a-work-life-balance
 https://www.barbri.com/resources/how-do-you-outline-in-law-school
 https://www.barbri.com/resources/how-do-you-survive-1l-year-in-law-school-
@@ -6464,6 +6468,7 @@ https://www.barbri.com/resources/preparing-for-a-make-up-lsatwhat-you-need-to-kn
 https://www.barbri.com/resources/preparing-for-the-bar-exam-customize-your-study-experience
 https://www.barbri.com/resources/preparing-for-the-california-bar-exam-2025
 https://www.barbri.com/resources/professional-skills-for-lawyers
+https://www.barbri.com/resources/professional-skills-you-didnt-learn-in-law-school-but-need
 https://www.barbri.com/resources/property-quick-tip-the-rule-against-perpetuities
 https://www.barbri.com/resources/property-quick-tip-understanding-remainders
 https://www.barbri.com/resources/qualifying-for-the-us-bar-a-guide-for-international-lawyers

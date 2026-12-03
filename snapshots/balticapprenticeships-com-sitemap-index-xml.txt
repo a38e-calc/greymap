@@ -453,7 +453,6 @@ https://www.balticapprenticeships.com/insights-partners/insights-partner-form/
 https://www.balticapprenticeships.com/internal-vacancies/ai-coach/
 https://www.balticapprenticeships.com/internal-vacancies/graduate-ai-coach/
 https://www.balticapprenticeships.com/internal-vacancies/junior-it-coach-3/
-https://www.balticapprenticeships.com/internal-vacancies/sales-manager/
 https://www.balticapprenticeships.com/internal-vacancies/senior-ai-coach/
 https://www.balticapprenticeships.com/it-apprenticeships/
 https://www.balticapprenticeships.com/jam-webapp-test/
@@ -693,7 +692,6 @@ https://www.balticapprenticeships.com/vacancy/j-014716/
 https://www.balticapprenticeships.com/vacancy/j-014739/
 https://www.balticapprenticeships.com/vacancy/j-014757/
 https://www.balticapprenticeships.com/vacancy/j-014772/
-https://www.balticapprenticeships.com/vacancy/j-014773/
 https://www.balticapprenticeships.com/vacancy/j-014778/
 https://www.balticapprenticeships.com/vacancy/j-014792/
 https://www.balticapprenticeships.com/vacancy/j-014794/
@@ -738,5 +736,8 @@ https://www.balticapprenticeships.com/vacancy/j-014885/
 https://www.balticapprenticeships.com/vacancy/j-014886/
 https://www.balticapprenticeships.com/vacancy/j-014889/
 https://www.balticapprenticeships.com/vacancy/j-014890/
+https://www.balticapprenticeships.com/vacancy/j-014891/
+https://www.balticapprenticeships.com/vacancy/j-014892/
+https://www.balticapprenticeships.com/vacancy/j-014898/
 https://www.balticapprenticeships.com/why-learn-with-baltic/
 https://www.balticapprenticeships.com/workforce-transformation/

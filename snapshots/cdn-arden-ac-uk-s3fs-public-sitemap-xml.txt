@@ -148,6 +148,8 @@ https://arden.ac.uk/berlin/our-courses/postgraduate/masters/msc-strategic-digita
 https://arden.ac.uk/berlin/our-courses/postgraduate/masters/msc-strategic-human-resource-management
 https://arden.ac.uk/berlin/our-courses/postgraduate/masters/msc-supply-chain-management-and-logistics
 https://arden.ac.uk/berlin/our-courses/undergraduate
+https://arden.ac.uk/berlin/our-courses/undergraduate/ba-hons-business-management-top-up
+https://arden.ac.uk/berlin/our-courses/undergraduate/bsc-computing-top-up
 https://arden.ac.uk/berlin/our-courses/undergraduate/business-degrees/ba-hons-business-management
 https://arden.ac.uk/berlin/our-courses/undergraduate/business-degrees/ba-hons-business-management-human-resource-management
 https://arden.ac.uk/berlin/our-courses/undergraduate/business-degrees/ba-hons-business-management-marketing

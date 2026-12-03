@@ -679,7 +679,6 @@ https://mmu.ac.uk/accommodation/current-students
 https://mmu.ac.uk/accommodation/mill-point-private-partner
 https://mmu.ac.uk/accounting-finance-manager-employer-resources-page
 https://mmu.ac.uk/ad-1760-z-listing
-https://mmu.ac.uk/ai-and-automation-practitioner-employer-resources-page
 https://mmu.ac.uk/alumni
 https://mmu.ac.uk/alumni/benefits-and-discounts
 https://mmu.ac.uk/alumni/benefits/certificates
@@ -4048,6 +4047,7 @@ https://mmu.ac.uk/library/using-the-library/visitors/sconul-form
 https://mmu.ac.uk/library/using-the-library/visitors/student-union-form
 https://mmu.ac.uk/library/using-the-library/walk-in-access
 https://mmu.ac.uk/llm-international-sports-law-and-governance-webinar
+https://mmu.ac.uk/manchester-met-matters-newsletter-archive
 https://mmu.ac.uk/manchester-metropolitan-university-homepage
 https://mmu.ac.uk/manchester-metropolitan-university-homepage-24-2-2025
 https://mmu.ac.uk/manchester-school-theatre-alumni
@@ -4202,9 +4202,9 @@ https://mmu.ac.uk/qmdprize/finalists-and-winners/2020
 https://mmu.ac.uk/qmdprize/finalists-and-winners/2022
 https://mmu.ac.uk/qmdprize/finalists-and-winners/2024
 https://mmu.ac.uk/qmdprize/flash-fiction-prize
-https://mmu.ac.uk/qmdprize/flash-fiction-prize-entry-form-2024
+https://mmu.ac.uk/qmdprize/flash-fiction-prize-entry-form-2027
 https://mmu.ac.uk/qmdprize/flash-non-fiction-prize
-https://mmu.ac.uk/qmdprize/flash-non-fiction-prize-entry-form-2024
+https://mmu.ac.uk/qmdprize/flash-non-fiction-prize-entry-form-2027
 https://mmu.ac.uk/qmdprize/judges
 https://mmu.ac.uk/qmdprize/judges/2020
 https://mmu.ac.uk/qmdprize/judges/2022
@@ -4868,6 +4868,7 @@ https://mmu.ac.uk/study/apprenticeships/international-network
 https://mmu.ac.uk/study/apprenticeships/open-evening-resources
 https://mmu.ac.uk/study/apprenticeships/resources
 https://mmu.ac.uk/study/apprenticeships/resources/advanced-clinical-practitioner
+https://mmu.ac.uk/study/apprenticeships/resources/ai-automation-practitioner
 https://mmu.ac.uk/study/apprenticeships/resources/apprenticeship-employer-handbook
 https://mmu.ac.uk/study/apprenticeships/resources/brochures
 https://mmu.ac.uk/study/apprenticeships/resources/chartered-manager
@@ -5362,11 +5363,13 @@ https://mmu.ac.uk/study/postgraduate/research-study/phd/doctoral-thesis-proposal
 https://mmu.ac.uk/study/postgraduate/research-study/phd/fees
 https://mmu.ac.uk/study/postgraduate/research-study/phd/finding-a-supervisor
 https://mmu.ac.uk/study/postgraduate/research-study/phd/funding
+https://mmu.ac.uk/study/postgraduate/research-study/phd/funding/AI-Security-UAV-Networks
 https://mmu.ac.uk/study/postgraduate/research-study/phd/funding/doctoral-landscape-awards
 https://mmu.ac.uk/study/postgraduate/research-study/phd/funding/doctoral-loans
 https://mmu.ac.uk/study/postgraduate/research-study/phd/funding/doctoral-training-partnerships
 https://mmu.ac.uk/study/postgraduate/research-study/phd/funding/scholarships
 https://mmu.ac.uk/study/postgraduate/research-study/phd/funding/scholarships/apply
+https://mmu.ac.uk/study/postgraduate/research-study/phd/funding/scholarships/teaching-assistant
 https://mmu.ac.uk/study/postgraduate/research-study/phd/how-to-apply
 https://mmu.ac.uk/study/postgraduate/research-study/phd/join-research-project
 https://mmu.ac.uk/study/postgraduate/research-study/phd/research-regulations-and-guidance

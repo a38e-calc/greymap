@@ -368,6 +368,7 @@ https://firebrand.training/uk/courses/machine-learning
 https://firebrand.training/uk/courses/marketers
 https://firebrand.training/uk/courses/microsoft
 https://firebrand.training/uk/courses/microsoft/azure/agentic-ai-developer
+https://firebrand.training/uk/courses/microsoft/azure/ai-agent-builder-associate
 https://firebrand.training/uk/courses/microsoft/azure/ai-apps-and-agents-developer-associate
 https://firebrand.training/uk/courses/microsoft/azure/ai-cloud-developer
 https://firebrand.training/uk/courses/microsoft/azure/ai-fundamentals
@@ -462,6 +463,7 @@ https://firebrand.training/uk/courses/microsoft/microsoft-certified-dynamics-365
 https://firebrand.training/uk/courses/microsoft/microsoft-certified-dynamics-365/introduction-to-finance
 https://firebrand.training/uk/courses/microsoft/microsoft-certified-dynamics-365/introduction-to-sales
 https://firebrand.training/uk/courses/microsoft/microsoft-certified-dynamics-365/introduction-to-service
+https://firebrand.training/uk/courses/microsoft/microsoft-certified-dynamics-365/introduction-to-supply-chain-management
 https://firebrand.training/uk/courses/microsoft/microsoft-certified-dynamics-365/sales-ai-consultant-associate
 https://firebrand.training/uk/courses/microsoft/microsoft-certified-dynamics-365/supply-chain-management-functional-consultant-expert-certification
 https://firebrand.training/uk/courses/microsoft/microsoft-power-bi-certifications/certified-data-analyst-associate-certification

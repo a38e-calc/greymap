@@ -2326,9 +2326,7 @@ https://www.qa.com/resources/blog/azure-storage-service-overview/
 https://www.qa.com/resources/blog/before-ai-transformation-comes-workforce-transformation/
 https://www.qa.com/resources/blog/benefits-of-cloud-computing/
 https://www.qa.com/resources/blog/breaking-down-ai-silos-how-to-build-organisation-wide-capability/
-https://www.qa.com/resources/blog/building-a-change-agent-network/
 https://www.qa.com/resources/blog/building-the-cost-efficient-ai-enterprise/
-https://www.qa.com/resources/blog/business-cases/
 https://www.qa.com/resources/blog/chatgpt-is-down-do-you-need-a-backup-generator/
 https://www.qa.com/resources/blog/claude-mythos/
 https://www.qa.com/resources/blog/closing-the-ai-readiness-gap-starts-with-skills/
@@ -2385,7 +2383,6 @@ https://www.qa.com/resources/blog/neurodiversity-in-tech/
 https://www.qa.com/resources/blog/our-complete-guide-to-microsoft-security-tools/
 https://www.qa.com/resources/blog/planning-poker/
 https://www.qa.com/resources/blog/problem-solving-skills/
-https://www.qa.com/resources/blog/project-sponsor/
 https://www.qa.com/resources/blog/purple-people-learning-and-development-for-business-oriented-technology/
 https://www.qa.com/resources/blog/purple-people-the-business-technology-hybrid/
 https://www.qa.com/resources/blog/qa-nvidia-collaboration/
@@ -2733,6 +2730,8 @@ https://www.qa.com/resources/guides/10-benefits-of-using-cloud-storage/
 https://www.qa.com/resources/guides/agentic-ai/
 https://www.qa.com/resources/guides/amazon-rds-vs-dynamodb-12-differences/
 https://www.qa.com/resources/guides/amazon-s3-essentials-definition-features-and-more/
+https://www.qa.com/resources/guides/building-a-change-agent-network/
+https://www.qa.com/resources/guides/business-cases/
 https://www.qa.com/resources/guides/corporate-training/
 https://www.qa.com/resources/guides/disadvantages-of-cloud-computing/
 https://www.qa.com/resources/guides/docker-vs-virtual-machines-differences-you-should-know/
@@ -2744,6 +2743,7 @@ https://www.qa.com/resources/guides/microservices-architecture-challenge-advanta
 https://www.qa.com/resources/guides/networking-skills/
 https://www.qa.com/resources/guides/pmo-roles-explained/
 https://www.qa.com/resources/guides/prince2-vs-apm/
+https://www.qa.com/resources/guides/project-sponsor/
 https://www.qa.com/resources/guides/python-vs-javascript-vs-java/
 https://www.qa.com/resources/guides/skills-gap/
 https://www.qa.com/resources/guides/top-10-cloud-storage-file-sharing-services/
