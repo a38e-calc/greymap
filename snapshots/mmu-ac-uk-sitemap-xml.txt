@@ -1292,6 +1292,9 @@ https://mmu.ac.uk/drupal_dev/new-homepage-v1
 https://mmu.ac.uk/drupal_dev/pakistan
 https://mmu.ac.uk/drupal_dev/pearl-academy-partner-webpage-2
 https://mmu.ac.uk/drupal_dev/pgr-apply-film
+https://mmu.ac.uk/drupal_dev/policy/202526-regulations-payment-university-fees-postgraduate-students
+https://mmu.ac.uk/drupal_dev/policy/202526-regulations-payment-university-fees-undergraduate-students
+https://mmu.ac.uk/drupal_dev/policy/202627-regulations-payment-university-fees-postgraduate-taught-students
 https://mmu.ac.uk/drupal_dev/pregnancy-and-maternity-guidelines-students
 https://mmu.ac.uk/drupal_dev/printcity
 https://mmu.ac.uk/drupal_dev/privacy-notice/example
@@ -2952,9 +2955,9 @@ https://mmu.ac.uk/individual-profile/gentronix
 https://mmu.ac.uk/individual-profile/george
 https://mmu.ac.uk/individual-profile/george-bukhari
 https://mmu.ac.uk/individual-profile/george-charlton
-https://mmu.ac.uk/individual-profile/george-macgowan
 https://mmu.ac.uk/individual-profile/george-nesbit
 https://mmu.ac.uk/individual-profile/george-wilkins
+https://mmu.ac.uk/individual-profile/george-williams
 https://mmu.ac.uk/individual-profile/glyn-edwards
 https://mmu.ac.uk/individual-profile/glyn-potts-mbe-dl
 https://mmu.ac.uk/individual-profile/glynn-potts-mbe-dl
@@ -3018,6 +3021,7 @@ https://mmu.ac.uk/individual-profile/isabel-commerford
 https://mmu.ac.uk/individual-profile/isabella
 https://mmu.ac.uk/individual-profile/isabelle-blewitt-parsons
 https://mmu.ac.uk/individual-profile/isabelle-crompton
+https://mmu.ac.uk/individual-profile/isabelle-palmer
 https://mmu.ac.uk/individual-profile/isabelle-pennington-edmead
 https://mmu.ac.uk/individual-profile/isobel-robinson
 https://mmu.ac.uk/individual-profile/issy
@@ -3087,6 +3091,7 @@ https://mmu.ac.uk/individual-profile/joshua-buswell
 https://mmu.ac.uk/individual-profile/josie-sykes
 https://mmu.ac.uk/individual-profile/juan-swee-chan
 https://mmu.ac.uk/individual-profile/jude-humphrey
+https://mmu.ac.uk/individual-profile/julia-nibbs-ramsay
 https://mmu.ac.uk/individual-profile/julia-rogers
 https://mmu.ac.uk/individual-profile/june-knowles
 https://mmu.ac.uk/individual-profile/justin-lee
@@ -3146,6 +3151,7 @@ https://mmu.ac.uk/individual-profile/lee-mcateer
 https://mmu.ac.uk/individual-profile/leeann-song
 https://mmu.ac.uk/individual-profile/leehee-rothschild
 https://mmu.ac.uk/individual-profile/leigh-titshall
+https://mmu.ac.uk/individual-profile/leon-elwood-neary
 https://mmu.ac.uk/individual-profile/leon-lloyd
 https://mmu.ac.uk/individual-profile/lesley-thomson
 https://mmu.ac.uk/individual-profile/letitia-jones
@@ -3549,6 +3555,7 @@ https://mmu.ac.uk/individual-profile/tiku-etahoben
 https://mmu.ac.uk/individual-profile/tim-seamans
 https://mmu.ac.uk/individual-profile/timothy-yiu-ting-chung
 https://mmu.ac.uk/individual-profile/tom-barton
+https://mmu.ac.uk/individual-profile/tom-bateman
 https://mmu.ac.uk/individual-profile/tom-chew
 https://mmu.ac.uk/individual-profile/tom-paine
 https://mmu.ac.uk/individual-profile/tommy-beswick
@@ -5184,7 +5191,6 @@ https://mmu.ac.uk/study/international/offer-holder-area
 https://mmu.ac.uk/study/international/offer-holder-area/kco-info
 https://mmu.ac.uk/study/international/offer-holder-area/unibuddy
 https://mmu.ac.uk/study/international/offer-holder-events
-https://mmu.ac.uk/study/international/offer-holder-webinars
 https://mmu.ac.uk/study/international/our-students
 https://mmu.ac.uk/study/international/registration/postcard/thankyou
 https://mmu.ac.uk/study/international/study-abroad
@@ -5363,7 +5369,10 @@ https://mmu.ac.uk/study/postgraduate/research-study/phd/doctoral-thesis-proposal
 https://mmu.ac.uk/study/postgraduate/research-study/phd/fees
 https://mmu.ac.uk/study/postgraduate/research-study/phd/finding-a-supervisor
 https://mmu.ac.uk/study/postgraduate/research-study/phd/funding
+https://mmu.ac.uk/study/postgraduate/research-study/phd/funding/AI-Accessibility-Games
 https://mmu.ac.uk/study/postgraduate/research-study/phd/funding/AI-Security-UAV-Networks
+https://mmu.ac.uk/study/postgraduate/research-study/phd/funding/Semantic-Outcrop-Reasoning-1
+https://mmu.ac.uk/study/postgraduate/research-study/phd/funding/ULTRA-4-HQCS
 https://mmu.ac.uk/study/postgraduate/research-study/phd/funding/doctoral-landscape-awards
 https://mmu.ac.uk/study/postgraduate/research-study/phd/funding/doctoral-loans
 https://mmu.ac.uk/study/postgraduate/research-study/phd/funding/doctoral-training-partnerships

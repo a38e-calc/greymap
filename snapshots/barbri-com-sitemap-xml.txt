@@ -1388,6 +1388,7 @@ https://www.barbri.com/course/professional-development/cle/data-centers-ai-infra
 https://www.barbri.com/course/professional-development/cle/data-cybersecurity-and-ai-risk-allocation-in-ma-transactions_2027-01-26
 https://www.barbri.com/course/professional-development/cle/data-inventories-a-critical-component-for-privacy-cybersecur_2026-09-30
 https://www.barbri.com/course/professional-development/cle/data-licensing-agreements-intellectual-property-rights-data_2025-05-06
+https://www.barbri.com/course/professional-development/cle/data-privacy-and-cybersecurity-essentials-for-new-lawyers-re_2027-01-28
 https://www.barbri.com/course/professional-development/cle/data-privacy-and-cybersecurity-essentials-for-new-lawyers-un_2024-06-24
 https://www.barbri.com/course/professional-development/cle/data-privacy-and-cybersecurity-risks-in-ma-deals-preplanning_2025-11-18
 https://www.barbri.com/course/professional-development/cle/data-privacy-and-electronic-workplace-monitoring-tools-compl_2026-06-24
@@ -2328,6 +2329,7 @@ https://www.barbri.com/course/professional-development/cle/healthcare-providers-
 https://www.barbri.com/course/professional-development/cle/healthcare-reform-compliance-for-employee-benefits-required_2020-04-22
 https://www.barbri.com/course/professional-development/cle/healthcare-regulation-after-loper-bright-and-corner-post-age_2024-09-12
 https://www.barbri.com/course/professional-development/cle/healthcare-regulation-after-loper-bright-and-corner-post-mai_2026-02-25
+https://www.barbri.com/course/professional-development/cle/healthcare-research-misconduct-emerging-ai-risks-recent-case_2027-01-28
 https://www.barbri.com/course/professional-development/cle/healthcare-speaker-programs-and-aks-compliance-regulatory-up_2025-08-06
 https://www.barbri.com/course/professional-development/cle/healthcare-staffing-shortages-due-to-covid19-licensure-crede_2020-05-20
 https://www.barbri.com/course/professional-development/cle/healthcare-supply-chain-compliance-vendor-management-contrac_2025-07-23
@@ -2640,7 +2642,6 @@ https://www.barbri.com/course/professional-development/cle/jury-selection-strate
 https://www.barbri.com/course/professional-development/cle/jury-selection-when-race-gender-ethnicity-are-relevant-tools_2024-09-11
 https://www.barbri.com/course/professional-development/cle/key-202021-nlrb-rulings-and-reversals-impacting-nonunion-and_2021-11-17
 https://www.barbri.com/course/professional-development/cle/key-cfius-developments-increased-enforcement-activity-regula_2024-03-06
-https://www.barbri.com/course/professional-development/cle/kratom-product-liability-litigation-impact-of-evolving-regul_2026-12-10
 https://www.barbri.com/course/professional-development/cle/l1-intracompany-transferee-visa-for-executives-and-managers_2025-02-11
 https://www.barbri.com/course/professional-development/cle/labeling-and-induced-infringement-in-pharma-patent-litigatio_2023-10-26
 https://www.barbri.com/course/professional-development/cle/latest-developments-with-sofr-impact-on-new-and-existing-fin_2025-05-20
@@ -3686,6 +3687,7 @@ https://www.barbri.com/course/professional-development/cle/purchasing-renewable-
 https://www.barbri.com/course/professional-development/cle/purpa-rules-ferc-revisions-regarding-qf-power-sales-requirem_2024-04-18
 https://www.barbri.com/course/professional-development/cle/pursuing-or-defending-against-ma-postclosing-indemnification_2025-03-19
 https://www.barbri.com/course/professional-development/cle/qdro-drafting-boot-camp-preparing-qdros-for-401ks-and-simila_2024-09-03
+https://www.barbri.com/course/professional-development/cle/qpam-qroad-and-erisa-compliance-key-provisions-and-challenge_2027-02-25
 https://www.barbri.com/course/professional-development/cle/qsbs-20-expanded-benefits-new-tax-strategies-for-investors-a_2026-06-02
 https://www.barbri.com/course/professional-development/cle/qualified-immunity-issues-for-municipalities-current-develop_2024-12-19
 https://www.barbri.com/course/professional-development/cle/qualified-opportunity-zones-after-obbba-expanded-and-enhance_2025-11-12

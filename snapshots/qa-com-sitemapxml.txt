@@ -965,7 +965,7 @@ https://www.qa.com/course-catalogue/courses/black-belt-pentesting-bug-hunting-mi
 https://www.qa.com/course-catalogue/courses/build-ai-applications-with-azure-cosmos-db-mdp420/
 https://www.qa.com/course-catalogue/courses/build-ai-apps-with-azure-database-for-postgresql-mai3019/
 https://www.qa.com/course-catalogue/courses/build-data-lakes-and-data-warehouses-on-google-cloud-gcpmdldw/
-https://www.qa.com/course-catalogue/courses/build-intelligent-applications-mab410/
+https://www.qa.com/course-catalogue/courses/build-intelligent-applications-ab-410-mab410/
 https://www.qa.com/course-catalogue/courses/build-machine-learning-solutions-using-azure-databricks-mdp3014/
 https://www.qa.com/course-catalogue/courses/build-modern-applications-with-aws-nosql-databases-amwsbmansql/
 https://www.qa.com/course-catalogue/courses/build-streaming-data-pipelines-on-google-cloud-gcpbrsas/
@@ -2316,7 +2316,6 @@ https://www.qa.com/resources/blog/apprenticeships-vs-university/
 https://www.qa.com/resources/blog/apps-are-headed-inside-of-chatgpt-what-happens-when-ai-becomes-the-interface-for-everything/
 https://www.qa.com/resources/blog/as-ai-adoption-accelerates-governance-lags-behind/
 https://www.qa.com/resources/blog/avoiding-a-culture-war-a-cyber-security-battle-we-can-t-afford-to-lose/
-https://www.qa.com/resources/blog/aws-cloudformation-overview/
 https://www.qa.com/resources/blog/aws-ec2-instance-types-explained/
 https://www.qa.com/resources/blog/aws-global-infrastructure/
 https://www.qa.com/resources/blog/azure-cloud-shell-overview/
@@ -2430,10 +2429,8 @@ https://www.qa.com/resources/blog/what-if-the-uk-government-ai-action-plan-actua
 https://www.qa.com/resources/blog/what-is-a-ddos-attack/
 https://www.qa.com/resources/blog/what-is-a-pmo/
 https://www.qa.com/resources/blog/what-is-a-product-roadmap/
-https://www.qa.com/resources/blog/what-is-a-user-story/
 https://www.qa.com/resources/blog/what-is-agile/
 https://www.qa.com/resources/blog/what-is-amazon-rds-features-pricing-and-integration-with-postgresql/
-https://www.qa.com/resources/blog/what-is-ansible/
 https://www.qa.com/resources/blog/what-is-cognito-in-aws/
 https://www.qa.com/resources/blog/what-is-docker/
 https://www.qa.com/resources/blog/what-is-ethical-hacking/
@@ -2444,6 +2441,7 @@ https://www.qa.com/resources/blog/what-the-governments-ai-skills-compact-signals
 https://www.qa.com/resources/blog/when-ai-agents-started-talking-to-each-other/
 https://www.qa.com/resources/blog/when-one-region-falls-the-real-cloud-risk-we-keep-ignoring/
 https://www.qa.com/resources/blog/who-decides-when-ai-is-too-dangerous/
+https://www.qa.com/resources/blog/who-is-going-to-secure-ai/
 https://www.qa.com/resources/blog/why-300b-ai-deals-still-happen-in-a-world-of-neo-clouds/
 https://www.qa.com/resources/blog/why-are-so-few-employees-seeing-significant-gains-from-ai/
 https://www.qa.com/resources/blog/why-aws-s-european-sovereign-cloud-is-a-game-changer-for-innovation-and-trust-in-the-eu/
@@ -2682,7 +2680,6 @@ https://www.qa.com/resources/events/qa-x-london-hub-harness-your-business-skills
 https://www.qa.com/resources/events/saw25-data-ai-for-smes/
 https://www.qa.com/resources/events/saw26-the-apprenticeship-advantage-driving-roi-digital-transformation/
 https://www.qa.com/resources/events/scaling-the-infrastructure-behind-the-data-level-5-data-engineer/
-https://www.qa.com/resources/events/skills-for-the-ai-era-civil-servant-1/
 https://www.qa.com/resources/events/social-impact-spotlight-tracking-sroi-with-capgemini/
 https://www.qa.com/resources/events/storytelling-for-project-management/
 https://www.qa.com/resources/events/successful-change-relies-on-systems-thinking/
@@ -2730,6 +2727,7 @@ https://www.qa.com/resources/guides/10-benefits-of-using-cloud-storage/
 https://www.qa.com/resources/guides/agentic-ai/
 https://www.qa.com/resources/guides/amazon-rds-vs-dynamodb-12-differences/
 https://www.qa.com/resources/guides/amazon-s3-essentials-definition-features-and-more/
+https://www.qa.com/resources/guides/aws-cloudformation-overview/
 https://www.qa.com/resources/guides/building-a-change-agent-network/
 https://www.qa.com/resources/guides/business-cases/
 https://www.qa.com/resources/guides/corporate-training/
@@ -2749,12 +2747,15 @@ https://www.qa.com/resources/guides/skills-gap/
 https://www.qa.com/resources/guides/top-10-cloud-storage-file-sharing-services/
 https://www.qa.com/resources/guides/types-of-ai-explained/
 https://www.qa.com/resources/guides/vmware-cloud-foundation-90-and-52/
+https://www.qa.com/resources/guides/what-is-a-user-story/
 https://www.qa.com/resources/guides/what-is-ai-governance/
+https://www.qa.com/resources/guides/what-is-ansible/
 https://www.qa.com/resources/guides/what-is-azure-data-factory/
 https://www.qa.com/resources/guides/what-is-kanban/
 https://www.qa.com/resources/guides/what-is-microsoft-copilot/
 https://www.qa.com/resources/guides/what-is-scrum/
 https://www.qa.com/resources/newsletters/
+https://www.qa.com/resources/newsletters/qa-signal-december/
 https://www.qa.com/resources/newsletters/qa-signal-november/
 https://www.qa.com/resources/newsletters/qa-signal-october/
 https://www.qa.com/resources/podcasts/
