@@ -326,6 +326,7 @@ https://arden.ac.uk/knowledge-base/career-advice/career-tips/don't-let-age-stop-
 https://arden.ac.uk/knowledge-base/career-advice/career-tips/how-to-get-a-job-in-hr
 https://arden.ac.uk/knowledge-base/career-advice/career-tips/how-to-lead-a-succesful-meeting
 https://arden.ac.uk/knowledge-base/career-advice/career-tips/how-work-experience-can-benefit-you
+https://arden.ac.uk/knowledge-base/career-advice/career-tips/is-it-too-late-university-at-30-40-beyond
 https://arden.ac.uk/knowledge-base/career-advice/career-tips/now-good-time-study-masters-degree
 https://arden.ac.uk/knowledge-base/career-advice/career-tips/quick-tips-building-happier-career
 https://arden.ac.uk/knowledge-base/career-advice/career-tips/understanding-blockchain-and-cryptocurrency-with-an-arden-fnance-lecturer
@@ -338,7 +339,9 @@ https://arden.ac.uk/knowledge-base/career-advice/cv-writing
 https://arden.ac.uk/knowledge-base/career-advice/cv-writing/8-tips-creating-perfect-cv
 https://arden.ac.uk/knowledge-base/career-advice/cv-writing/how-to-bring-studies-to-life-cv
 https://arden.ac.uk/knowledge-base/career-advice/cv-writing/importance-cover-letter
+https://arden.ac.uk/knowledge-base/career-advice/disability-and-higher-education-tedx
 https://arden.ac.uk/knowledge-base/career-advice/everything-you-need-to-know-about-graduate-schemes
+https://arden.ac.uk/knowledge-base/career-advice/hannah-johnson-toyne-tedx-neurodiversity
 https://arden.ac.uk/knowledge-base/career-advice/highest-paying-degrees-uk
 https://arden.ac.uk/knowledge-base/career-advice/how-arden-cares-supports-care-experienced-students
 https://arden.ac.uk/knowledge-base/career-advice/how-arden-helps-students-in-their-future-career
@@ -346,6 +349,7 @@ https://arden.ac.uk/knowledge-base/career-advice/how-arden-helps-you-disover-you
 https://arden.ac.uk/knowledge-base/career-advice/how-arden-supports-every-stage-of-your-career-journey
 https://arden.ac.uk/knowledge-base/career-advice/how-to-change-careers
 https://arden.ac.uk/knowledge-base/career-advice/how-to-make-sure-your-degree-elevates-your-career
+https://arden.ac.uk/knowledge-base/career-advice/jay-agbaje-ted-x-talk
 https://arden.ac.uk/knowledge-base/career-advice/long-term-degree-benefits
 https://arden.ac.uk/knowledge-base/career-advice/the-best-degrees-for-career-change
 https://arden.ac.uk/knowledge-base/career-advice/things-to-consider-when-choosing-a-university
@@ -523,6 +527,7 @@ https://arden.ac.uk/knowledge-base/latest-news/arden-university-launches-new-cam
 https://arden.ac.uk/knowledge-base/latest-news/arden-university-opens-in-newcastle
 https://arden.ac.uk/knowledge-base/latest-news/arden-university-presents-award-wea-awards
 https://arden.ac.uk/knowledge-base/latest-news/arden-university-secures-80-per-cent-student-satisfaction-student-survey
+https://arden.ac.uk/knowledge-base/latest-news/arden-university-shortlisted-for-apprenticeship-provider-of-the-year-2027
 https://arden.ac.uk/knowledge-base/latest-news/arden-university-shortlisted-prestigious-award-EducationInvestor
 https://arden.ac.uk/knowledge-base/latest-news/arden-university-signs-armed-forces-covenant
 https://arden.ac.uk/knowledge-base/latest-news/arden-university-statement-black-lives-matter
@@ -638,7 +643,9 @@ https://arden.ac.uk/knowledge-base/learning-styles/distance-learning/what-top-de
 https://arden.ac.uk/knowledge-base/learning-styles/do-not-press-pause
 https://arden.ac.uk/knowledge-base/learning-styles/flexible-distance-learning-pros-cons
 https://arden.ac.uk/knowledge-base/learning-styles/manage-stress-while-studying
+https://arden.ac.uk/knowledge-base/learning-styles/online-vs-blended-vs-full-time-study
 https://arden.ac.uk/knowledge-base/learning-styles/undergraduate-before-postgraduate
+https://arden.ac.uk/knowledge-base/learning-styles/what-to-expect-from-practical-assessments-at-university
 https://arden.ac.uk/knowledge-base/quizzes-and-tools/tools
 https://arden.ac.uk/knowledge-base/student-blogs
 https://arden.ac.uk/knowledge-base/student-blogs/how-to-stay-motivated-studying-online
@@ -716,8 +723,10 @@ https://arden.ac.uk/knowledge-base/student-life/how-a-degree-apprenticeship-is-h
 https://arden.ac.uk/knowledge-base/student-life/how-a-degree-apprenticeship-is-helping-me-improve-as-a-leader
 https://arden.ac.uk/knowledge-base/student-life/how-a-foundation-year-is-helping-me-return-to-studying
 https://arden.ac.uk/knowledge-base/student-life/how-i-study-while-being-an-influencer
+https://arden.ac.uk/knowledge-base/student-life/how-many-hours-should-you-study-per-week-at-university
 https://arden.ac.uk/knowledge-base/student-life/how-senior-leader-mba-helped-my-career
 https://arden.ac.uk/knowledge-base/student-life/how-to-be-a-more-sustainable-leader
+https://arden.ac.uk/knowledge-base/student-life/how-to-stay-motivated-when-studying-as-an-adult
 https://arden.ac.uk/knowledge-base/student-life/inspirational-arden-andreas
 https://arden.ac.uk/knowledge-base/student-life/interview-arden-apprenticeship-nhs-leadership
 https://arden.ac.uk/knowledge-base/student-life/interview-with-dean-of-faculty-of-stem
@@ -750,6 +759,7 @@ https://arden.ac.uk/knowledge-base/student-life/silence-your-critic-raimonda
 https://arden.ac.uk/knowledge-base/student-life/silence-your-critic-tevahn
 https://arden.ac.uk/knowledge-base/student-life/student-guides
 https://arden.ac.uk/knowledge-base/student-life/student-guides/10-tips-writing-personal-statement
+https://arden.ac.uk/knowledge-base/student-life/student-guides/how-to-fund-a-degree-as-an-adult-learner
 https://arden.ac.uk/knowledge-base/student-life/student-guides/masters-degree-career-benefits
 https://arden.ac.uk/knowledge-base/student-life/student-guides/student-city-guide-birmingham
 https://arden.ac.uk/knowledge-base/student-life/student-guides/student-city-guide-manchester
@@ -807,6 +817,7 @@ https://arden.ac.uk/knowledge-base/student-life/tips-for-balancing-work-study-al
 https://arden.ac.uk/knowledge-base/student-life/transform-with-a-flexible-degree
 https://arden.ac.uk/knowledge-base/student-life/understanding-the-uk-education-system
 https://arden.ac.uk/knowledge-base/student-life/university-not-for-me-podcast
+https://arden.ac.uk/knowledge-base/student-life/what-challenges-do-international-students-face-when-studying-in-the-uk
 https://arden.ac.uk/knowledge-base/student-life/what-it-is-like-studying-while-married
 https://arden.ac.uk/knowledge-base/student-life/what-ive-found-after-six-months-at-arden
 https://arden.ac.uk/knowledge-base/student-life/what-support-can-you-expect-at-arden
@@ -821,6 +832,7 @@ https://arden.ac.uk/knowledge-base/subject-areas/business-and-management/busines
 https://arden.ac.uk/knowledge-base/subject-areas/business-and-management/five-failures-project-management
 https://arden.ac.uk/knowledge-base/subject-areas/business-and-management/invest-mba-invest-your-future
 https://arden.ac.uk/knowledge-base/subject-areas/business-and-management/is-an-mba-worth-it
+https://arden.ac.uk/knowledge-base/subject-areas/business-and-management/what-can-you-do-with-a-business-management-degree
 https://arden.ac.uk/knowledge-base/subject-areas/computing-and-it
 https://arden.ac.uk/knowledge-base/subject-areas/computing-and-it/6-must-see-films-tech-fans
 https://arden.ac.uk/knowledge-base/subject-areas/computing-and-it/computing-subject-spotlight
@@ -837,6 +849,7 @@ https://arden.ac.uk/knowledge-base/subject-areas/criminology-and-law/why-study-l
 https://arden.ac.uk/knowledge-base/subject-areas/data-analytics
 https://arden.ac.uk/knowledge-base/subject-areas/data-analytics/5-reasons-why-you-should-study-data-analytics
 https://arden.ac.uk/knowledge-base/subject-areas/data-analytics/five-top-reads-data-analytics-lovers
+https://arden.ac.uk/knowledge-base/subject-areas/data-analytics/is-data-analytics-degree-worth-it-2026
 https://arden.ac.uk/knowledge-base/subject-areas/data-analytics/subject-spotlight-data-analytics
 https://arden.ac.uk/knowledge-base/subject-areas/engineering
 https://arden.ac.uk/knowledge-base/subject-areas/finance-and-hrm

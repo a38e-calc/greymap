@@ -1882,7 +1882,6 @@ https://www.qa.com/course-catalogue/courses/red-hat-openshift-developer-ii-build
 https://www.qa.com/course-catalogue/courses/red-hat-openshift-development-i-introduction-to-containers-with-podman-do188ls-do188ls/
 https://www.qa.com/course-catalogue/courses/red-hat-openshift-virtualization-administration-i-operating-virtual-machines-classroom-training-do156/
 https://www.qa.com/course-catalogue/courses/red-hat-openshift-virtualization-administration-i-operating-virtual-machines-do156ls-do156ls/
-https://www.qa.com/course-catalogue/courses/red-hat-openshift-virtualization-administration-i-operating-virtual-machines-with-exam-classroom-training-do157/
 https://www.qa.com/course-catalogue/courses/red-hat-openshift-virtualization-administration-ii-configuring-production-virtual-machines-classroom-training-do256/
 https://www.qa.com/course-catalogue/courses/red-hat-openshift-virtualization-administration-ii-configuring-production-virtual-machines-do256ls-do256ls/
 https://www.qa.com/course-catalogue/courses/red-hat-openstack-administration-i-core-operations-for-domain-operators-cl110ls-cl110ls/
