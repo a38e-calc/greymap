@@ -196,7 +196,6 @@ https://www.qa.com/apprenticeships/software-development/
 https://www.qa.com/apprenticeships/software-development/devops-engineer-level-4/
 https://www.qa.com/apprenticeships/software-development/junior-developer-level-3/
 https://www.qa.com/apprenticeships/software-development/software-engineer-level-4/
-https://www.qa.com/apprenticeships/top-apprenticeships-2026/
 https://www.qa.com/apprenticeships/what-is-an-apprenticeship/
 https://www.qa.com/apprenticeships/what-is-an-apprenticeship/apprentice-holiday-entitlement/
 https://www.qa.com/apprenticeships/what-is-an-apprenticeship/apprenticeship-funding/
@@ -2345,6 +2344,7 @@ https://www.qa.com/resources/blog/embracing-ai-in-agile-teams/
 https://www.qa.com/resources/blog/equity-vs-equality/
 https://www.qa.com/resources/blog/ethical-use-of-ai-agents-in-defence-and-national-security/
 https://www.qa.com/resources/blog/expert-spotlight-richard-beck-on-ai-governance-assurance-and-accountability/
+https://www.qa.com/resources/blog/expert-spotlight-vicky-crockett-shares-her-biggest-lessons-from-2026/
 https://www.qa.com/resources/blog/exploring-apples-private-cloud-compute/
 https://www.qa.com/resources/blog/fine-tuned-vs-plain-model-ai/
 https://www.qa.com/resources/blog/five-steps-to-prevent-an-it-outage-through-project-management/
@@ -2391,6 +2391,7 @@ https://www.qa.com/resources/blog/shadow-ai-why-it-happens-and-how-to-mitigate-t
 https://www.qa.com/resources/blog/solving-the-supply-chain-attack-challenge/
 https://www.qa.com/resources/blog/sophisticated-silent-cyber-espionage/
 https://www.qa.com/resources/blog/sustainability-and-project-management/
+https://www.qa.com/resources/blog/technology-moved-faster-than-human-behaviour-in-2026/
 https://www.qa.com/resources/blog/the-ai-skills-inflection-point-from-experiment-to-enterprise-advantage/
 https://www.qa.com/resources/blog/the-benefits-and-challenges-of-taking-a-multi-cloud-approach-in-2023/
 https://www.qa.com/resources/blog/the-dangers-of-ai-sycophancy/
@@ -2418,7 +2419,6 @@ https://www.qa.com/resources/blog/unlocking-human-potential-with-ai-training/
 https://www.qa.com/resources/blog/vibe-coding-and-the-ai-security-governance-gap/
 https://www.qa.com/resources/blog/vr-vs-ar-vs-mr-what-s-the-difference/
 https://www.qa.com/resources/blog/we-must-create-opportunity-at-every-career-stage/
-https://www.qa.com/resources/blog/web-hosting-vs-cloud-hosting-whats-the-difference/
 https://www.qa.com/resources/blog/what-2026-taught-us-about-using-ai-well/
 https://www.qa.com/resources/blog/what-are-azure-blueprints/
 https://www.qa.com/resources/blog/what-are-iaas-paas-and-saas/
@@ -2746,6 +2746,7 @@ https://www.qa.com/resources/guides/skills-gap/
 https://www.qa.com/resources/guides/top-10-cloud-storage-file-sharing-services/
 https://www.qa.com/resources/guides/types-of-ai-explained/
 https://www.qa.com/resources/guides/vmware-cloud-foundation-90-and-52/
+https://www.qa.com/resources/guides/web-hosting-vs-cloud-hosting-whats-the-difference/
 https://www.qa.com/resources/guides/what-is-a-user-story/
 https://www.qa.com/resources/guides/what-is-ai-governance/
 https://www.qa.com/resources/guides/what-is-ansible/
