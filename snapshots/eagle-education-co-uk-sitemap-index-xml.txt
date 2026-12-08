@@ -3,7 +3,6 @@ https://www.eagle-education.co.uk/aat/
 https://www.eagle-education.co.uk/aat/bookkeeping/
 https://www.eagle-education.co.uk/aat/bookkeeping/level-2-certificate/
 https://www.eagle-education.co.uk/aat/bookkeeping/level-3-certificate/
-https://www.eagle-education.co.uk/aat/free-tutor-sessions/
 https://www.eagle-education.co.uk/aat/level-2-certificate/
 https://www.eagle-education.co.uk/aat/level-3-diploma/
 https://www.eagle-education.co.uk/aat/level-4-diploma-professional-accounting-technicians/
@@ -11,7 +10,6 @@ https://www.eagle-education.co.uk/aat/level-4-diploma/
 https://www.eagle-education.co.uk/aat/syllabus-guidance/
 https://www.eagle-education.co.uk/about/
 https://www.eagle-education.co.uk/about/accountancy/
-https://www.eagle-education.co.uk/about/accountancy/bookkeeper/
 https://www.eagle-education.co.uk/acca/
 https://www.eagle-education.co.uk/acca/applied-knowledge/
 https://www.eagle-education.co.uk/acca/applied-skills/
@@ -179,6 +177,7 @@ https://www.eagle-education.co.uk/cima/professional-strategic/
 https://www.eagle-education.co.uk/complaints-policy/
 https://www.eagle-education.co.uk/contact/
 https://www.eagle-education.co.uk/contact/preference-management/
+https://www.eagle-education.co.uk/contact/send-us-an-enquiry/
 https://www.eagle-education.co.uk/digital-accessibility-statement/
 https://www.eagle-education.co.uk/eagle/
 https://www.eagle-education.co.uk/eagle/53106/
@@ -274,9 +273,9 @@ https://www.eagle-education.co.uk/inspiration/women-empowering-women-in-finance-
 https://www.eagle-education.co.uk/inspiration/you-re-never-too-old-to-qualify-as-an-accounting-professional/
 https://www.eagle-education.co.uk/modern-slavery-statement/
 https://www.eagle-education.co.uk/my-account/
+https://www.eagle-education.co.uk/policies/
 https://www.eagle-education.co.uk/pricing/aat/
 https://www.eagle-education.co.uk/pricing/acca/
-https://www.eagle-education.co.uk/pricing/cima/
 https://www.eagle-education.co.uk/pricing/how-our-subscription-works/
 https://www.eagle-education.co.uk/shop/
 https://www.eagle-education.co.uk/sitemap/
@@ -323,5 +322,8 @@ https://www.eagle-education.co.uk/study-tips/ways-to-study-acca/
 https://www.eagle-education.co.uk/study-tips/webinar-aat-study-tips-with-rachel-harris/
 https://www.eagle-education.co.uk/study-tips/what-can-you-expect-from-our-subscription-accountancy-courses/
 https://www.eagle-education.co.uk/study-tips/what-support-do-you-get-with-eagle/
+https://www.eagle-education.co.uk/subscription-cancelled/
+https://www.eagle-education.co.uk/subscription-changed/
+https://www.eagle-education.co.uk/subscription-reactivated/
 https://www.eagle-education.co.uk/terms-conditions/
 https://www.eagle-education.co.uk/thank-you/

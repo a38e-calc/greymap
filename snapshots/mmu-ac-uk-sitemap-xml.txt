@@ -660,6 +660,7 @@ https://mmu.ac.uk/about-us/professional-services/uta/student-induction-and-trans
 https://mmu.ac.uk/about-us/professional-services/uta/teaching
 https://mmu.ac.uk/about-us/professional-services/uta/teaching/agree-disagree-when-great-minds-dont-think-alike
 https://mmu.ac.uk/about-us/professional-services/uta/teaching/ai-in-education
+https://mmu.ac.uk/about-us/professional-services/uta/teaching/large-group-teaching
 https://mmu.ac.uk/about-us/professional-services/uta/teaching/new-to-teaching
 https://mmu.ac.uk/about-us/professional-services/uta/teaching/peer-observation
 https://mmu.ac.uk/about-us/professional-services/uta/teaching/personal-tutoring
@@ -677,8 +678,8 @@ https://mmu.ac.uk/accessibility
 https://mmu.ac.uk/accommodation/chandos-house-private-partner
 https://mmu.ac.uk/accommodation/current-students
 https://mmu.ac.uk/accommodation/mill-point-private-partner
-https://mmu.ac.uk/accounting-finance-manager-employer-resources-page
 https://mmu.ac.uk/ad-1760-z-listing
+https://mmu.ac.uk/ai-and-automation-teaching-dates
 https://mmu.ac.uk/alumni
 https://mmu.ac.uk/alumni/benefits-and-discounts
 https://mmu.ac.uk/alumni/benefits/certificates
@@ -2737,6 +2738,7 @@ https://mmu.ac.uk/individual-profile/catherine
 https://mmu.ac.uk/individual-profile/catrin-griffith-jones
 https://mmu.ac.uk/individual-profile/chantelle-dixon
 https://mmu.ac.uk/individual-profile/chantelle-minchin
+https://mmu.ac.uk/individual-profile/charlie-goodman
 https://mmu.ac.uk/individual-profile/charlie-kentish
 https://mmu.ac.uk/individual-profile/charlotte-jones
 https://mmu.ac.uk/individual-profile/charlotte-kong
@@ -3762,7 +3764,6 @@ https://mmu.ac.uk/language-centre/pre-sessional-english/assessments
 https://mmu.ac.uk/language-centre/pre-sessional-english/course-content
 https://mmu.ac.uk/language-centre/pre-sessional-english/entry-requirements
 https://mmu.ac.uk/language-centre/pre-sessional-english/faqs
-https://mmu.ac.uk/large-group-teaching
 https://mmu.ac.uk/legal
 https://mmu.ac.uk/legal-and-policies/recognition-of-prior-learning
 https://mmu.ac.uk/legal/constitutional-legal-matters
@@ -4885,6 +4886,7 @@ https://mmu.ac.uk/study/apprenticeships/guide-parents-and-carers
 https://mmu.ac.uk/study/apprenticeships/international-network
 https://mmu.ac.uk/study/apprenticeships/open-evening-resources
 https://mmu.ac.uk/study/apprenticeships/resources
+https://mmu.ac.uk/study/apprenticeships/resources/accounting-finance-manager
 https://mmu.ac.uk/study/apprenticeships/resources/advanced-clinical-practitioner
 https://mmu.ac.uk/study/apprenticeships/resources/ai-automation-practitioner
 https://mmu.ac.uk/study/apprenticeships/resources/apprenticeship-employer-handbook

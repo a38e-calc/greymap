@@ -2428,7 +2428,6 @@ https://www.qa.com/resources/blog/what-if-the-uk-government-ai-action-plan-actua
 https://www.qa.com/resources/blog/what-is-a-ddos-attack/
 https://www.qa.com/resources/blog/what-is-a-pmo/
 https://www.qa.com/resources/blog/what-is-a-product-roadmap/
-https://www.qa.com/resources/blog/what-is-agile/
 https://www.qa.com/resources/blog/what-is-amazon-rds-features-pricing-and-integration-with-postgresql/
 https://www.qa.com/resources/blog/what-is-cognito-in-aws/
 https://www.qa.com/resources/blog/what-is-docker/
@@ -2748,6 +2747,7 @@ https://www.qa.com/resources/guides/types-of-ai-explained/
 https://www.qa.com/resources/guides/vmware-cloud-foundation-90-and-52/
 https://www.qa.com/resources/guides/web-hosting-vs-cloud-hosting-whats-the-difference/
 https://www.qa.com/resources/guides/what-is-a-user-story/
+https://www.qa.com/resources/guides/what-is-agile/
 https://www.qa.com/resources/guides/what-is-ai-governance/
 https://www.qa.com/resources/guides/what-is-ansible/
 https://www.qa.com/resources/guides/what-is-azure-data-factory/

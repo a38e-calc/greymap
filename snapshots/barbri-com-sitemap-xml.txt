@@ -660,6 +660,7 @@ https://www.barbri.com/course/professional-development/cle/ai-in-healthcare-ma-r
 https://www.barbri.com/course/professional-development/cle/ai-in-healthcare-ma-regulatory-risks-due-diligence-and-deal_2026-06-18
 https://www.barbri.com/course/professional-development/cle/ai-in-healthcare-navigating-regulatory-challenges-legal-cons_2025-11-19
 https://www.barbri.com/course/professional-development/cle/ai-in-mental-healthcare-new-state-laws-impacting-the-use-of_2026-07-21
+https://www.barbri.com/course/professional-development/cle/ai-in-patent-practice-drafting-searching-and-reviewing-witho_2027-02-04
 https://www.barbri.com/course/professional-development/cle/ai-in-personal-injury-litigation-practical-guidance-for-avoi_2025-11-21
 https://www.barbri.com/course/professional-development/cle/ai-in-private-equity-navigating-the-opportunities-risks-and_2024-01-09
 https://www.barbri.com/course/professional-development/cle/ai-in-real-world-litigation-scenarios-understanding-litigati_2024-06-04
@@ -2067,6 +2068,7 @@ https://www.barbri.com/course/professional-development/cle/exercising-remedies-a
 https://www.barbri.com/course/professional-development/cle/exit-financing-in-chapter-11-bankruptcy-debt-equity-and-comb_2023-09-13
 https://www.barbri.com/course/professional-development/cle/expanded-merger-review-under-the-biden-ftc-implications-for_2022-02-16
 https://www.barbri.com/course/professional-development/cle/expanded-sec-remedies-under-the-national-defense-authorizati_2021-03-16
+https://www.barbri.com/course/professional-development/cle/expanding-bank-charter-access-occ-rule-changes-digital-asset_2027-01-27
 https://www.barbri.com/course/professional-development/cle/expanding-government-action-exclusion-insurer-and-policyhold_2025-08-28
 https://www.barbri.com/course/professional-development/cle/expanding-value-of-eeoc-charge-conciliation-new-rules-for-in_2021-01-13
 https://www.barbri.com/course/professional-development/cle/expediting-environmental-reviews-of-infrastructure-under-new_2020-09-23
@@ -3848,6 +3850,7 @@ https://www.barbri.com/course/professional-development/cle/responding-to-insuran
 https://www.barbri.com/course/professional-development/cle/responding-to-trademark-office-actions-raising-specimen-refu_2024-01-30
 https://www.barbri.com/course/professional-development/cle/restaurant-purchase-and-sale-transactions-due-diligence-and_2026-09-16
 https://www.barbri.com/course/professional-development/cle/restrictions-on-noncompetes-recent-ftc-developments-on-wage_2022-10-26
+https://www.barbri.com/course/professional-development/cle/restrictive-covenant-litigation-in-commercial-real-estate-cl_2027-02-04
 https://www.barbri.com/course/professional-development/cle/restructuring-franchise-businesses-in-chapter-11-enhancing-l_2023-12-13
 https://www.barbri.com/course/professional-development/cle/restructuring-healthcare-entities-in-bankruptcy-unique-chall_2017-11-15
 https://www.barbri.com/course/professional-development/cle/restructuring-private-credit-loans-navigating-covenantlite-l_2025-03-26
@@ -6010,6 +6013,7 @@ https://www.barbri.com/resources/four-ways-to-brief-cases-even-faster
 https://www.barbri.com/resources/free-bar-exam-digest
 https://www.barbri.com/resources/free-extended-bar-exam-guide
 https://www.barbri.com/resources/free-solicitor-career-guide
+https://www.barbri.com/resources/frettens-growing-its-own-solicitors-through-the-sqe-1
 https://www.barbri.com/resources/from-2l-to-rising-3l-setting-up-final-law-school-year-success
 https://www.barbri.com/resources/from-ai-adoption-to-ai-readiness-how-legal-organizations-are-preparing-the-next-generation-of-talent
 https://www.barbri.com/resources/from-ai-anxiety-to-human-advantage-what-300-legal-professionals-reveal-about-career-success-in-2026
@@ -6035,6 +6039,7 @@ https://www.barbri.com/resources/hall-stott-webinar
 https://www.barbri.com/resources/have-a-us-master-of-laws-llm-degree-get-admitted-to-the-florida-bar
 https://www.barbri.com/resources/have-individual-learning-needs-yes-you-can-do-the-sqe
 https://www.barbri.com/resources/having-an-onboarding-checklist-why-first-impressions-matter
+https://www.barbri.com/resources/hidden-costs-of-law-school
 https://www.barbri.com/resources/higher-rights-of-audience-civil-or-criminal
 https://www.barbri.com/resources/historic-lsat-score-conversions
 https://www.barbri.com/resources/how-2ls-3ls-use-west-academic-study-aids-to-master-case-law

@@ -393,6 +393,7 @@ https://www.solent.ac.uk/about/our-policies-and-legal-information/finance-inform
 https://www.solent.ac.uk/about/our-policies-and-legal-information/finance-information/financial-statements
 https://www.solent.ac.uk/about/our-policies-and-legal-information/finance-information/procurement-and-suppliers
 https://www.solent.ac.uk/about/our-policies-and-legal-information/finance-information/terms-and-conditions-of-purchase
+https://www.solent.ac.uk/about/our-policies-and-legal-information/policies/access-participation-plans
 https://www.solent.ac.uk/about/our-policies-and-legal-information/policies/anti-bribery-policy
 https://www.solent.ac.uk/about/our-policies-and-legal-information/policies/data-protection-freedom-of-information
 https://www.solent.ac.uk/about/our-policies-and-legal-information/policies/equality-diversity-policy
@@ -400,7 +401,6 @@ https://www.solent.ac.uk/about/our-policies-and-legal-information/policies/freed
 https://www.solent.ac.uk/about/our-policies-and-legal-information/policies/harassment-and-sexual-misconduct-policy
 https://www.solent.ac.uk/about/our-policies-and-legal-information/policies/public-information-policy
 https://www.solent.ac.uk/about/our-policies-and-legal-information/policies/quality-assurance-policy
-https://www.solent.ac.uk/about/our-policies-and-legal-information/policies/university-access-agreements
 https://www.solent.ac.uk/about/our-policies-and-legal-information/public-information/governors-handbook
 https://www.solent.ac.uk/about/our-policies-and-legal-information/public-information/key-information-sets
 https://www.solent.ac.uk/about/our-policies-and-legal-information/public-information/publication-scheme
@@ -2081,6 +2081,7 @@ https://www.solent.ac.uk/media-hub/news/computing-students-compete-in-uk-wide-ma
 https://www.solent.ac.uk/media-hub/news/connections-art-exhibition-to-launch-in-the-heart-of-the-southamptons-cultural-quarter
 https://www.solent.ac.uk/media-hub/news/countdown-to-clearing
 https://www.solent.ac.uk/media-hub/news/creating-a-shared-model-to-support-vulnerable-young-people
+https://www.solent.ac.uk/media-hub/news/creating-film-ready-visual-effects-through-live-briefs
 https://www.solent.ac.uk/media-hub/news/creative-director-receives-honorary-fellowship
 https://www.solent.ac.uk/media-hub/news/creative-industries-at-solent-soar-in-national-rankings
 https://www.solent.ac.uk/media-hub/news/creative-students-thrive-at-solent

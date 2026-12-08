@@ -451,10 +451,8 @@ https://www.balticapprenticeships.com/how-to-choose-an-apprenticeship-provider/d
 https://www.balticapprenticeships.com/information-advice-and-guidance/
 https://www.balticapprenticeships.com/insights-partners/
 https://www.balticapprenticeships.com/insights-partners/insights-partner-form/
-https://www.balticapprenticeships.com/internal-vacancies/ai-coach/
 https://www.balticapprenticeships.com/internal-vacancies/graduate-ai-coach/
 https://www.balticapprenticeships.com/internal-vacancies/junior-it-coach-3/
-https://www.balticapprenticeships.com/internal-vacancies/senior-ai-coach/
 https://www.balticapprenticeships.com/it-apprenticeships/
 https://www.balticapprenticeships.com/jam-webapp-test/
 https://www.balticapprenticeships.com/levy-share-scheme/
@@ -687,7 +685,6 @@ https://www.balticapprenticeships.com/vacancies/
 https://www.balticapprenticeships.com/vacancy/j-014616/
 https://www.balticapprenticeships.com/vacancy/j-014655/
 https://www.balticapprenticeships.com/vacancy/j-014670/
-https://www.balticapprenticeships.com/vacancy/j-014683/
 https://www.balticapprenticeships.com/vacancy/j-014714/
 https://www.balticapprenticeships.com/vacancy/j-014716/
 https://www.balticapprenticeships.com/vacancy/j-014739/
@@ -702,7 +699,6 @@ https://www.balticapprenticeships.com/vacancy/j-014804/
 https://www.balticapprenticeships.com/vacancy/j-014816/
 https://www.balticapprenticeships.com/vacancy/j-014822/
 https://www.balticapprenticeships.com/vacancy/j-014823/
-https://www.balticapprenticeships.com/vacancy/j-014824/
 https://www.balticapprenticeships.com/vacancy/j-014826/
 https://www.balticapprenticeships.com/vacancy/j-014830/
 https://www.balticapprenticeships.com/vacancy/j-014831/
@@ -710,7 +706,6 @@ https://www.balticapprenticeships.com/vacancy/j-014833/
 https://www.balticapprenticeships.com/vacancy/j-014834/
 https://www.balticapprenticeships.com/vacancy/j-014837/
 https://www.balticapprenticeships.com/vacancy/j-014841/
-https://www.balticapprenticeships.com/vacancy/j-014844/
 https://www.balticapprenticeships.com/vacancy/j-014846/
 https://www.balticapprenticeships.com/vacancy/j-014847/
 https://www.balticapprenticeships.com/vacancy/j-014850/
@@ -738,6 +733,7 @@ https://www.balticapprenticeships.com/vacancy/j-014890/
 https://www.balticapprenticeships.com/vacancy/j-014891/
 https://www.balticapprenticeships.com/vacancy/j-014892/
 https://www.balticapprenticeships.com/vacancy/j-014894/
+https://www.balticapprenticeships.com/vacancy/j-014896/
 https://www.balticapprenticeships.com/vacancy/j-014898/
 https://www.balticapprenticeships.com/vacancy/j-014901/
 https://www.balticapprenticeships.com/vacancy/j-014902/

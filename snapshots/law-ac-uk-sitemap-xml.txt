@@ -97,6 +97,7 @@ https://www.law.ac.uk/about/press-releases/christmas-lights-law/
 https://www.law.ac.uk/about/press-releases/ciarb-partnership/
 https://www.law.ac.uk/about/press-releases/clifford-chance-provider/
 https://www.law.ac.uk/about/press-releases/common-contract-terms/
+https://www.law.ac.uk/about/press-releases/communication-and-critical-thinking-trump-ai/
 https://www.law.ac.uk/about/press-releases/conveyancing-experts-buying-house/
 https://www.law.ac.uk/about/press-releases/corporation-tax-increase-tips/
 https://www.law.ac.uk/about/press-releases/david-gauke-lord-chancellor-podcast/
@@ -616,7 +617,7 @@ https://www.law.ac.uk/resources/blog/a-level-results-advice/
 https://www.law.ac.uk/resources/blog/a-world-of-opportunity-an-interview-with-international-alumni-ambassador-for-cyprus-christos-heracleous/
 https://www.law.ac.uk/resources/blog/academically-speaking-with-ali-wylie/
 https://www.law.ac.uk/resources/blog/academically-speaking-with-andrew-grice/
-https://www.law.ac.uk/resources/blog/academically-speaking-with-carson-arthur/
+https://www.law.ac.uk/resources/blog/academically-speaking-with-carson-arthur2/
 https://www.law.ac.uk/resources/blog/academically-speaking-with-connor-raine/
 https://www.law.ac.uk/resources/blog/academically-speaking-with-danielle-damm/
 https://www.law.ac.uk/resources/blog/academically-speaking-with-douglas-lloyd/
@@ -632,6 +633,7 @@ https://www.law.ac.uk/resources/blog/academically-speaking-with-luke-hubbard/
 https://www.law.ac.uk/resources/blog/academically-speaking-with-max-thistlethwaite/
 https://www.law.ac.uk/resources/blog/academically-speaking-with-natasha-lindsay/
 https://www.law.ac.uk/resources/blog/academically-speaking-with-nicola-taylor-brown/
+https://www.law.ac.uk/resources/blog/academically-speaking-with-nigel-booth/
 https://www.law.ac.uk/resources/blog/academically-speaking-with-paul-sant/
 https://www.law.ac.uk/resources/blog/academically-speaking-with-rejwan-bin-sulaiman/
 https://www.law.ac.uk/resources/blog/academically-speaking-with-stuart-ailion/
