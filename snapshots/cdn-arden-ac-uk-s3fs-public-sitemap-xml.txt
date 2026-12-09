@@ -148,8 +148,6 @@ https://arden.ac.uk/berlin/our-courses/postgraduate/masters/msc-strategic-digita
 https://arden.ac.uk/berlin/our-courses/postgraduate/masters/msc-strategic-human-resource-management
 https://arden.ac.uk/berlin/our-courses/postgraduate/masters/msc-supply-chain-management-and-logistics
 https://arden.ac.uk/berlin/our-courses/undergraduate
-https://arden.ac.uk/berlin/our-courses/undergraduate/ba-hons-business-management-top-up
-https://arden.ac.uk/berlin/our-courses/undergraduate/bsc-computing-top-up
 https://arden.ac.uk/berlin/our-courses/undergraduate/business-degrees/ba-hons-business-management
 https://arden.ac.uk/berlin/our-courses/undergraduate/business-degrees/ba-hons-business-management-human-resource-management
 https://arden.ac.uk/berlin/our-courses/undergraduate/business-degrees/ba-hons-business-management-marketing
@@ -646,7 +644,6 @@ https://arden.ac.uk/knowledge-base/learning-styles/manage-stress-while-studying
 https://arden.ac.uk/knowledge-base/learning-styles/online-vs-blended-vs-full-time-study
 https://arden.ac.uk/knowledge-base/learning-styles/undergraduate-before-postgraduate
 https://arden.ac.uk/knowledge-base/learning-styles/what-to-expect-from-practical-assessments-at-university
-https://arden.ac.uk/knowledge-base/quizzes-and-tools/tools
 https://arden.ac.uk/knowledge-base/student-blogs
 https://arden.ac.uk/knowledge-base/student-blogs/how-to-stay-motivated-studying-online
 https://arden.ac.uk/knowledge-base/student-blogs/managing-academic-stress-at-work
@@ -739,7 +736,6 @@ https://arden.ac.uk/knowledge-base/student-life/london
 https://arden.ac.uk/knowledge-base/student-life/london/4-reasons-study-ealing
 https://arden.ac.uk/knowledge-base/student-life/london/what-to-expect-as-a-university-student-living-in-london
 https://arden.ac.uk/knowledge-base/student-life/managing-finances-as-a-student
-https://arden.ac.uk/knowledge-base/student-life/manchester
 https://arden.ac.uk/knowledge-base/student-life/marketing-101-ultimate-career-guide
 https://arden.ac.uk/knowledge-base/student-life/match-your-degree-with-employer-demand-alison-watson
 https://arden.ac.uk/knowledge-base/student-life/meet-christopher-inspirational-academic-skills-tutor
@@ -851,7 +847,6 @@ https://arden.ac.uk/knowledge-base/subject-areas/data-analytics/5-reasons-why-yo
 https://arden.ac.uk/knowledge-base/subject-areas/data-analytics/five-top-reads-data-analytics-lovers
 https://arden.ac.uk/knowledge-base/subject-areas/data-analytics/is-data-analytics-degree-worth-it-2026
 https://arden.ac.uk/knowledge-base/subject-areas/data-analytics/subject-spotlight-data-analytics
-https://arden.ac.uk/knowledge-base/subject-areas/engineering
 https://arden.ac.uk/knowledge-base/subject-areas/finance-and-hrm
 https://arden.ac.uk/knowledge-base/subject-areas/finance-and-hrm/6-careers-pursue-accounting-and-finance-degree
 https://arden.ac.uk/knowledge-base/subject-areas/finance-and-hrm/hr-trends-dr-syed-tarek
@@ -872,7 +867,6 @@ https://arden.ac.uk/knowledge-base/subject-areas/how-long-is-psychology-degree
 https://arden.ac.uk/knowledge-base/subject-areas/how-to-choose-best-supply-chain-management-masters-degree
 https://arden.ac.uk/knowledge-base/subject-areas/jobs-with-business-degree
 https://arden.ac.uk/knowledge-base/subject-areas/jobs-with-health-and-social-care-degree
-https://arden.ac.uk/knowledge-base/subject-areas/marketing
 https://arden.ac.uk/knowledge-base/subject-areas/psychology
 https://arden.ac.uk/knowledge-base/subject-areas/psychology-sociology/4-careers-psychology-degree
 https://arden.ac.uk/knowledge-base/subject-areas/psychology-sociology/5-ways-your-brain-tricks-you
@@ -892,17 +886,11 @@ https://arden.ac.uk/knowledge-base/subject-areas/psychology-sociology/twin-resea
 https://arden.ac.uk/knowledge-base/subject-areas/psychology-sociology/what-if-im-my-own-worst-critic
 https://arden.ac.uk/knowledge-base/subject-areas/psychology-what-can-i-do-with-bsc-psychology
 https://arden.ac.uk/knowledge-base/subject-areas/psychology/psychology-of-success
-https://arden.ac.uk/knowledge-base/trending-topics/christmas
-https://arden.ac.uk/knowledge-base/trending-topics/clearing
-https://arden.ac.uk/knowledge-base/trending-topics/fun-reads
-https://arden.ac.uk/knowledge-base/trending-topics/inspiration
-https://arden.ac.uk/knowledge-base/trending-topics/things-to-do
 https://arden.ac.uk/knowledge-base/virtual-events-webinars
 https://arden.ac.uk/knowledge-base/virtual-events-webinars/dont-press-pause
 https://arden.ac.uk/knowledge-base/virtual-events-webinars/guide-to-blended-learning
 https://arden.ac.uk/knowledge-base/virtual-events-webinars/past-events
 https://arden.ac.uk/knowledge-base/virtual-events-webinars/upcoming-events
-https://arden.ac.uk/knowledge-base/virtual-events-webinars/virtual-events
 https://arden.ac.uk/knowledge-base/virtual-events-webinars/webinars
 https://arden.ac.uk/knowledge-base/whats-your-perfect-career-quiz
 https://arden.ac.uk/knowledge-base/which-blended-learning-degree-right-you
@@ -1054,7 +1042,6 @@ https://arden.ac.uk/our-courses/undergraduate/law-degrees/llb-hons
 https://arden.ac.uk/our-courses/undergraduate/law-degrees/llb-hons1
 https://arden.ac.uk/our-courses/undergraduate/marketing-degree/bsc-hons-digital-marketing
 https://arden.ac.uk/our-courses/undergraduate/marketing-degree/bsc-hons-digital-marketing-foundation-degree
-https://arden.ac.uk/our-courses/undergraduate/psychology-degrees/ba-hons-hrm-psychology1
 https://arden.ac.uk/our-courses/undergraduate/psychology-degrees/bsc-hons-psychology-bps
 https://arden.ac.uk/our-courses/undergraduate/psychology-degrees/bsc-hons-psychology-bps1
 https://arden.ac.uk/our-courses/undergraduate/psychology-degrees/bsc-hons-psychology-counselling

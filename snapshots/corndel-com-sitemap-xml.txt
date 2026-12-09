@@ -81,10 +81,12 @@ https://www.corndel.com/degree-apprenticeships
 https://www.corndel.com/degree-apprenticeships-policies
 https://www.corndel.com/events-and-webinars
 https://www.corndel.com/events-and-webinars/ai-and-the-future-of-doing-good-webinar
+https://www.corndel.com/events-and-webinars/ai-maturity-from-possibility-to-impact
 https://www.corndel.com/events-and-webinars/confident-decisions-in-complex-times
 https://www.corndel.com/events-and-webinars/data-skills-in-an-age-of-ai-acceleration
 https://www.corndel.com/events-and-webinars/empowering-change-for-the-future-of-work-with-microsoft
 https://www.corndel.com/events-and-webinars/leading-ai-adoption-at-scale
+https://www.corndel.com/events-and-webinars/leading-what-you-cant-see-the-leadership-challenge-of-ai-adoption
 https://www.corndel.com/events-and-webinars/leading-with-ai-copilot-and-culture
 https://www.corndel.com/events-and-webinars/leading-with-ai-webinar-series
 https://www.corndel.com/events-and-webinars/national-apprenticeship-week-2026
@@ -137,6 +139,7 @@ https://www.corndel.com/news/expanding-horizons-how-real-ai-tools-are-turning-cu
 https://www.corndel.com/news/expanding-the-corndel-imperial-partnership
 https://www.corndel.com/news/from-policy-to-performance-how-apprenticeship-units-will-help-employers-build-critical-skills
 https://www.corndel.com/news/from-policy-to-practice-what-the-autumn-budget-2025-means-for-employers
+https://www.corndel.com/news/how-to-spot-high-value-ai-opportunities
 https://www.corndel.com/news/human-ai-turning-strategy-into-action
 https://www.corndel.com/news/human-oversight-and-ai
 https://www.corndel.com/news/leading-ai-adoption-turning-ambition-into-action

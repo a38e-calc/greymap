@@ -679,7 +679,7 @@ https://mmu.ac.uk/accommodation/chandos-house-private-partner
 https://mmu.ac.uk/accommodation/current-students
 https://mmu.ac.uk/accommodation/mill-point-private-partner
 https://mmu.ac.uk/ad-1760-z-listing
-https://mmu.ac.uk/ai-and-automation-teaching-dates
+https://mmu.ac.uk/aj-bell-case-study
 https://mmu.ac.uk/alumni
 https://mmu.ac.uk/alumni/benefits-and-discounts
 https://mmu.ac.uk/alumni/benefits/certificates
@@ -1472,8 +1472,12 @@ https://mmu.ac.uk/graduation/after/certificates-and-transcripts
 https://mmu.ac.uk/graduation/after/video-archive
 https://mmu.ac.uk/graduation/after/video-archive/2023
 https://mmu.ac.uk/graduation/after/video-archive/2026
+https://mmu.ac.uk/graduation/before/book-your-place-guest-tickets
+https://mmu.ac.uk/graduation/ceremony-schedule
 https://mmu.ac.uk/graduation/class/2020
 https://mmu.ac.uk/graduation/grad-stream-test
+https://mmu.ac.uk/graduation/on-the-day
+https://mmu.ac.uk/graduation/on-the-day/watch-online
 https://mmu.ac.uk/graduation/welcome
 https://mmu.ac.uk/graduationguide
 https://mmu.ac.uk/hidden-histories
@@ -4920,6 +4924,7 @@ https://mmu.ac.uk/study/apprenticeships/resources/social-worker
 https://mmu.ac.uk/study/apprenticeships/subcontracting-policy
 https://mmu.ac.uk/study/apprenticeships/timetables/accounting-finance-manager
 https://mmu.ac.uk/study/apprenticeships/timetables/advanced-clinical-practitioner
+https://mmu.ac.uk/study/apprenticeships/timetables/ai-and-automation
 https://mmu.ac.uk/study/apprenticeships/timetables/corporate-responsibility-sustainability-practitioner
 https://mmu.ac.uk/study/apprenticeships/timetables/creative-digital-design-professional
 https://mmu.ac.uk/study/apprenticeships/timetables/digital-and-technology-solutions-specialist
@@ -5247,7 +5252,7 @@ https://mmu.ac.uk/study/international/study-abroad/funding
 https://mmu.ac.uk/study/international/study-abroad/guide
 https://mmu.ac.uk/study/international/study-abroad/how-to-apply
 https://mmu.ac.uk/study/international/study-abroad/how-to-apply/guidance
-https://mmu.ac.uk/study/international/study-abroad/offer-holders/study-abroad-turing-scheme-funded
+https://mmu.ac.uk/study/international/study-abroad/offer-holders/turing-scheme-funded
 https://mmu.ac.uk/study/international/study-abroad/prepare-to-travel
 https://mmu.ac.uk/study/international/study-abroad/support-to-study-abroad
 https://mmu.ac.uk/study/international/study-abroad/support-while-abroad

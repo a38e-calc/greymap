@@ -21,7 +21,6 @@ https://www.balticapprenticeships.com/?post_type=course&p=37803
 https://www.balticapprenticeships.com/?post_type=course&p=37804
 https://www.balticapprenticeships.com/?post_type=course&p=37808
 https://www.balticapprenticeships.com/?post_type=course&p=37814
-https://www.balticapprenticeships.com/?post_type=course&p=38068
 https://www.balticapprenticeships.com/?post_type=course&p=40955
 https://www.balticapprenticeships.com/?post_type=course&p=41056
 https://www.balticapprenticeships.com/?post_type=course&p=41081
@@ -142,7 +141,6 @@ https://www.balticapprenticeships.com/blog/comptia-apprenticeship-partnership/
 https://www.balticapprenticeships.com/blog/continuing-professional-development-after-your-apprentice-completes-their-programme/
 https://www.balticapprenticeships.com/blog/cost-of-staff-training-how-much-does-it-cost-to-train-your-employees/
 https://www.balticapprenticeships.com/blog/course-category/ai/
-https://www.balticapprenticeships.com/blog/course-category/black-friday/
 https://www.balticapprenticeships.com/blog/course-category/data/
 https://www.balticapprenticeships.com/blog/course-category/it/
 https://www.balticapprenticeships.com/blog/cpd-for-network-engineers-professional-development-training-options/
@@ -418,6 +416,7 @@ https://www.balticapprenticeships.com/course/comptia-security-2/
 https://www.balticapprenticeships.com/course/comptia-security-3/
 https://www.balticapprenticeships.com/course/comptia-security/
 https://www.balticapprenticeships.com/course/introduction-to-microsoft-365-and-ai-administration/
+https://www.balticapprenticeships.com/course/itil-foundation-certification/
 https://www.balticapprenticeships.com/course/microsoft-azure-fundamentals-2/
 https://www.balticapprenticeships.com/course/microsoft-azure-fundamentals-3/
 https://www.balticapprenticeships.com/course/microsoft-power-bi-dashboard-in-a-day-2/
@@ -687,16 +686,13 @@ https://www.balticapprenticeships.com/vacancy/j-014655/
 https://www.balticapprenticeships.com/vacancy/j-014670/
 https://www.balticapprenticeships.com/vacancy/j-014714/
 https://www.balticapprenticeships.com/vacancy/j-014716/
-https://www.balticapprenticeships.com/vacancy/j-014739/
 https://www.balticapprenticeships.com/vacancy/j-014757/
 https://www.balticapprenticeships.com/vacancy/j-014772/
 https://www.balticapprenticeships.com/vacancy/j-014778/
-https://www.balticapprenticeships.com/vacancy/j-014792/
 https://www.balticapprenticeships.com/vacancy/j-014794/
 https://www.balticapprenticeships.com/vacancy/j-014795/
 https://www.balticapprenticeships.com/vacancy/j-014796/
 https://www.balticapprenticeships.com/vacancy/j-014804/
-https://www.balticapprenticeships.com/vacancy/j-014816/
 https://www.balticapprenticeships.com/vacancy/j-014822/
 https://www.balticapprenticeships.com/vacancy/j-014823/
 https://www.balticapprenticeships.com/vacancy/j-014826/
@@ -708,7 +704,6 @@ https://www.balticapprenticeships.com/vacancy/j-014837/
 https://www.balticapprenticeships.com/vacancy/j-014841/
 https://www.balticapprenticeships.com/vacancy/j-014846/
 https://www.balticapprenticeships.com/vacancy/j-014847/
-https://www.balticapprenticeships.com/vacancy/j-014850/
 https://www.balticapprenticeships.com/vacancy/j-014851/
 https://www.balticapprenticeships.com/vacancy/j-014855/
 https://www.balticapprenticeships.com/vacancy/j-014856/
@@ -728,6 +723,7 @@ https://www.balticapprenticeships.com/vacancy/j-014882/
 https://www.balticapprenticeships.com/vacancy/j-014883/
 https://www.balticapprenticeships.com/vacancy/j-014885/
 https://www.balticapprenticeships.com/vacancy/j-014886/
+https://www.balticapprenticeships.com/vacancy/j-014888/
 https://www.balticapprenticeships.com/vacancy/j-014889/
 https://www.balticapprenticeships.com/vacancy/j-014890/
 https://www.balticapprenticeships.com/vacancy/j-014891/
@@ -737,5 +733,7 @@ https://www.balticapprenticeships.com/vacancy/j-014896/
 https://www.balticapprenticeships.com/vacancy/j-014898/
 https://www.balticapprenticeships.com/vacancy/j-014901/
 https://www.balticapprenticeships.com/vacancy/j-014902/
+https://www.balticapprenticeships.com/vacancy/j-014903/
+https://www.balticapprenticeships.com/vacancy/j-014905/
 https://www.balticapprenticeships.com/why-learn-with-baltic/
 https://www.balticapprenticeships.com/workforce-transformation/

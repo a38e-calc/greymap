@@ -1098,7 +1098,6 @@ https://www.qa.com/course-catalogue/courses/cloud-sparks-writing-effective-promp
 https://www.qa.com/course-catalogue/courses/cmi-level-5-in-consultancy-cmil5c/
 https://www.qa.com/course-catalogue/courses/cmmc-foundations-qacmmcf/
 https://www.qa.com/course-catalogue/courses/coaching-for-results-mpdcfr/
-https://www.qa.com/course-catalogue/courses/cohesity-netbackup-administration-tpver_nb-a/
 https://www.qa.com/course-catalogue/courses/commercial-awareness-for-project-management-qacapfm/
 https://www.qa.com/course-catalogue/courses/communicating-for-impact-mpdce/
 https://www.qa.com/course-catalogue/courses/comptia-ai-agent-essentials-comaiae/
@@ -2030,7 +2029,6 @@ https://www.qa.com/course-catalogue/courses/using-racf-with-cics-tpracs/
 https://www.qa.com/course-catalogue/courses/using-vendor-invoice-management-for-sap-solutions-invoice-automation-tp73416/
 https://www.qa.com/course-catalogue/courses/using-zos-assembler-tpas/
 https://www.qa.com/course-catalogue/courses/value-stream-management-foundation-doivsmf/
-https://www.qa.com/course-catalogue/courses/veritas-netbackup-advanced-administration-tpver_nb-aa/
 https://www.qa.com/course-catalogue/courses/vertex-ai-agent-builder-gcpvaiab/
 https://www.qa.com/course-catalogue/courses/visual-thinking-superpowers-for-agilists-qavtsa/
 https://www.qa.com/course-catalogue/courses/vmware-aria-automation-install-configure-manage-v817-vmaaicm817/
@@ -2039,6 +2037,7 @@ https://www.qa.com/course-catalogue/courses/vmware-cloud-director-deploy-configu
 https://www.qa.com/course-catalogue/courses/vmware-cloud-foundation-automate-and-operate-v91-vmvcf91oa/
 https://www.qa.com/course-catalogue/courses/vmware-cloud-foundation-build-manage-and-secure-91-vmvcf91bms/
 https://www.qa.com/course-catalogue/courses/vmware-cloud-foundation-solution-architecture-and-design-90-vmvcf9sad/
+https://www.qa.com/course-catalogue/courses/vmware-cloud-foundation-solution-architecture-and-design-91-vmvcf91sad/
 https://www.qa.com/course-catalogue/courses/vmware-cloud-foundation-troubleshooting-v91-vmvcf91ts/
 https://www.qa.com/course-catalogue/courses/vmware-nsx-design-v4x-vmnsxd4/
 https://www.qa.com/course-catalogue/courses/vmware-nsx-install-configure-and-manage-vmwarensx4/
@@ -2156,6 +2155,7 @@ https://www.qa.com/course-catalogue/locations/virtual-on-line-psp_120/
 https://www.qa.com/course-catalogue/micro/
 https://www.qa.com/course-catalogue/micro/agentic-security-identity-and-autonomy-qaasia-m/
 https://www.qa.com/course-catalogue/micro/build-ai-agents-that-take-action-with-azure-ai-qabaiaaz-m/
+https://www.qa.com/course-catalogue/micro/defending-ai-systems-against-emerging-cyber-threats-qaaaisect-m/
 https://www.qa.com/course-catalogue/micro/designing-agentic-workflows-with-gemini-enterprise-agent-platform-not-just-code-qadawg-m/
 https://www.qa.com/course-catalogue/micro/designing-ai-agents-for-rapid-user-research-qadaiarur-m/
 https://www.qa.com/course-catalogue/micro/facilitating-sprint-planning-with-ai-agents-qafspaia-m/
@@ -2163,6 +2163,8 @@ https://www.qa.com/course-catalogue/micro/from-code-to-intent-build-your-first-k
 https://www.qa.com/course-catalogue/micro/from-runaway-spend-to-financial-control-engineering-led-finops-on-aws-qarsfcfo-m/
 https://www.qa.com/course-catalogue/micro/guardrails-not-guesswork-governing-ai-agents-at-scale-with-amazon-bedrock-qagggasab-m/
 https://www.qa.com/course-catalogue/micro/how-to-stop-bad-data-from-ruining-your-ai-strategy-qasbdrais-m/
+https://www.qa.com/course-catalogue/micro/mcp-security-architecture-and-attack-surface-qamcpaas-m/
+https://www.qa.com/course-catalogue/micro/mcp-security-defense-and-mitigations-qamcpdm-m/
 https://www.qa.com/course-catalogue/micro/multi-agent-systems-with-gemini-enterprise-agent-platform-when-one-ai-isnt-enough-qamasgem-m/
 https://www.qa.com/course-catalogue/micro/prompting-workshop-bring-your-own-ai-qabyod-m/
 https://www.qa.com/course-catalogue/micro/running-agile-teams-with-ai-agents-qarataia-m/
@@ -2588,6 +2590,7 @@ https://www.qa.com/resources/events/bridging-the-gap-harmonising-change-and-proj
 https://www.qa.com/resources/events/build-an-agent-solve-a-real-problem/
 https://www.qa.com/resources/events/building-a-data-dream-team-talking-apprenticeships-with-costa-coffee/
 https://www.qa.com/resources/events/building-ai-champions-and-driving-ai-adoption-across-your-team-levels-3-4/
+https://www.qa.com/resources/events/building-an-ai-ready-business-how-smes-are-developing-skills-for-the-future/
 https://www.qa.com/resources/events/change-management-network-rail/
 https://www.qa.com/resources/events/cmi-digital-pathways-foundation/
 https://www.qa.com/resources/events/commercial-awareness-in-project-management-network-rail/
@@ -2675,9 +2678,11 @@ https://www.qa.com/resources/events/qa-talks-the-lazarus-heist/
 https://www.qa.com/resources/events/qa-x-bedrock-basics-introduction-to-ai-prompting-for-non-profits/
 https://www.qa.com/resources/events/qa-x-coding-black-females-ace-your-assessment-centre-interview/
 https://www.qa.com/resources/events/qa-x-london-hub-harness-your-business-skills/
+https://www.qa.com/resources/events/rethinking-workforce-investment/
 https://www.qa.com/resources/events/saw25-data-ai-for-smes/
 https://www.qa.com/resources/events/saw26-the-apprenticeship-advantage-driving-roi-digital-transformation/
 https://www.qa.com/resources/events/scaling-the-infrastructure-behind-the-data-level-5-data-engineer/
+https://www.qa.com/resources/events/skills-for-the-ai-era-civil-servant/
 https://www.qa.com/resources/events/social-impact-spotlight-tracking-sroi-with-capgemini/
 https://www.qa.com/resources/events/storytelling-for-project-management/
 https://www.qa.com/resources/events/successful-change-relies-on-systems-thinking/

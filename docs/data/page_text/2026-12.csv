@@ -16530,3 +16530,3692 @@ Degree
 ### MSc Healthcare Leadership and Management [Clinical Professional]
 
 Specialise as a clinical professional healthcare leader with an MSc in Healthcare Leadership and Management [Clinical Professional] at BPP. Apply now!"
+2026-12-05,2026-12-09T19:44:56+00:00,barbri.com,https://www.barbri.com/course/professional-development/cle/insurance-insights-for-earlycareer-personal-injury-lawyers-h_2027-01-27,robots_unreadable,,0,
+2026-12-05,2026-12-09T19:44:56+00:00,barbri.com,https://www.barbri.com/course/professional-development/cle/ivf-and-assisted-reproduction-establishing-parental-rights-r_2027-01-27,robots_unreadable,,0,
+2026-12-05,2026-12-09T19:44:56+00:00,barbri.com,https://www.barbri.com/course/professional-development/cle/oil-and-gas-real-estate-transactions-structuring-and-documen_2027-02-24,robots_unreadable,,0,
+2026-12-05,2026-12-09T19:44:56+00:00,barbri.com,https://www.barbri.com/course/professional-development/cle/pricing-and-payment-terms-in-commercial-contracts-price-adju_2027-01-05,robots_unreadable,,0,
+2026-12-09,2026-12-09T19:44:59+00:00,qa.com,https://www.qa.com/course-catalogue/courses/vmware-cloud-foundation-solution-architecture-and-design-91-vmvcf91sad/,ok,VMware Cloud Foundation: Solution Architecture and Design 9.1 (VMVCF91SAD),2210,"Let’s make it work for you
+
+Talk to us
+
+Get in touch
+
+- Home
+- Browse
+- Cloud
+- VMware Cloud Foundation: Solution Architecture and Design 9.1 (VMVCF91SAD)
+
+Share
+Email Download LinkedIn Facebook Twitter
+
+New
+Cloud Infrastructure and Networking
+
+# VMware Cloud Foundation: Solution Architecture and Design 9.1
+
+Check dates Get in touch to book
+
+From £4,115 + VAT
+
+Accredited by
+
+Details
+
+Categories:
+
+Cloud Infrastructure and Networking
+
+Level:
+
+Expert
+
+Tier type:
+
+Specialist
+
+Code:
+
+VMVCF91SAD
+
+Exam:
+
+Yes - Available separately
+
+Virtual: 5 Days
+
+Overview What's included Dates Outline Learning outcomes Good to know
+
+## Overview
+
+This course provides a comprehensive exploration of the architectural constructs, design patterns, and disciplined decision-making required to design VMware Cloud Foundation (VCF) solutions at enterprise scale. Delegates will follow a logical design sequence, covering the structure of the fleet, management plane, domain and cluster layouts, and the ways tenants consume VCF services and resources. The course examines physical design considerations, including network, storage, and recovery strategies. Through a case study, participants will apply design principles to reinforce key decisions and understand their practical application. The course also addresses the application of AMPRS design qualities and the unique considerations for Private AI Foundation and Services within a VCF solution.
+
+## Prerequisites
+
+- Working knowledge of vSphere, vCenter, ESX, vSAN, and NSX networking
+- Experience with enterprise datacentre operations and solution design
+- Completion of VMware Cloud Foundation: Build, Manage, Secure and VMware Cloud Foundation: Automate and Operate courses, or equivalent experience
+
+### Target Audience
+
+This course is designed for:
+
+- Architects responsible for designing VMware Cloud Foundation solutions
+- Solution engineers involved in enterprise-scale cloud deployments
+- Senior administrators seeking to deepen their understanding of VCF architecture and design
+
+## What's included
+
+Select your preferred way to learn:
+
+Virtual Bespoke
+
+### What is Virtual?
+
+Live, instructor-led training delivered online
+
+Interactive online sessions led by subject matter experts. Learners join live classes, take part in discussions, and complete practical exercises from any location, making it easy to fit collaborative learning into busy schedules.
+
+If you prefer to connect to a course that is taking place in a physical classroom, you can choose our Remote Access option. .
+
+Best for: Teams and individuals who want expert guidance, real-time collaboration, and flexible access.
+
+### What's included?
+
+5 Days instructor led course
+
+Exam: Yes - Available separately
+
+6 month free access to QA learning platform
+
+### Free 6-Month Access: Learning Platform Discovery plan
+
+Included FREE with every instructor‑led course
+
+Get free guided access to the QA Learning Platform. Assess your skills, explore in-demand topics, and understand which areas to focus on.
+
+Learn AI, Cloud, Data, and Leadership skills at your own pace.
+
+Put skills into practice with hands-on Labs and Simulabs.
+
+Validate knowledge and highlight gaps with skills assessments.
+
+### What is bespoke training?
+
+Custom instructor-led training designed by QA to fit your needs
+
+Tailored programmes built around your organisation’s goals, challenges, and skill levels. Delivered in the format that suits you to maximise relevance and impact.
+
+Best for: Organisations and teams looking to target specific business priorities and capabilities with QA subject matter expertise.
+
+Talk to us
+
+Find out more about the course:
+
+- Overview
+- What's included
+- Dates
+- Outline
+- Learning outcomes
+- Good to know
+
+## Dates
+
+Available ways to learn:
+
+Virtual Bespoke
+
+## Outline
+
+Introduction
+
+- Explain the value of VMware Cloud Foundation as an operational cost argument
+- Describe the consolidation features of VCF 9.1 and areas requiring custom design
+- Differentiate the personas served by a private cloud and the decisions each influences
+- Introduce the five AMPRS qualities and discuss the trade-offs they present
+- Sequence design decisions as requirement, decision, justification, and implication
+
+Fleet Designs and Blueprints
+
+- Describe the nesting of Fleet, Instance, Domain, Cluster, and Host constructs
+- Choose appropriate fleet deployment and sizing models based on requirements
+- Design a fleet using published blueprints and substitute Design Library models as needed
+- Select edge design patterns considering site count, WAN budget, and autonomy needs
+- Differentiate the three recovery tiers and identify which tier addresses specific failures
+
+Fleet Components
+
+- Size a VCF Operations analytics cluster using object count and availability models
+- Choose and justify a License Server model based on requirements
+- Identify services running on the VCF Management Services runtime versus separate appliances
+- Compare Simple and High Availability VCFMS models by their failure behaviours
+- Design log management strategies, including retention, partitioning, and archiving
+- Place the Identity Broker as a per-Instance service and select its deployment model
+
+Instance, Domain and Cluster Designs
+
+- Describe Instance, Domain, and Cluster constructs and related design decisions
+- Design a Management Domain, including sizing, storage, networking, and required reserves
+- Correctly place management components in both initial and additional Instances
+- Determine the number of Workload Domains needed and justify each by its isolation requirements
+- Select cluster models and vSAN cluster types, and size host counts accordingly
+- Explain how storage policies influence usable capacity and minimum host counts
+
+Consumption
+
+- Identify all consumer access paths to the platform
+- Design a VCF Automation tenancy model from Organisations down to quota management
+- Choose between All Apps and VM Apps Organisation models
+- Explain Supervisor activation and related design decisions
+- Design the infrastructure required for VKS clusters and associated services
+- Integrate VCF Operations Orchestrator, Harbor, DSM, and Private AI into solution designs
+
+Physical Datacentre Architecture
+
+- Explain the five physical layers of a VCF-ready datacentre
+- Size rack power and cooling for mixed VM, container, and accelerated AI hosts
+- Design a leaf-spine network fabric to meet VCF bandwidth, latency, and MTU requirements
+- Choose between single-site, multi-site, or multi-region fabrics based on requirements
+- Identify required CPU, memory, NVMe drives, and uplinks for ReadyNodes
+- Explain the impact of NUMA and the 9.1 Topology Aware Scheduler on workload placement
+
+Networking
+
+- Design VLAN and MTU plans for end-to-end VCF solutions
+- Select distributed switch models based on available physical adapters
+- Differentiate and size centralised versus distributed connectivity
+- Place workloads on the network and determine traffic inspection points
+- Choose between NSX load balancer, Avi Load Balancer, and incumbent ADC solutions
+
+Storage Design
+
+- Select principal and supplemental storage models based on requirements
+- Explain vSAN ESA architecture and its default data services
+- Design storage policies and calculate raw capacity using space factors
+- Develop vSAN network, encryption, and operational models
+- Integrate Kubernetes persistent storage with vSAN through storage policies
+- Design NFS and Fibre Channel storage for existing array estates
+
+Management Domain Backup and Restore
+
+- Design backup solutions covering all VCF management components
+- Size SFTP targets based on backup size, retention, and instance count
+- Sequence full instance restores according to documented dependency orders
+- Outline the instance recovery toolkit, prerequisites, and cmdlets
+- Design fleet disaster recovery across multiple instances and regions
+- Explain recovery point and recovery time objectives for each recovery tier
+
+### Exams and Assessments
+
+The VMware Cloud Foundation 9.0 Architect (2V0-13.25) exam for the VMware Certified Professional - VMware Cloud Foundation Architect is available separately.
+
+### Hands-On Learning
+
+Delegates will engage in practical exercises throughout the course, applying design principles to a case study that mirrors real-world challenges. These hands-on activities will reinforce key architectural decisions, allowing participants to practise designing fleet layouts, management domains, network and storage architectures, and recovery strategies within a VMware Cloud Foundation environment.
+
+## Learning outcomes
+
+By the end of this course, learners will be able to:
+
+- Select appropriate design blueprints and models based on specific requirements
+- Design instance, management domain, workload domains, cluster layouts, and host specifications for VCF solutions
+- Develop management domain recovery strategies, including component restore and fleet disaster recovery
+- Design storage solutions for both traditional shared storage (NFS and Fibre Channel) and vSAN within a VCF environment
+- Create network architectures that address physical network constraints and stated requirements
+- Develop a VCF Automation tenancy model, including Supervisor and VKS-related services
+- Understand and apply design considerations for Private AI Foundation and Services within a VCF solution
+- Incorporate AMPRS design qualities and physical datacentre considerations into all aspects of VCF solution design
+
+## Good to know
+
+### Why choose QA
+
+- Award-winning training, top NPS scores
+- Over 500,000 learners in 2024
+- Our training experts are industry leaders
+- Read more about QA
+
+#### Get in touch for pricing, team bookings and exclusive discounts
+
+#### Ready to book? Complete the form and a member of our team will be in touch shortly to discuss your options.
+
+#### Let’s make it work for you. Speak to one of our learning experts today.
+
+Are you a new or existing customer
+New Customer Existing Customer
+
+Let us know how we can help*
+
+What market sector is your business in?*
+
+Business Email Address*
+
+First Name*
+
+Last Name*
+
+Phone*
+
+Company Name*
+
+Country*
+
+Keep me up to date with QA news, events, blogs & exclusive offers.
+
+By submitting this form, you agree to QA processing your data in accordance with our Privacy Policy and Terms & Conditions. You can unsubscribe at any time by clicking the link in our emails or contacting us directly.
+
+## What our customers are saying
+
+“The Azure training which has been provided in partnership with QA and Microsoft has played a critical role in equipping our colleagues with the technical skills required as part of our technology transformation. Their ability to switch everything virtually for us has also been really important.”
+
+Samantha Tweedale
+
+Supplier Relationship Manager, Co-op
+
+“Excellent courses with fantastic instructors and well-structured labs. I managed to upskill my Kubernetes knowledge and get more in-depth AWS knowledge, which helped me improve at my job.”
+
+Traian C
+
+QA learner
+
+“Certification Paths are precise and easy to sift through along with the hands-on labs. I have cleared Google Cloud Professional Cloud Architect and Certified Kubernetes Administrator by following the training paths.”
+
+Vinay Reddy Guda
+
+Cloud Engineer, Cognizant
+
+Portfolio Director
+
+Stuart Scott
+
+Cloud Portfolio Director - Cloud
+
+Stuart leads the strategic direction of the cloud training portfolio, empowering organisations and individuals to build practical, scalable skills across AWS and other platforms. He designs learning experiences that make cloud adoption more accessible, efficient, and aligned to real-world business goals. Visit my page
+
+Need to know
+
+## Frequently asked questions
+
+### How can I create an account on myQA.com?
+
+There are a number of ways to create an account. If you are a self-funder, simply select the ""Create account"" option on the login page.
+
+If you have been booked onto a course by your company, you will receive a confirmation email. From this email, select ""Sign into myQA"" and you will be taken to the ""Create account"" page. Complete all of the details and select ""Create account"".
+
+If you have the booking number you can also go here and select the ""I have a booking number"" option. Enter the booking reference and your surname. If the details match, you will be taken to the ""Create account"" page from where you can enter your details and confirm your account.
+
+Find more answers to frequently asked questions in our FAQs: Bookings & Cancellations page.
+
+### How do QA’s virtual classroom courses work?
+
+Our virtual classroom courses allow you to access award-winning classroom training, without leaving your home or office. Our learning professionals are specially trained on how to interact with remote attendees and our remote labs ensure all participants can take part in hands-on exercises wherever they are.
+
+We use the WebEx video conferencing platform by Cisco. Before you book, check that you meet the WebEx system requirements and run a test meeting to ensure the software is compatible with your firewall settings. If it doesn’t work, try adjusting your settings or contact your IT department about permitting the website.
+
+### How do QA’s online courses work?
+
+QA online courses, also commonly known as distance learning courses or elearning courses, take the form of interactive software designed for individual learning, but you will also have access to full support from our subject-matter experts for the duration of your course.
+
+Once you have purchased the Online course and have completed your registration, you will receive the necessary details to enable you to immediately access it through our e-learning platform and you can start to learn straight away, from any compatible device. Access to the online learning platform is valid for one year from the booking date.
+
+All courses are built around case studies and presented in an engaging format, which includes storytelling elements, video, audio and humour. Every case study is supported by sample documents and a collection of Knowledge Nuggets that provide more in-depth detail on the wider processes.
+
+### When will I receive my joining instructions?
+
+Joining instructions for QA courses are sent two weeks prior to the course start date, or immediately if the booking is confirmed within this timeframe. For course bookings made via QA but delivered by a third-party supplier, joining instructions are sent to attendees prior to the training course, but timescales vary depending on each supplier’s terms. Read more FAQs.
+
+### When will I receive my certificate?
+
+Certificates of Achievement are issued at the end the course, either as a hard copy or via email. Read more here."
+2026-12-09,2026-12-09T19:45:01+00:00,qa.com,https://www.qa.com/course-catalogue/micro/defending-ai-systems-against-emerging-cyber-threats-qaaaisect-m/,ok,Defending AI Systems Against Emerging Cyber Threats (QAAAISECT-M),1111,"Get in touch
+
+- Home
+- Course catalogue
+- Micro
+- Defending AI Systems Against Emerging Cyber Threats (QAAAISECT-M)
+
+Share
+Email Download LinkedIn Facebook Twitter
+
+New
+Cyber Security
+
+# Defending AI Systems Against Emerging Cyber Threats
+
+Buying more than one? Pick a date and book
+
+£199 + VAT
+
+Details
+
+Categories:
+
+Cyber Security
+
+Level:
+
+Fundamentals
+
+Tier type:
+
+Micro
+
+Code:
+
+QAAAISECT-M
+
+Exam:
+
+Not Applicable
+
+Micro: 2 Hours
+
+Overview What's included
+
+## Overview
+
+This course helps Cyber Security Professionals identify the security controls needed in an AI system to fight modern security threats.
+
+## Who is this course for?
+
+This course is suitable for Cyber Security Engineers, Application Security Engineers, Penetration Testers, AI Security Specialists, SOC Analysts, or Technical Architects that need to design and implement security controls for their AI systems with modern threats in mind.
+
+## What will you learn on this course?
+
+During the course, you will gain an understanding of the enterprise Generative AI architecture and how to review security best practice at each stage. You will also gain an understanding of where attackers can influence AI systems, what damage they can cause, before learning how to defend against these attacks with strong security controls.
+
+## What will you be able to do after this course?
+
+By the end of this session, you will be able to explain AI risks and attack techniques, including data exposure. You will also be able to test prompt injections and evaluate practical defensive controls.
+
+## What's included
+
+Select your preferred way to learn:
+
+Micro Bespoke
+
+### What is QA Micro?
+
+Two-hour live courses for practical skills
+
+Expert-led learning designed to fit into busy schedules. Each session tackles a specific topic or challenge through live discussion, hands-on activities and AI-enhanced support, helping learners apply what they've learned immediately.
+
+Every course includes a QA Skills Badge to recognise newly developed capabilities.
+
+Best for: Busy professionals and teams who need focused, high-impact learning with immediate workplace relevance.
+
+### What's included?
+
+2 Hours instructor led course
+
+Exam: Not Applicable
+
+AI-enhanced by Ela
+
+### What is bespoke training?
+
+Custom instructor-led training designed by QA to fit your needs
+
+Tailored programmes built around your organisation’s goals, challenges, and skill levels. Delivered in the format that suits you to maximise relevance and impact.
+
+Best for: Organisations and teams looking to target specific business priorities and capabilities with QA subject matter expertise.
+
+Talk to us
+
+Find out more about the course:
+
+- Overview
+- What's included
+
+## Pick a date and book
+
+All course dates and times are shown in UK time (GMT)
+
+#### Get in touch for team bookings and exclusive discounts Micro
+
+### Ready to book? Complete the form and a member of our team will be in touch shortly to discuss your options Micro.
+
+#### Let’s make it work for you. Speak to one of our learning experts today.
+
+Are you a new or existing customer
+New Customer Existing Customer
+
+Let us know how we can help*
+
+What market sector is your business in?*
+
+Business Email Address*
+
+First Name*
+
+Last Name*
+
+Phone*
+
+Company Name*
+
+Country*
+
+Keep me up to date with QA news, events, blogs & exclusive offers.
+
+By submitting this form, you agree to QA processing your data in accordance with our Privacy Policy and Terms & Conditions. You can unsubscribe at any time by clicking the link in our emails or contacting us directly.
+
+Portfolio Director
+
+Richard Beck
+
+Portfolio Director – Cyber
+
+Richard is an experienced security professional turned educator, with over 15 years in operational security roles. He is driven by a commitment to helping address immediate and longer-term cyber skills shortages and bring a more diverse range of individuals and experiences into cyber. Visit my page
+
+Need to know
+
+## Frequently asked questions
+
+### How can I create an account on myQA.com?
+
+There are a number of ways to create an account. If you are a self-funder, simply select the ""Create account"" option on the login page.
+
+If you have been booked onto a course by your company, you will receive a confirmation email. From this email, select ""Sign into myQA"" and you will be taken to the ""Create account"" page. Complete all of the details and select ""Create account"".
+
+If you have the booking number you can also go here and select the ""I have a booking number"" option. Enter the booking reference and your surname. If the details match, you will be taken to the ""Create account"" page from where you can enter your details and confirm your account.
+
+Find more answers to frequently asked questions in our FAQs: Bookings & Cancellations page.
+
+### How do QA’s virtual classroom courses work?
+
+Our virtual classroom courses allow you to access award-winning classroom training, without leaving your home or office. Our learning professionals are specially trained on how to interact with remote attendees and our remote labs ensure all participants can take part in hands-on exercises wherever they are.
+
+We use the WebEx video conferencing platform by Cisco. Before you book, check that you meet the WebEx system requirements and run a test meeting to ensure the software is compatible with your firewall settings. If it doesn’t work, try adjusting your settings or contact your IT department about permitting the website.
+
+### How do QA’s online courses work?
+
+QA online courses, also commonly known as distance learning courses or elearning courses, take the form of interactive software designed for individual learning, but you will also have access to full support from our subject-matter experts for the duration of your course.
+
+Once you have purchased the Online course and have completed your registration, you will receive the necessary details to enable you to immediately access it through our e-learning platform and you can start to learn straight away, from any compatible device. Access to the online learning platform is valid for one year from the booking date.
+
+All courses are built around case studies and presented in an engaging format, which includes storytelling elements, video, audio and humour. Every case study is supported by sample documents and a collection of Knowledge Nuggets that provide more in-depth detail on the wider processes.
+
+### When will I receive my joining instructions?
+
+Joining instructions for QA courses are sent two weeks prior to the course start date, or immediately if the booking is confirmed within this timeframe. For course bookings made via QA but delivered by a third-party supplier, joining instructions are sent to attendees prior to the training course, but timescales vary depending on each supplier’s terms. Read more FAQs.
+
+### When will I receive my certificate?
+
+Certificates of Achievement are issued at the end the course, either as a hard copy or via email. Read more here."
+2026-12-09,2026-12-09T19:45:03+00:00,qa.com,https://www.qa.com/course-catalogue/micro/mcp-security-architecture-and-attack-surface-qamcpaas-m/,ok,MCP Security: Architecture and Attack Surface (QAMCPAAS-M),1082,"Get in touch
+
+- Home
+- Course catalogue
+- Micro
+- MCP Security: Architecture and Attack Surface (QAMCPAAS-M)
+
+Share
+Email Download LinkedIn Facebook Twitter
+
+New
+Cyber Security
+
+# MCP Security: Architecture and Attack Surface
+
+Buying more than one? Pick a date and book
+
+£199 + VAT
+
+Details
+
+Categories:
+
+Cyber Security
+
+Level:
+
+Fundamentals
+
+Tier type:
+
+Micro
+
+Code:
+
+QAMCPAAS-M
+
+Exam:
+
+Not Applicable
+
+Micro: 2 Hours
+
+Overview What's included
+
+## Overview
+
+This course helps technical security professionals review MCP deployments and threat model for common attack paths.
+
+## Who is this course for?
+
+This course is suitable for cyber security engineers, architects, application security engineers, and technical security leads that need to build, integrate and secure enterprise AI systems using MCP.
+
+## What will you learn on this course?
+
+During the course, you will develop an understanding of the Model Context Protocol (MCP), its security architecture and the attack surface introduced by tool connectivity and trust relationships.
+
+## What will you be able to do after this course?
+
+By the end of this session, you will be able to explain the Model Context Protocol (MCP), its security architecture and the attack surface introduced by tool connectivity and trust relationships. You will also be able to apply STRIDE and trace attack paths to an MCP deployment.
+
+## What's included
+
+Select your preferred way to learn:
+
+Micro Bespoke
+
+### What is QA Micro?
+
+Two-hour live courses for practical skills
+
+Expert-led learning designed to fit into busy schedules. Each session tackles a specific topic or challenge through live discussion, hands-on activities and AI-enhanced support, helping learners apply what they've learned immediately.
+
+Every course includes a QA Skills Badge to recognise newly developed capabilities.
+
+Best for: Busy professionals and teams who need focused, high-impact learning with immediate workplace relevance.
+
+### What's included?
+
+2 Hours instructor led course
+
+Exam: Not Applicable
+
+AI-enhanced by Ela
+
+### What is bespoke training?
+
+Custom instructor-led training designed by QA to fit your needs
+
+Tailored programmes built around your organisation’s goals, challenges, and skill levels. Delivered in the format that suits you to maximise relevance and impact.
+
+Best for: Organisations and teams looking to target specific business priorities and capabilities with QA subject matter expertise.
+
+Talk to us
+
+Find out more about the course:
+
+- Overview
+- What's included
+
+## Pick a date and book
+
+All course dates and times are shown in UK time (GMT)
+
+#### Get in touch for team bookings and exclusive discounts Micro
+
+### Ready to book? Complete the form and a member of our team will be in touch shortly to discuss your options Micro.
+
+#### Let’s make it work for you. Speak to one of our learning experts today.
+
+Are you a new or existing customer
+New Customer Existing Customer
+
+Let us know how we can help*
+
+What market sector is your business in?*
+
+Business Email Address*
+
+First Name*
+
+Last Name*
+
+Phone*
+
+Company Name*
+
+Country*
+
+Keep me up to date with QA news, events, blogs & exclusive offers.
+
+By submitting this form, you agree to QA processing your data in accordance with our Privacy Policy and Terms & Conditions. You can unsubscribe at any time by clicking the link in our emails or contacting us directly.
+
+Portfolio Director
+
+Richard Beck
+
+Portfolio Director – Cyber
+
+Richard is an experienced security professional turned educator, with over 15 years in operational security roles. He is driven by a commitment to helping address immediate and longer-term cyber skills shortages and bring a more diverse range of individuals and experiences into cyber. Visit my page
+
+Need to know
+
+## Frequently asked questions
+
+### How can I create an account on myQA.com?
+
+There are a number of ways to create an account. If you are a self-funder, simply select the ""Create account"" option on the login page.
+
+If you have been booked onto a course by your company, you will receive a confirmation email. From this email, select ""Sign into myQA"" and you will be taken to the ""Create account"" page. Complete all of the details and select ""Create account"".
+
+If you have the booking number you can also go here and select the ""I have a booking number"" option. Enter the booking reference and your surname. If the details match, you will be taken to the ""Create account"" page from where you can enter your details and confirm your account.
+
+Find more answers to frequently asked questions in our FAQs: Bookings & Cancellations page.
+
+### How do QA’s virtual classroom courses work?
+
+Our virtual classroom courses allow you to access award-winning classroom training, without leaving your home or office. Our learning professionals are specially trained on how to interact with remote attendees and our remote labs ensure all participants can take part in hands-on exercises wherever they are.
+
+We use the WebEx video conferencing platform by Cisco. Before you book, check that you meet the WebEx system requirements and run a test meeting to ensure the software is compatible with your firewall settings. If it doesn’t work, try adjusting your settings or contact your IT department about permitting the website.
+
+### How do QA’s online courses work?
+
+QA online courses, also commonly known as distance learning courses or elearning courses, take the form of interactive software designed for individual learning, but you will also have access to full support from our subject-matter experts for the duration of your course.
+
+Once you have purchased the Online course and have completed your registration, you will receive the necessary details to enable you to immediately access it through our e-learning platform and you can start to learn straight away, from any compatible device. Access to the online learning platform is valid for one year from the booking date.
+
+All courses are built around case studies and presented in an engaging format, which includes storytelling elements, video, audio and humour. Every case study is supported by sample documents and a collection of Knowledge Nuggets that provide more in-depth detail on the wider processes.
+
+### When will I receive my joining instructions?
+
+Joining instructions for QA courses are sent two weeks prior to the course start date, or immediately if the booking is confirmed within this timeframe. For course bookings made via QA but delivered by a third-party supplier, joining instructions are sent to attendees prior to the training course, but timescales vary depending on each supplier’s terms. Read more FAQs.
+
+### When will I receive my certificate?
+
+Certificates of Achievement are issued at the end the course, either as a hard copy or via email. Read more here."
+2026-12-09,2026-12-09T19:45:04+00:00,qa.com,https://www.qa.com/course-catalogue/micro/mcp-security-defense-and-mitigations-qamcpdm-m/,ok,MCP Security: Defense and Mitigations (QAMCPDM-M),1083,"Get in touch
+
+- Home
+- Course catalogue
+- Micro
+- MCP Security: Defense and Mitigations (QAMCPDM-M)
+
+Share
+Email Download LinkedIn Facebook Twitter
+
+New
+Cyber Security
+
+# MCP Security: Defense and Mitigations
+
+Buying more than one? Pick a date and book
+
+£199 + VAT
+
+Details
+
+Categories:
+
+Cyber Security
+
+Level:
+
+Fundamentals
+
+Tier type:
+
+Micro
+
+Code:
+
+QAMCPDM-M
+
+Exam:
+
+Not Applicable
+
+Micro: 2 Hours
+
+Overview What's included
+
+## Overview
+
+This course helps security professionals review and validate practical security controls that reduce risk across MCP enabled AI environments.
+
+## Who is this course for?
+
+This course is suitable for cyber security engineers, architects, application security engineers, technical security leads, and AI security assurance auditors that need to review enterprise MCP deployments for security control evidence in production ready environments.
+
+## What will you learn on this course?
+
+During the course, you will gain an understanding MCP security controls across identity, authentication, authorisation, isolation and monitoring to reduce the risk and impact of compromise, supported by evidence-based assurance.
+
+## What will you be able to do after this course?
+
+By the end of this session, you will be able to explain the authentication and authorisation controls within an MCP deployment. You will also learn about MCP security controls and how to audit and validate them for trustworthiness.
+
+## What's included
+
+Select your preferred way to learn:
+
+Micro Bespoke
+
+### What is QA Micro?
+
+Two-hour live courses for practical skills
+
+Expert-led learning designed to fit into busy schedules. Each session tackles a specific topic or challenge through live discussion, hands-on activities and AI-enhanced support, helping learners apply what they've learned immediately.
+
+Every course includes a QA Skills Badge to recognise newly developed capabilities.
+
+Best for: Busy professionals and teams who need focused, high-impact learning with immediate workplace relevance.
+
+### What's included?
+
+2 Hours instructor led course
+
+Exam: Not Applicable
+
+AI-enhanced by Ela
+
+### What is bespoke training?
+
+Custom instructor-led training designed by QA to fit your needs
+
+Tailored programmes built around your organisation’s goals, challenges, and skill levels. Delivered in the format that suits you to maximise relevance and impact.
+
+Best for: Organisations and teams looking to target specific business priorities and capabilities with QA subject matter expertise.
+
+Talk to us
+
+Find out more about the course:
+
+- Overview
+- What's included
+
+## Pick a date and book
+
+All course dates and times are shown in UK time (GMT)
+
+#### Get in touch for team bookings and exclusive discounts Micro
+
+### Ready to book? Complete the form and a member of our team will be in touch shortly to discuss your options Micro.
+
+#### Let’s make it work for you. Speak to one of our learning experts today.
+
+Are you a new or existing customer
+New Customer Existing Customer
+
+Let us know how we can help*
+
+What market sector is your business in?*
+
+Business Email Address*
+
+First Name*
+
+Last Name*
+
+Phone*
+
+Company Name*
+
+Country*
+
+Keep me up to date with QA news, events, blogs & exclusive offers.
+
+By submitting this form, you agree to QA processing your data in accordance with our Privacy Policy and Terms & Conditions. You can unsubscribe at any time by clicking the link in our emails or contacting us directly.
+
+Portfolio Director
+
+Richard Beck
+
+Portfolio Director – Cyber
+
+Richard is an experienced security professional turned educator, with over 15 years in operational security roles. He is driven by a commitment to helping address immediate and longer-term cyber skills shortages and bring a more diverse range of individuals and experiences into cyber. Visit my page
+
+Need to know
+
+## Frequently asked questions
+
+### How can I create an account on myQA.com?
+
+There are a number of ways to create an account. If you are a self-funder, simply select the ""Create account"" option on the login page.
+
+If you have been booked onto a course by your company, you will receive a confirmation email. From this email, select ""Sign into myQA"" and you will be taken to the ""Create account"" page. Complete all of the details and select ""Create account"".
+
+If you have the booking number you can also go here and select the ""I have a booking number"" option. Enter the booking reference and your surname. If the details match, you will be taken to the ""Create account"" page from where you can enter your details and confirm your account.
+
+Find more answers to frequently asked questions in our FAQs: Bookings & Cancellations page.
+
+### How do QA’s virtual classroom courses work?
+
+Our virtual classroom courses allow you to access award-winning classroom training, without leaving your home or office. Our learning professionals are specially trained on how to interact with remote attendees and our remote labs ensure all participants can take part in hands-on exercises wherever they are.
+
+We use the WebEx video conferencing platform by Cisco. Before you book, check that you meet the WebEx system requirements and run a test meeting to ensure the software is compatible with your firewall settings. If it doesn’t work, try adjusting your settings or contact your IT department about permitting the website.
+
+### How do QA’s online courses work?
+
+QA online courses, also commonly known as distance learning courses or elearning courses, take the form of interactive software designed for individual learning, but you will also have access to full support from our subject-matter experts for the duration of your course.
+
+Once you have purchased the Online course and have completed your registration, you will receive the necessary details to enable you to immediately access it through our e-learning platform and you can start to learn straight away, from any compatible device. Access to the online learning platform is valid for one year from the booking date.
+
+All courses are built around case studies and presented in an engaging format, which includes storytelling elements, video, audio and humour. Every case study is supported by sample documents and a collection of Knowledge Nuggets that provide more in-depth detail on the wider processes.
+
+### When will I receive my joining instructions?
+
+Joining instructions for QA courses are sent two weeks prior to the course start date, or immediately if the booking is confirmed within this timeframe. For course bookings made via QA but delivered by a third-party supplier, joining instructions are sent to attendees prior to the training course, but timescales vary depending on each supplier’s terms. Read more FAQs.
+
+### When will I receive my certificate?
+
+Certificates of Achievement are issued at the end the course, either as a hard copy or via email. Read more here."
+2026-12-09,2026-12-09T19:45:06+00:00,qa.com,https://www.qa.com/resources/events/building-an-ai-ready-business-how-smes-are-developing-skills-for-the-future/,ok,Building an AI-ready business: How SMEs are developing skills for the future | QA,983,"# Building an AI-ready business: How SMEs are developing skills for the future
+
+### Tuesday 9 February 2027 | 1–1:45pm
+
+Join us to explore how organisations are building workforce-wide capability, using apprenticeships and skills development programmes to support AI adoption and prepare for future growth.
+
+Register today
+
+Book today
+
+## How AI is changing workforce development
+
+As AI adoption accelerates, SMEs are increasingly focusing on the workforce skills needed to turn technology into business value. While AI is often associated with technical teams, many organisations are developing capability across HR, marketing, operations, customer service and finance to support productivity and growth.
+
+Join SME leaders, and QA for a live discussion exploring how businesses are building AI-ready workforces through apprenticeships and workforce development. The panel will share practical examples, business outcomes and lessons learned as they develop the skills needed to succeed in an AI-enabled economy.
+
+Register today
+
+Tony Clark, Engineering Director at EBM
+
+Engineering Director, EBM
+
+Tony started his career in production engineering, gaining extensive experience in manufacturing improvement and operational efficiency projects before joining ebm-papst in 2004 as an Application Engineer. Throughout his time with the company, he has held roles spanning technical support, project management and programme management.
+
+Today, as Engineering Director, he leads engineering teams and strategic initiatives, combining technical expertise with a passion for innovation, customer-focused solutions, and continuous improvement.
+
+Feodisia Symonds
+
+Senior People Manager, UBDS
+
+Feodisia Symonds is Senior People Manager at UBDS, where she leads initiatives focused on people, culture and organisational development.
+
+With experience spanning human resources, business analysis and workplace wellbeing, she brings a broad perspective on talent development, employee engagement and business transformation
+
+Charlie Williams
+
+Change Manager, Ocean Infinity
+
+## What we'll cover
+
+Why AI readiness starts with people
+
+Building workforce capability beyond technology
+
+Why are so many organisations discovering that AI adoption is as much a skills challenge as a technology challenge? Explore why developing AI literacy, digital confidence, and adaptability across the workforce is becoming essential for successful transformation.
+
+Embedding AI skills across the organisation
+
+Developing capability in every business function
+
+Learn how SMEs are building AI, digital, and productivity skills across HR, marketing, operations, customer service and finance teams, helping employees embrace new ways of working and unlock greater efficiency.
+
+Apprenticeships as a catalyst for change
+
+Supporting workforce-wide AI adoption
+
+Discover how organisations are using apprenticeships to develop practical AI, digital, and business skills beyond traditional technical roles, creating capability across the workforce and supporting long-term transformation.
+
+Preparing for future business growth
+
+Taking practical action today
+
+Hear practical approaches to developing the skills needed for tomorrow's workplace, including how to prepare employees for emerging technologies, evolving job roles, and the changing demands of a digital-first economy.
+
+## Why attend?
+
+Understand why AI readiness is becoming a workforce challenge, not just a technology challenge.
+
+Hear how SMEs are developing AI, digital, and productivity skills across multiple business functions.
+
+Learn how apprenticeships can support workforce development beyond traditional technical roles.
+
+Discover practical examples of AI adoption across HR, marketing, operations, customer service, and finance teams.
+
+Gain ideas for building the skills and capability needed to support future business growth.
+
+Register your details below to join
+
+First name *
+
+Last name *
+
+Job title
+
+Company name *
+
+Email *
+
+By submitting this form, you agree to QA processing your data in accordance with our Privacy Policy and Terms & Conditions.
+
+## Related Events
+
+Rethinking Workforce Investment
+
+Live webinar / Virtual
+
+Apprenticeships, AI
+
+Can employers deliver workforce capability, social value and business growth through the same investment?
+
+9th February 2027 12:00pm 45 minutes Virtual
+Reserve your place
+
+Skills for the AI-era civil servant
+
+Live webinar / Virtual
+
+Apprenticeships, AI
+
+Equipping civil servants with the skills, confidence, and leadership capabilities needed to adopt AI effectively and responsibly.
+
+11th February 2027 11:00am 45 minutes Virtual
+Reserve your place
+
+AI governance can't wait for regulation: Build the confidence to move faster
+
+Live webinar / Webinar
+
+AI
+
+Join our expert panel to explore how organisations can move beyond policy-led governance and build the frameworks, controls, and oversight needed to scale AI responsibly and realis…
+
+15th December 2026 1:00pm 45 mins Webinar
+Reserve your place
+
+Unlocking the next generation of talent
+
+On-demand webinar / On-demand webinar
+
+Apprenticeships, AI
+
+Join QA, Microsoft and HTG as we explore the findings of the Milburn Review and what they mean for SME employers. Discover how apprenticeships can help build stronger talent pipeli…
+
+45 minutes On-demand webinar
+View recording
+
+From 150 Minutes to 6: Building an AI Agent That Solves a Real Business Problem
+
+On-demand webinar / On-demand
+
+View recording of how one organisation turned an AI idea into a powerful business solution, cutting processing time from hours to minutes and unlocking real results.
+
+19th November 2026 1 hour On-demand
+View recording
+
+Book launch: Product Discovery Thinking
+
+In-person event / In-person
+
+AI
+
+Celebrate the launch of this new book and discover how modern product discovery can help Product Owners, Business Analysts, and product teams make smarter decisions and create mean…
+
+10th November 2026 4:30pm 3 hours In-person
+Book your place
+
+AI Runs on Data: What everyone needs to know
+
+On-demand webinar / On-demand
+
+This 60-minute session explores why data matters to AI and what that means for everyone at work. No technical knowledge is needed.​
+
+3rd November 2026 1 hour On-demand
+Watch on-demand
+
+AWS Discovery Day: Understand your customers better with a modern data strategy
+
+Live webinar / Virtual
+
+Data, Cloud
+
+Join this free AWS Discovery Day to explore how modern data architectures help organisations collect, manage, analyse and act on data more effectively. You’ll gain an understanding…
+
+17th November 2026 1:00pm 3 hours Virtual
+Book your place
+
+Free Course: AI Agent Essentials on Google Cloud
+
+Live webinar / Virtual
+
+Join this free instructor-led course and discover how Google Cloud's AI ecosystem, including Gemini and enterprise agent technologies, can help you transition from completing repet…
+
+23rd November 2026 9:00am 3 hours Virtual
+Book your place"
+2026-12-09,2026-12-09T19:45:07+00:00,qa.com,https://www.qa.com/resources/events/rethinking-workforce-investment/,ok,Rethinking Workforce Investment | QA,883,"# Rethinking workforce investment
+
+### Tuesday 9 February 2027 | 12–12:45pm
+
+Can employers deliver workforce capability, social value and business growth through the same investment?
+
+Register today
+
+Book today
+
+## Building teams for the future
+
+As government priorities increasingly focus on creating opportunities for young people and supporting pathways into work, employers are facing a different but equally significant challenge: preparing their organisations for the future.
+
+Join senior leaders from Thales, Capgemini, and QA for a live discussion exploring how apprenticeships and wider workforce investment are evolving to meet these challenges.
+
+Drawing on real employer experiences, the panel will share the approaches they’re taking, the decisions they're making, what's delivering value, and the lessons they’re learning as they navigate changing workforce needs, skills policy, and social value expectations.
+
+Register today
+
+## What we'll cover
+
+The changing skills landscape
+
+What do changing government priorities mean for employers?
+
+Explore how levy reform, Skills England and changing policy priorities are reshaping workforce development, including the future role of apprenticeships, for new and existing employees.
+
+Balancing opportunity and capability
+
+Investing in both new and existing talent
+
+How are organisations creating opportunities for young people while continuing to develop the skills, experience and knowledge of existing employees? We’ll discuss the evolving role of apprenticeships, commercial learning and workforce investment.
+
+Workforce transformation in the age of AI
+
+Building the skills needed for the future
+
+Hear how employers are responding to AI, automation and changing workforce requirements, and what skills are becoming increasingly important.
+
+Delivering business and social impact
+
+Can one skills strategy achieve both?
+
+Explore how leading employers are aligning workforce capability, business growth and social value objectives, and the role skills investment plays in delivering all three.
+
+## Why attend?
+
+Hear directly from employers who are navigating changing workforce demands, evolving skills policy and increasing expectations around social value, and discover how they're shaping the future of workforce development.
+
+By attending this webinar, you’ll gain:
+
+Perspectives from major employers including Thales and Capgemini on the future of workforce development.
+
+Insight into how leading employers are responding to changing skills policy and workforce priorities.
+
+Practical examples of how organisations are balancing investment in new and existing talent.
+
+A better understanding of the role apprenticeships can play in workforce transformation.
+
+Ideas and approaches that can help align workforce capability, social value and business growth objectives.
+
+An opportunity to hear how leading organisations are adapting their skills strategies for the future.
+
+Register your details below to join
+
+First name *
+
+Last name *
+
+Job title
+
+Company name *
+
+Email *
+
+By submitting this form, you agree to QA processing your data in accordance with our Privacy Policy and Terms & Conditions.
+
+## Related Events
+
+Building an AI-ready business: How SMEs are developing skills for the future
+
+Live webinar / Virtual
+
+Apprenticeships, AI
+
+Join SME leaders and QA for a live discussion exploring how businesses are building AI-ready workforces through apprenticeships and workforce development.
+
+9th February 2027 1:00pm 45 minutes Virtual
+Reserve your place
+
+Skills for the AI-era civil servant
+
+Live webinar / Virtual
+
+Apprenticeships, AI
+
+Equipping civil servants with the skills, confidence, and leadership capabilities needed to adopt AI effectively and responsibly.
+
+11th February 2027 11:00am 45 minutes Virtual
+Reserve your place
+
+AI governance can't wait for regulation: Build the confidence to move faster
+
+Live webinar / Webinar
+
+AI
+
+Join our expert panel to explore how organisations can move beyond policy-led governance and build the frameworks, controls, and oversight needed to scale AI responsibly and realis…
+
+15th December 2026 1:00pm 45 mins Webinar
+Reserve your place
+
+Unlocking the next generation of talent
+
+On-demand webinar / On-demand webinar
+
+Apprenticeships, AI
+
+Join QA, Microsoft and HTG as we explore the findings of the Milburn Review and what they mean for SME employers. Discover how apprenticeships can help build stronger talent pipeli…
+
+45 minutes On-demand webinar
+View recording
+
+From 150 Minutes to 6: Building an AI Agent That Solves a Real Business Problem
+
+On-demand webinar / On-demand
+
+View recording of how one organisation turned an AI idea into a powerful business solution, cutting processing time from hours to minutes and unlocking real results.
+
+19th November 2026 1 hour On-demand
+View recording
+
+Book launch: Product Discovery Thinking
+
+In-person event / In-person
+
+AI
+
+Celebrate the launch of this new book and discover how modern product discovery can help Product Owners, Business Analysts, and product teams make smarter decisions and create mean…
+
+10th November 2026 4:30pm 3 hours In-person
+Book your place
+
+AI Runs on Data: What everyone needs to know
+
+On-demand webinar / On-demand
+
+This 60-minute session explores why data matters to AI and what that means for everyone at work. No technical knowledge is needed.​
+
+3rd November 2026 1 hour On-demand
+Watch on-demand
+
+AWS Discovery Day: Understand your customers better with a modern data strategy
+
+Live webinar / Virtual
+
+Data, Cloud
+
+Join this free AWS Discovery Day to explore how modern data architectures help organisations collect, manage, analyse and act on data more effectively. You’ll gain an understanding…
+
+17th November 2026 1:00pm 3 hours Virtual
+Book your place
+
+Free Course: AI Agent Essentials on Google Cloud
+
+Live webinar / Virtual
+
+Join this free instructor-led course and discover how Google Cloud's AI ecosystem, including Gemini and enterprise agent technologies, can help you transition from completing repet…
+
+23rd November 2026 9:00am 3 hours Virtual
+Book your place"
+2026-12-09,2026-12-09T19:45:09+00:00,qa.com,https://www.qa.com/resources/events/skills-for-the-ai-era-civil-servant/,ok,Skills for the AI-era civil servant | QA,1110,"Book your place
+
+# Skills for the AI-era civil servant
+
+### Thursday 11 February 2027 | 11–11:45am
+
+Equipping civil servants with the skills, confidence, and leadership capabilities needed to adopt AI effectively and responsibly.
+
+Register today
+
+Book today
+
+## The skills for real AI success
+
+AI is transforming how government organisations operate, creating new opportunities to improve productivity, enhance public services, and support better decision-making.
+
+Join QA and industry partners as we explore how government departments can build AI capability at scale, accelerate adoption of tools such as Microsoft Copilot, and develop future-ready workforces through apprenticeships and structured learning pathways that deliver measurable organisational impact.
+
+Register today
+
+## Our speakers
+
+Dr Vicky Crockett
+
+Portfolio Director – Artificial Intelligence, QA
+
+Vicky is an experienced mathematician, educator, and consultant specialising in data science and AI, with over 15 years in the education sector. She has worked across local, national, and multinational industry partnerships and is skilled at translating complex concepts into clear, practical insights.
+
+Vicky has a proven record of developing and leading strong expert teams, consistently delivering outstanding teaching and learning, curriculum design, and AI course authoring. She has led the creation, delivery, and quality improvement of multiple data and AI apprenticeships, undergraduate and graduate programmes, and reskilling bootcamps.
+
+Siobhan Stericker
+
+AI Change and Adoption Lead, Department for Energy Security and Net Zero
+
+Siobhan is the AI Change and Adoption Lead at the Department for Energy Security and Net Zero (DESNZ), where she leads initiatives to build AI capability, drive responsible adoption, and support organisational transformation.
+
+With a background in change, capability development, and digital transformation across the Civil Service, Siobhan works with leaders and teams to embed AI in a way that is practical, ethical, and people-centred.
+
+John Lim
+
+Senior AI Workforce Specialist, Microsoft UK
+
+John Lim is a Senior AI Workforce Specialist at Microsoft UK, part of the AI Business Solutions team. He helps leaders turn Microsoft 365 Copilot and AI agents from big ideas into measurable change in how their people work.
+
+With nearly a decade of experience advising organisations across the UK and Australia on data, analytics, and digital transformation, John talks about AI in terms of outcomes, not technology. His focus is the human side of adoption: redesigning roles, habits, and workflows so that human-agent teams become part of the working day.
+
+## What we'll cover
+
+Developing AI capability across government
+
+How can people and organisations build AI skills for the future?
+
+Explore how AI literacy, practical skills, and responsible adoption can help individuals thrive and organisations unlock greater value from AI.
+
+Driving AI adoption and impact
+
+How can AI empower people to work more effectively?
+
+Discover practical ways to use AI tools to improve productivity, enhance decision-making, and deliver better outcomes for citizens and public services.
+
+Human skills in the AI era
+
+What capabilities will matter most in the age of AI?
+
+Learn why human-centred skills such as critical thinking, communication, leadership, and adaptability remain essential for future success.
+
+Building future-ready careers and workforces
+
+How can continuous learning help close the AI skills gap?
+
+Understand how apprenticeships, professional development, and structured learning pathways can help individuals progress their careers while supporting organisational capability goals.
+
+## Why attend?
+
+By attending this webinar, you’ll gain:
+
+Practical insights into how AI is transforming the workplace and what it means for your role and career.
+
+Actionable ways to use tools such as Microsoft Copilot to improve productivity, efficiency, and day-to-day performance
+
+An understanding of the human skills that remain essential in an AI-enabled world, including critical thinking, communication, leadership, and adaptability.
+
+Real-world examples of how government organisations are building AI capability and supporting workforce transformation.
+
+Guidance on learning pathways, apprenticeships, and development opportunities that can help you build in-demand AI and digital skills for the future.
+
+Register today
+
+Develop the skills, confidence, and mindset needed to thrive in the AI era.
+
+First name *
+
+Last name *
+
+Job title
+
+Company name *
+
+Email *
+
+By submitting this form, you agree to QA processing your data in accordance with our Privacy Policy and Terms & Conditions.
+
+## Related Events
+
+Building an AI-ready business: How SMEs are developing skills for the future
+
+Live webinar / Virtual
+
+Apprenticeships, AI
+
+Join SME leaders and QA for a live discussion exploring how businesses are building AI-ready workforces through apprenticeships and workforce development.
+
+9th February 2027 1:00pm 45 minutes Virtual
+Reserve your place
+
+Rethinking Workforce Investment
+
+Live webinar / Virtual
+
+Apprenticeships, AI
+
+Can employers deliver workforce capability, social value and business growth through the same investment?
+
+9th February 2027 12:00pm 45 minutes Virtual
+Reserve your place
+
+AI governance can't wait for regulation: Build the confidence to move faster
+
+Live webinar / Webinar
+
+AI
+
+Join our expert panel to explore how organisations can move beyond policy-led governance and build the frameworks, controls, and oversight needed to scale AI responsibly and realis…
+
+15th December 2026 1:00pm 45 mins Webinar
+Reserve your place
+
+Unlocking the next generation of talent
+
+On-demand webinar / On-demand webinar
+
+Apprenticeships, AI
+
+Join QA, Microsoft and HTG as we explore the findings of the Milburn Review and what they mean for SME employers. Discover how apprenticeships can help build stronger talent pipeli…
+
+45 minutes On-demand webinar
+View recording
+
+From 150 Minutes to 6: Building an AI Agent That Solves a Real Business Problem
+
+On-demand webinar / On-demand
+
+View recording of how one organisation turned an AI idea into a powerful business solution, cutting processing time from hours to minutes and unlocking real results.
+
+19th November 2026 1 hour On-demand
+View recording
+
+Book launch: Product Discovery Thinking
+
+In-person event / In-person
+
+AI
+
+Celebrate the launch of this new book and discover how modern product discovery can help Product Owners, Business Analysts, and product teams make smarter decisions and create mean…
+
+10th November 2026 4:30pm 3 hours In-person
+Book your place
+
+AI Runs on Data: What everyone needs to know
+
+On-demand webinar / On-demand
+
+This 60-minute session explores why data matters to AI and what that means for everyone at work. No technical knowledge is needed.​
+
+3rd November 2026 1 hour On-demand
+Watch on-demand
+
+AWS Discovery Day: Understand your customers better with a modern data strategy
+
+Live webinar / Virtual
+
+Data, Cloud
+
+Join this free AWS Discovery Day to explore how modern data architectures help organisations collect, manage, analyse and act on data more effectively. You’ll gain an understanding…
+
+17th November 2026 1:00pm 3 hours Virtual
+Book your place
+
+Free Course: AI Agent Essentials on Google Cloud
+
+Live webinar / Virtual
+
+Join this free instructor-led course and discover how Google Cloud's AI ecosystem, including Gemini and enterprise agent technologies, can help you transition from completing repet…
+
+23rd November 2026 9:00am 3 hours Virtual
+Book your place"
+2026-12-09,2026-12-09T19:45:10+00:00,corndel.com,https://www.corndel.com/events-and-webinars/ai-maturity-from-possibility-to-impact,ok,AI Maturity: From Possibility to Impact,568,"AI
+
+Event
+
+20 May 2027
+
+# AI Maturity: From Possibility to Impact
+
+As AI reshapes the workplace, organisations face a critical challenge: how do they move beyond experimentation and start delivering measurable business impact?
+
+Join Corndel and Imperial Executive Education for AI Maturity: From Possibility to Impact, an exclusive event for senior leaders exploring how to assess AI maturity, overcome barriers to adoption and build the capabilities needed for lasting transformation. Featuring AI expert Daniel Rowles, this interactive session will provide practical frameworks, peer insights and actionable next steps to help accelerate your organisation's AI journey.
+
+AI and Data Skills
+
+## Join us to explore AI Maturity: From Possibility to Impact
+
+Date: 20 May 2027
+
+Location: Roderic Hill Building, South Kensington, London
+
+As AI reshapes the workplace, organisations face a critical challenge: how do they move beyond experimentation and start delivering measurable business impact?
+
+Join Corndel and Imperial Executive Education on Thursday 20 May 2027 for AI Maturity: From Possibility to Impact, an exclusive event for senior leaders exploring how to assess AI maturity, overcome barriers to adoption and build the capabilities needed for lasting transformation. Featuring AI expert Daniel Rowles, this interactive session will provide practical frameworks, peer insights and actionable next steps to help accelerate your organisation's AI journey.
+
+Key Details:
+
+📅 Thursday 20 May 2027
+🕗 8.30am - 12:15pm
+📍 Roderic Hill Building, South Kensington, London
+🥐 Networking Breakfast included
+
+Your keynote speaker: Daniel Rowles
+
+Daniel Rowles is CEO of TargetInternet.com, Senior Lecturer at Imperial College London where he's also Programme Director of Digital Transformation Strategy, Executive Education programme. He has been working in AI, Digital Marketing and Digital Transformation for the past 25 years, with extensive experience working both client-side and within the agency environment. He is also a Fellow of the CIM.
+
+He is the voice of the Digital Marketing and AI Skills Podcasts, worldwide top-ten business podcasts, and an award winning author for publisher Kogan Page (Mobile Marketing , Digital Branding, Building Digital Culture and Podcast Marketing Strategy). His books have been translated into 15 languages.
+
+Daniel has helped organisations of all types to use AI and Digital Technologies effectively, and to navigate the complex path to Digital Transformation. He has worked with a wide range of businesses, from startups through to global clients like the Google, Sony, Tesco, Vodafone, Mercedes, L’Oreal and Warner Bros.
+
+Daniel’s training and consultancy is backed up by many years of real world experience, planning and implementing digital campaigns, putting AI into practice, and implementing successful digital transformations. Daniel prides himself on his practical and hands-on training content, and brings best practice from many years working for a broad range of International clients.
+
+His career has covered both the technical and business aspects of AI and transformation, meaning he is able to bridge the gap between the two and make best use of the tools and technology available.
+
+Why attend?
+
+- Benchmark your organisation's AI maturity and understand where you are on the journey from experimentation to enterprise-wide impact.
+- Identify the barriers holding progress back, from leadership capability and workforce readiness to culture, governance and ways of working.
+- Learn how leading organisations are using AI to redesign work, improve productivity and deliver measurable business outcomes.
+- Leave with a practical next step and clear priorities to accelerate AI adoption and demonstrate ROI in your organisation.
+
+## Register now
+
+## Curious? Great.
+
+Explore the AI Academy"
+2026-12-09,2026-12-09T19:45:11+00:00,corndel.com,https://www.corndel.com/events-and-webinars/leading-what-you-cant-see-the-leadership-challenge-of-ai-adoption,ok,Leading What You Can't See: The Leadership Challenge of AI Adoption,441,"NAW 2027
+
+Event
+
+11 February 2027
+
+# Leading What You Can't See: The Leadership Challenge of AI Adoption
+
+Why do so many AI initiatives fail to move beyond the pilot stage?
+
+Despite significant investment in AI, many organisations struggle to turn experimentation into lasting business value. Success depends on more than technology alone. It requires effective leadership, strong governance, a clear approach to risk, and the ability to bring people with you.
+
+Join Corndel and Imperial Executive Coaching for an interactive masterclass exploring the leadership shifts required to succeed in the age of AI. Drawing on recent research and real-world examples, including Microsoft's Copilot rollout and lessons from the M&S cyber attack, we'll examine why adoption stalls and what leaders can do differently.
+
+You'll discover three critical leadership shifts shaping the future of work, along with five practical capabilities you can begin building immediately to drive AI adoption, strengthen organisational readiness, and create lasting impact.
+
+AI and Data Skills
+
+## Leading What You Can't See: The Leadership Challenge of AI Adoption
+
+Date: 11 February 2027
+
+Location: Online
+
+Join us online on Thursday 11 February 2027 for our Imperial Executive Education Masterclass: Leading What You Can't See - The Leadership Challenge of AI Adoption. As many organisations invest heavily in AI, why are so many still struggling to see results? This masterclass proposes a practical framework for leaders and executives facing one of the defining challenges of our time: leading an AI-enabled transformation they cannot fully see, cannot fully understand technically, and cannot make certain for their teams.
+
+Key Details:
+
+📅 Thursday 11 February 2027
+🕕 1:00 – 2:00pm GMT
+📍 Online
+🎟️ Free to attend
+
+Your keynote speaker: Dr. Aurélie Cnop
+
+Dr. Aurélie Cnop helps leaders navigate the human side of technological change. Trained as an engineer and holding a PhD in Organisational Behaviour from LSE, she brings together technical understanding and deep expertise in how people and organisations really work.
+
+Aurélie began her career as a management consultant at Deloitte, A.T. Kearney and Novartis, advising organisations through complex change. Today she designs and delivers executive education for senior leaders, including the NHS Digital Health Leadership programme, equipping them to lead digital and AI-driven transformation at Imperial College London. At LSE, she teaches leadership, organisational behaviour and negotiation, where she also leads the School’s online AI programmes.
+
+An active researcher and published author, Aurélie has written several books, including Futureproofing Your Life, and is completing a new book on separating AI hype from real value for business leaders. She also invests in and advises technology-driven companies in the quantum computing sector.
+
+## Register now
+
+## Curious? Great.
+
+Explore the AI Academy"
+2026-12-09,2026-12-09T19:45:12+00:00,corndel.com,https://www.corndel.com/news/how-to-spot-high-value-ai-opportunities,ok,How to spot high-value AI opportunities | Corndel,1143,"Articles
+
+News
+
+9 December 2026
+
+# How to spot high-value AI opportunities
+
+Share:
+
+Most businesses understand that AI is important. The real challenge is figuring out where it adds value and how your team can make those decisions confidently. It's easy to talk about big ambitions in a strategy presentation, but it’s harder to carry them out.
+
+This challenge is the focus of the business transformation unit in our impact with AI course. It encourages business analysts and change leaders to move beyond general enthusiasm and develop a reliable way to find opportunities that align with business goals.
+
+By building your approach around these developments, from identifying a strong use case to validating it and planning next steps, you can help position your business at the forefront of your industry.
+
+## What makes an AI opportunity high value
+
+A valuable AI opportunity isn’t just the one that sounds impressive in meetings. It needs to arrive at the midpoint where it addresses a real business priority, but is also something you can achieve. This helps you avoid implementing software for its own sake.
+
+Start by checking whether the opportunity supports a goal leaders care about and examine the process involved. If no one can clearly explain how the work is done today, it’s too soon to invest in changing it. Consider whether you have the right data, skills and oversight, or whether you need to develop them first.
+
+Opportunities that pass these simple tests are usually worth investing in immediately. Those that meet only one often need more preparation before making the shortlist. This approach keeps your search focused on real business needs.
+
+### Why ambition needs process to support it
+
+Ambition often isn’t the issue. Most leadership teams agree that AI transformation matters and have permission to explore it. The real challenge is deciding where to focus first, in a way that finance or operations leaders can support.
+
+We’ve discussed why AI adoption can slow down after picking a use case and the cultural changes needed to keep it going. This article looks at an earlier stage: how to identify, test, and prioritise the best opportunities so your efforts focus where they matter most.
+
+## Make your software address your problems
+
+The best insights come not from AI tools, but from the people actually doing the work. When a business analyst spends time with a team, they often hear about the same problems. It could be a report that takes too long to prepare, a decision delayed by unreliable data or a process that only one person knows how to do.
+
+These recurring frustrations are more valuable than a long list of workshop ideas, as they show real, measurable costs. Treat each issue not as an answer but an opportunity. The three main considerations for any task, especially any with errors, are frequency, time and cost. A task done 50 times a week can add up to a high yearly cost.
+
+This is where a business analyst’s skills are especially valuable. By mapping out the process before choosing any technology, teams avoid picking the easiest tool just because it’s available. This keeps the focus on solving real work problems, not just following a vendor’s sales pitch.
+
+### Validate before you commit
+
+Finding an opportunity isn’t the same as proving it’ll work. Skipping this step is where many AI investments are lost. Before turning a use case into a business case, run a quick, honest test.
+
+AI is only as good as the information it uses, so confirm the data exists, is accurate and who owns it. Test the assumptions about the benefits. If you expect a task to go from two hours to 20 minutes, try to check that estimate in a small way before including it in your forecast.
+
+A quick pilot or chat with the team doing the work can confirm or correct your numbers. Validation should also cover governance. This doesn’t have to slow things down. It should happen early, pre-contract signing where possible, when it’s still easy and inexpensive to make changes.
+
+### Prioritise around value and effort
+
+After you have a list of validated opportunities, prioritise them by comparing value to effort. Value depends on the size of the business benefit and how closely it supports your goals. Effort includes the work needed to build, implement and manage the solution.
+
+A quick comparison works better than a long debate. List each opportunity with its costs, estimated value & effort and how confident you are in those numbers. Tackle high-value, low-effort opportunities first. The others can go into a pipeline to revisit as your team’s skills and confidence grow.
+
+This is also where a benefits map is useful. By showing who benefits, what changes for them, and how you will measure improvement, you give everyone a common reference point. This common understanding lasts beyond the initial workshop.
+
+### Build the case leaders will back
+
+Even after validating and prioritising an opportunity, you still need to turn it into a business case that makes sense to people outside the project team. Don’t get bogged down in the technical details; explain it in terms leaders understand, like cost, risk, timeline and expected return.
+
+Make your business case specific: identify the process it impacts, the team involved and the metric that will show if it worked. Include the assumptions you tested during validation, so reviewers can see why you are confident in your numbers. A case like this usually gets approved faster because it answers questions before they’re asked.
+
+This is exactly what the business transformation module covers. It teaches business analysts and change leaders how to build strong business cases as part of an organised approach to AI transformation. Companies like Mitie have used this method to move from scattered AI projects to a more organised and confident adoption programme.
+
+Turning methods into habits
+
+Finding valuable AI opportunities is less about guessing the future and more about building a repeatable habit. Begin with a real problem, test it honestly and let the data support your case. Teams that use this method regularly do better than those who follow the latest AI trends.
+
+This kind of progress doesn't happen by accident and is rarely achieved alone. Building these skills across a team of business analysts and change leaders takes more than good intentions; it requires fully organised support.
+
+If you want to turn your organisation’s AI ambitions into real, everyday results, get in touch with Corndel. Learn how our AI Academy programmes, including Business Impact with AI, can help your team build these skills from the ground up.
+
+## Looking to guide your organisation into the future of work with AI?
+
+Share your details and we’ll connect with you shortly.
+
+## Looking to guide your organisation into the future of work with AI?
+
+Share your details and we’ll connect with you shortly."
+2026-12-09,2026-12-09T19:45:14+00:00,kaplan.co.uk,https://kaplan.co.uk/blog/features/mustafa-davies-power-bi,ok,How Mustafa built his confidence with Power BI,876,"Category
+
+# Features
+
+Topical content including advice, news and opinion pieces from Kaplan to engage individuals and organisations.
+
+# How Mustafa built his confidence with Power BI
+
+Kaplan · 4 minute read · Published 9 Dec, 2026
+
+## Table of contents
+
+Share article
+
+Finance teams use data to answer practical questions about how a business is performing, from where staff time is going to which projects are profitable. Building reports that help managers answer those questions was part of the challenge Mustafa Davies, a chartered accountant, took on when he became Financial Data Lead at Kiwa.
+
+He chose to study the Analytics in Power BI: ICAEW Certificate for Finance Professionals to refresh his skills. The course gave him the confidence to build his own reports, starting with a project that would help managers understand how staff time was being used across projects.
+
+Here’s how Mustafa made time to study alongside his new role and applied what he learnt at Kiwa.
+
+## Building on his finance experience
+
+In his role at Kiwa, a global testing, inspection and compliance firm, Mustafa works on transforming finance systems and using business intelligence (BI) reporting to support management decisions.
+
+He already had experience with Power Query, and the move into his new role gave him a reason to spend more time working with Power BI.
+
+“I wanted a refresher in Power BI to support my new role.”
+
+As a chartered accountant, Mustafa felt the course offered through ICAEW was a good fit. Kiwa agreed to cover the cost of the course.
+
+## Developing his skills through practical exercises
+
+The course gave Mustafa a chance to look at how data analytics is used across finance before working through examples himself.
+
+Alongside insights from industry practitioners, he explored how to access and shape data in Power Query and how to make Power BI reports work for different users.
+
+“I liked the structure of the course which moved through the topics at a good pace.”
+
+The case studies gave him an opportunity to test his understanding. To answer the questions, he had to work through the exercises in full and apply what he’d learnt from the videos, explanations and course materials. He also found the use of AI to mark his responses in the knowledge checks effective.
+
+## Applying what he learnt to reporting at Kiwa
+
+One of the first opportunities for Mustafa to use his learning came while he was still studying.
+
+“While I was doing the course, I was also developing my first report on our lab staff timesheets, so I was able to immediately apply what I was learning.”
+
+The report helps Kiwa’s general managers monitor staff utilisation and project profitability.
+
+“The main benefit was to increase my confidence in using Power BI.”
+
+## Making time to study alongside work
+
+Mustafa found that the course took more time than he’d expected, particularly when it came to completing the practical exercises properly. With his line manager’s support, he was able to set aside regular time to focus on his studies.
+
+“With the support of my line manager, I blocked a day a week to work on the course and was able to finish it within around six weeks.”
+
+Mustafa found the course administration straightforward and was able to work through the materials independently.
+
+## Continuing to develop his data skills
+
+Data analytics and business intelligence remain a core part of Mustafa’s role. Looking ahead, he plans to keep developing his skills in both areas as he takes on more reporting work.
+
+For anyone considering the course, Mustafa’s experience shows how a refresher can help build on skills you already have and give you the confidence to use them on your own projects.
+
+“The course is well built and I found it very effective as an introduction to Power BI. I learnt much more than I expected.”
+
+## Explore Kaplan’s data and technology training
+
+If you work in finance and want to build your confidence with data and reporting, Kaplan’s Analytics in Power BI: ICAEW Certificate for Finance Professionals gives you the opportunity to practise using Power BI through finance case studies.
+
+You can also explore Kaplan’s other ICAEW Data Analytics certificates. The Analyst Pathway is an option if you want to develop your technical analysis skills, while the Management Pathway is designed for finance professionals in leadership roles.
+
+If you’d like to build your skills while gaining practical experience at work, take a look at Kaplan’s data and technology apprenticeships.
+
+## Build your confidence with Power BI for finance
+
+Learn more
+
+Tags:
+
+ACA ICAEW Career and personal development Data analysis
+
+Mentioned Products:
+
+Analytics in Power BI
+
+## Table of contents
+
+Share article
+
+## Related articles
+
+### Moving more, together: reflecting on Kaplan’s Movement Challenge
+
+This blog post explores how Kaplan’s Movement Challenge helped people build healthy habits and connect through inclusive physical activity.
+
+Kaplan
+
+7 minute read
+
+### From AI to ROI: Who owns the problem? Exploring Kaplan’s report
+
+Explore Kaplan’s AI to ROI report and discover what organisations need to turn AI investment into workforce capability and meaningful business value.
+
+Kaplan
+
+4 minute read
+
+View all articles
+
+## Stay in the loop
+
+Subscribe to our newsletter to receive:
+
+- Exclusive offers
+- Webinar invites
+- Accountancy insights
+
+Subscribe to our Newsletter"
+2026-12-09,2026-12-09T19:45:17+00:00,firstintuition.co.uk,https://www.firstintuition.co.uk/fihub/aat-summaries-of-tax-changes-fa2026-update/,ok,AAT: Summary of Tax Changes - Finance Act 2026 Update - First Intuition,271,"- Home
+- FI Hub
+- AAT: Summary of Tax Changes – Finance Act 2026 Update
+- 9 December 2026
+
+# AAT: Summary of Tax Changes – Finance Act 2026 Update
+
+Finance Act 2026 (FA2026) will be examinable from Monday 25th January 2027 with no crossover period. At First Intuition, we have created some downloadable documents to summarise the key changes between FA2025 and FA2026.
+
+These documents summarise the key changes between FA2025 and FA2026.
+
+## Tax Processes for Businesses Finance Act 2026 Update
+
+The AAT have made changes to the reference materials for this unit to reflect changes in tax legislation. The syllabus specification and the assessment format remain unchanged.
+
+## Business Tax Finance Act 2026 Update
+
+The AAT have made changes to the reference materials and the syllabus specification for this unit. There have been no changes to the assessment format.
+
+## Personal Tax Finance Act 2026 Update
+
+The AAT have made changes to the reference materials for this unit to reflect changes in tax legislation. The syllabus specification and the assessment format remain unchanged.
+
+## Download summaries of the key changes between FA2025 and FA2026.
+
+Before you can download the summary updates, we kindly ask you to give us your contact details.
+
+For help or advice on your AAT study, please get in touch with us today.
+
+Check out our FREE AAT revision sessions.
+
+Listen to our Podcast.
+
+Did you know about our YouTube channel?
+
+Want to read more tips, tricks and exclusive news from First Intuition? Head to the FI Hub.
+
+#### SHARE THIS ARTICLE
+
+- Facebook
+- Linkedin
+- Twitter
+
+#### Date
+
+##### Title
+
+Read More"
+2026-12-09,2026-12-09T19:45:20+00:00,mmu.ac.uk,https://mmu.ac.uk/aj-bell-case-study,http_404,,0,
+2026-12-09,2026-12-09T19:45:22+00:00,mmu.ac.uk,https://mmu.ac.uk/graduation/before/book-your-place-guest-tickets,ok,Book your graduation place and guest tickets | Manchester Metropolitan University Manchester Metropolitan University Facebook X YouTube LinkedIn Instagram TikTok Threads,1667,"# Book your place and guest tickets
+
+How to register for your graduation ceremony, and get your allocation of guest tickets.
+
+## How to book
+
+Invites to register for the 2027 ceremonies will be sent to student’s personal email addresses in late April 2027.
+
+### How to book
+
+Dates for registering are yet to be confirmed. Keep an eye on this page for further information. We recommend adding [email protected] to your safe contacts. If you have not received your invite to register by the end of April 2027, please contact the graduation team.
+
+Please tell us about any accessibility needs or special requirements when you book. Find out more about requesting accessibility support.
+
+### Guest ticket limit
+
+You can book one ticket for yourself and up to two guest tickets.
+
+Each guest must have their own ticket, including babies and children of all ages. Although we work hard to make ceremonies as welcoming and inclusive as possible, the nature and duration of the ceremonies may make them unsuitable for babies and young children.
+
+If you need more, find out how to buy extra guest tickets.
+
+### Booking deadline
+
+The booking deadline date is yet to be confirmed. Please note that ceremonies may close early due to capacity restrictions. Please book your place as soon as you receive your invitation.
+
+### Next steps after booking
+
+- Book your robes and photography
+- Apply for visa(s), if you’re an international student
+- Buy extra guest tickets
+- Plan your travel, accommodation and restaurant reservations
+
+## Get help with your booking
+
+My ceremony is full
+
+### My ceremony is full
+
+If your ceremony is full, we’ll help you register for an alternative ceremony.
+
+If you are a current student or recent graduate, please send your request via the Assist Portal.
+
+If you are a past student and no longer have access to your MMU network account, please email [email protected] and include:
+
+The subject line: Graduation Class of 2027 Ceremony Full
+
+Your student ID number
+
+Graduating students must contact us directly due to GDPR.
+
+I haven't received my booking invitation
+
+### I haven't received my booking invitation
+
+If you have not received an invitation by end of April 2027, follow these steps:
+
+- Check your junk or spam folders
+- If you still can’t see the invite and are a current or recent graduate, please contact us as soon as possible via the Assist Portal.
+
+If you are a past student and no longer have access to your MMU network account, please email [email protected] and include:
+
+the subject line: Graduation Class of 2027 Invitation Not Received
+
+your student ID number
+
+If you left Manchester Met more than two years ago and deferred your graduation, please mention this in the email.
+
+Graduating students must contact us directly due to GDPR.
+
+How to log into the booking system
+
+### How to log into the booking system
+
+- Open your email invitation
+- Click the registration link to go to the ceremonies system
+- Click Forgot Password
+- Enter your Personal Email Address
+- Click the Send Reset Link button. This will trigger an email
+- On receipt of this email, click Reset Password
+- This will take you back to the booking system and allow you to add a password.
+- Login using your personal email address and your new password that you have just set
+
+If you still cannot log in, please call the Graduation Helpline between 10am and 4pm: 0161 247 5959.
+
+I've missed the booking deadline
+
+### I've missed the booking deadline
+
+If you missed the deadline for the 2027 ceremonies, you can request to join the 2028 ceremonies.
+
+If you are a current student or recent graduate, please send your request via the Assist Portal.
+
+If you are a past student and no longer have access to your MMU network account, please email [email protected] and include:
+
+- The subject line: Missed Graduation Booking Deadline
+- Your student ID number
+
+Graduating students must contact us directly due to GDPR.
+
+I can't attend my ceremony date
+
+### I can't attend my ceremony date
+
+If you can’t join your ceremony due to exceptional circumstances such as illness, bereavement or pregnancy and are a current student or recent graduate, please send your request via the Assist Portal.
+
+If you are a past student and no longer have access to your MMU network account, please email [email protected] and include:
+
+the subject line: Alternative graduation ceremony request
+
+your student ID number
+
+We’ll try to accommodate requests wherever possible.
+
+I'm not attending a ceremony – can I still get my award?
+
+### I'm not attending a ceremony – can I still get my award?
+
+Yes – we send all certificates by following the ceremonies.
+
+We’ll send it to your permanent address, so provide an address that you can access from the end of July following the graduation period.
+
+#### How to update your address
+
+To update your address, please contact the Student Hub to update your permanent address.
+
+Any addresses updated after this deadline may not be updated in our system and so your documents may be sent to an incorrect address.
+
+Graduation eligibility
+
+### Graduation eligibility
+
+You must fulfil the following criteria to be eligible to attend your graduation ceremony.
+
+#### Award completion
+
+If you are entitled to a pass degree, or a higher qualification, you can attend graduation, even if you still have resits to do.
+
+A pass degree is given when a student has passed at least 60 credits (half) of the final year of an undergraduate degree. Placement credits, practice credits (e.g. RISE) or transferred credits will not be included in a taught credit total. A student would not be expected to attend graduation if they have achieved less than 60 credits in their final year.
+
+For all other programmes, full completion is required to be eligible for graduation.
+
+#### Tuition fees
+
+You must have paid all tuition fees owed to the University. You will not receive any information for your ceremony if you owe outstanding tuition fees. This does not include any non-tuition fee debts. If you have outstanding tuition fees, please set up a payment plan by emailing the finance team at [email protected].
+
+I have two different awards - which ceremony do I attend?
+
+### I have two different awards - which ceremony do I attend?
+
+Some students may be due to graduate for two different awards. For example, an undergraduate degree and a postgraduate degree. Students with two awards will be invited to attend the ceremony for their higher award only.
+
+If you would like to attend Graduation ceremonies for both awards, please contact the Graduation team.
+
+## Accessibility needs and special requirements
+
+How to request support
+
+### How to request support
+
+If you have any accessibility requirements, please make us aware when you book your place. We’ll contact you if we require more information.
+
+This may include, but is not limited to:
+
+- sitting in range of a hearing receiver
+- having a British Sign Language (BSL) interpreter at your ceremony
+- sitting closer to the front of the auditorium, and/or with an assistance dog
+- help with a wheelchair, walking aid or mobility difficulties, or needing an aisle seat for any other reason
+- support due to neurodivergence and/or sensory processing issues
+- pregnancy-related accommodations
+- temporary disabilities, such as a broken leg
+
+If you are a current student or recent graduate and need to make alterations or additions after booking, please get in touch through the Assist Portal.
+
+If you are a past student and no longer have access to your MMU network account, please email [email protected] and include:
+
+- the subject line: Accessibility Needs / Special Request
+- your student ID number
+
+Guests, companions and carers
+
+### Guests, companions and carers
+
+#### Guests
+
+Venue staff will help your guests choose appropriate seats on the day and assist with accessibility needs. Unfortunately, we cannot allocate guest seats in advance or provide BSL interpreters for guests.
+
+#### Companions and carers
+
+If you have an essential companion or carer, please use one of your guaranteed guest tickets where possible. If you need an additional ticket for them, you will be asked to submit evidence to support a registered carer attending. This can be a carer appointed according to any of the following:
+
+- Entitlement to Disability Living Allowance for children under 16 or DLA/Personal Independent Payments (PIP) for those aged 16-64, in the form of a letter stating that the benefit has been awarded.
+- Attendance Allowance or Carer’s Allowance letter of award.
+- Employment and Support Allowance (ESA) letter notifying the recipient that the benefit has been awarded Incapacity Benefit.
+- In the case of visual impairment, a registration card known as the BD8 or a Certificate of Visual Impairment (CVI).
+- A recognized Assistance Dog ID Card.
+- Credibility’s Access Card.
+
+Please note, if none of the above is available, get in touch and we will try our best to accommodate where possible.
+
+If you need an additional ticket for them, please request it before the booking deadline, (deadline date TBC):
+
+- Assist portal: current and recent graduates
+- [email protected]: only if you are a past student or no longer have access to your MMU Network Account).
+
+If we do not receive your request by this date, there is no guarantee we will be able to provide you with an additional ticket due to capacity restrictions and planning.
+
+Venue accessibility
+
+### Venue accessibility
+
+- Registration: Find out about accessibility at The Edwardian Hotel
+- Your ceremony: Find out about accessibility at The Bridgewater Hall
+
+## Contact information
+
+### Contact us
+
+If you cannot find the answer to your graduation question, please submit your enquiry through:
+
+- The Assist Portal: current students and recent graduates
+- [email protected]: past students only, or those who can not access their MMU network account
+
+We cannot discuss a student’s account or graduation with anyone else, including parents and guardians, due to GDPR."
+2026-12-09,2026-12-09T19:45:24+00:00,mmu.ac.uk,https://mmu.ac.uk/graduation/ceremony-schedule,ok,Graduation ceremony schedule | Manchester Metropolitan University Manchester Metropolitan University Facebook X YouTube LinkedIn Instagram TikTok Threads,84,"# Graduation ceremony schedule
+
+## Graduation ceremonies
+
+The Graduation ceremonies for 2027 will take place 12th - 23rd July 2027.
+
+## Contact information
+
+### Contact us
+
+If you cannot find the answer to your graduation question, please submit your enquiry through:
+
+- The Assist Portal: current students and recent graduates
+- [email protected]: past students only, or those who can not access their MMU network account
+
+We cannot discuss a student’s account or graduation with anyone else, including parents and guardians, due to GDPR."
+2026-12-09,2026-12-09T19:45:25+00:00,mmu.ac.uk,https://mmu.ac.uk/graduation/on-the-day,ok,On the day of your graduation ceremony | Manchester Metropolitan University Manchester Metropolitan University Facebook X YouTube LinkedIn Instagram TikTok Threads,842,"# On the day of your graduation ceremony
+
+Explore your graduation ceremony timings, venue information and accessibility, and how to watch your ceremony online.
+
+## Ceremony timings
+
+We’re looking forward to seeing you at Graduation and are working hard on the final preparations to make sure your day runs as smoothly as possible. You will be emailed your student and guest digital tickets the week before ceremonies begin so please look out for this.
+
+Enhanced bag checks will be taking place at the main entrance of the Bridgewater Hall. Bags and overcoats will not be permitted into the auditorium—a cloakroom will be available. Flags, banners, smoke bombs, confetti poppers, pyrotechnics, and liquids will not be allowed into the building as per The Bridgewater Hall security policy.
+
+We respectfully ask that graduands and guests support the spirit of the occasion and the achievements of your fellow attendees by:
+
+- Following the guidance for the day and arriving at your ceremony on time. More information about timings for the day can be found below and will be in your ticket email.
+- Remaining seated for the duration of the event. Please note ceremonies can run for up to two hours.
+- Stepping outside the auditorium with young children if they become restless.
+- Not disrupting the event. Please be reminded this event is not an agreed site of protest.
+- Leaving the Bridgewater Hall and surrounding area once the ceremony has finished to allow space and movement for students and guests coming into the next ceremony.
+
+### Your on-the day checklist
+
+We’re looking forward to seeing you at Graduation and are working hard on the final preparations to make sure your day runs as smoothly as possible.
+
+Follow our step-by-step guide to attending your graduation. Please arrive at least 2.5 hours before your ceremony start time.
+
+- Check-in at the Edwardian Hotel, including robing and photography
+- Go to the Bridgewater Hall for your ceremony
+
+10:30am ceremony
+
+### 10:30am ceremony
+
+All graduates need to be on time. Latecomers will not be admitted and instead offered an alternative ceremony.
+
+You must allow enough time to collect your tickets, pick up your robe, and have photography (if desired) at The Edwardian Hotel before your ceremony at The Bridgewater Hall.
+
+If you are short of time, you may join the queue for photography after your ceremony has finished.
+
+No more registrations will be permitted after 9:30am.
+
+If you are late for any reason, you will be offered to attend an alternative ceremony.
+
+- Registration opens at The Edwardian Hotel - 8:00am
+- Student and guest seating begins at The Bridgewater Hall- 9:15am
+- All graduates seated by - 9:45am
+- Ceremony begins - 10:30am
+
+2:00pm ceremony
+
+### 2:00pm ceremony
+
+All graduates need to be on time. Latecomers will not be admitted and instead offered an alternative ceremony.
+
+You must allow enough time to collect your tickets, pick up your robe and have photography (if desired) at The Edwardian Hotel before your ceremony at The Bridgewater Hall.
+
+If you are short of time, you may join the queue for photography after your ceremony has finished.
+
+No more registrations will be permitted after 1:00pm.
+
+If you are late for any reason, you will be offered to attend an alternative ceremony.
+
+- Registration opens at The Edwardian Hotel - 11:30am
+- Student and guest seating begins at The Bridgewater Hall – 12:45pm
+- All graduates seated by – 1:15pm
+- Ceremony begins – 2:00pm
+
+5:30pm ceremony
+
+### 5:30pm ceremony
+
+All graduates need to be on time. Latecomers will not be admitted and instead offered an alternative ceremony.
+
+It is important that you allow enough time to collect your tickets, pick up your robe and have photography (if desired) at The Edwardian Hotel before your ceremony at The Bridgewater Hall.
+
+If you are short of time, you may join the queue for photography after your ceremony has finished.
+
+No more registrations will be permitted after 4:30pm.
+
+If you are late for any reason, you will be offered to attend an alternative ceremony.
+
+- Registration opens at The Edwardian Hotel - 3:00pm
+- Student and guest seating begins at The Bridgewater Hall - 4:15pm
+- All graduates seated by - 4:45pm
+- Ceremony begins - 5:30pm
+
+### Registration at The Edwardian Hotel
+
+How to get to the venue, parking, and what happens when you get there, including robing and photography.
+
+Find out more
+
+### Your graduation ceremony at The Bridgewater Hall
+
+How to get to the venue, accessibility, parking and what happens at the ceremony.
+
+Find out more
+
+### Watch graduation ceremonies live online
+
+Share the experience of the ceremony, using this live video link.
+
+Find out more
+
+## Contact information
+
+### Contact us
+
+If you cannot find the answer to your graduation question, please submit your enquiry through:
+
+- The Assist Portal: current students and recent graduates
+- [email protected]: past students only, or those who can not access their MMU network account
+
+We cannot discuss a student’s account or graduation with anyone else, including parents and guardians, due to GDPR."
+2026-12-09,2026-12-09T19:45:27+00:00,mmu.ac.uk,https://mmu.ac.uk/graduation/on-the-day/watch-online,ok,Watch graduation ceremonies live online | Manchester Metropolitan University Manchester Metropolitan University Facebook X YouTube LinkedIn Instagram TikTok Threads,114,"# Watch graduation ceremonies live online
+
+Share the experience of the ceremony, using this live video link.
+
+## How and when to watch
+
+The live stream of the Class of 2026 graduation ceremonies has now ended.
+
+### Video archive
+
+Watch previous graduation ceremonies from the Class of 2026.
+
+Watch again
+
+## Contact information
+
+### Contact us
+
+If you cannot find the answer to your graduation question, please submit your enquiry through:
+
+- The Assist Portal: current students and recent graduates
+- [email protected]: past students only, or those who can not access their university network account.
+
+We cannot discuss a student’s account or graduation with anyone else, including parents and guardians, due to GDPR."
+2026-12-09,2026-12-09T19:45:29+00:00,mmu.ac.uk,https://mmu.ac.uk/study/apprenticeships/timetables/ai-and-automation,ok,AI and Automation teaching dates | Manchester Metropolitan University Manchester Metropolitan University Facebook X YouTube LinkedIn Instagram TikTok Threads,352,"# AI and Automation teaching dates
+
+## Teaching dates
+
+Apprentices will access their timetables through their virtual learning environment, once they have enrolled. Moodle provides the most up-to-date and accurate timetable information for apprentices, including assessment deadlines.
+
+Each module and mode of assessment is supported by a specific skills session designed to help apprentices develop the skills required for completion of assessments.
+
+Timetables are subject to change. Apprentices should check their online timetables regularly for up-to-date information.
+
+Below are the teaching dates for this academic year.
+
+Year 1 (January 2027 Cohort 1)
+
+### Year 1 (January 2027 Cohort 1)
+
+Induction
+
+- Monday 11 January 2027, 9:30-12:30, BS 6.35
+
+AI Foundation & Responsible Practice
+
+- Monday 11 January 2027, 13:30-17:00, BS 6.35
+- Tuesday 12 January 2027, 9:30-17:00, on campus (room TBC)
+- Wednesday 13 January 2027, 9:30-17:00, on campus (room TBC)
+- Monday 18 January 2027, 15:30-16:30, online
+- Monday 25 January 2027, 9:30-17:00, online
+- Monday 1 February 2027, 15:30-16:30, online
+- Monday 8 February 2027, 9:30-17:00, online
+- Monday 15 February 2027, 15:30-16:30, online
+- Monday 22 February 2027, 9:30-17:00, on campus (room TBC)
+- Tuesday 23 February 2027, 9:30-17:00, on campus (room TBC)
+- Monday 1 March 2027, 15:30-16:30, online
+- Monday 8 March 2027, 9:30-17:00, online
+- Monday 15 March 2027, 15:30-16:30, online
+- Monday 22 March 2027, 9:30-17:00, online
+
+Designing and Developing AI-Enabled Automation Solutions
+
+- Monday 10 May 2027, 9:30-17:00, on campus (room TBC)
+- Tuesday 11 May 2027, 9:30-17:00, on campus (room TBC)
+- Monday 17 May 2027, 15:30-16:30, online
+- Monday 24 May 2027, 9:30-17:00, online
+- Tuesday 1 June 2027, 15:30-16:30, online
+- Monday 7 June 2027, 9:30-17:00, online
+- Monday 14 June 2027, 15:30-16:30, online
+- Monday 21 June 2027, 9:30-17:00, on campus (room TBC)
+- Tuesday 22 June 2027, 9:30-17:00, on campus (room TBC)
+- Monday 28 June 2027, 15:30-16:30, online
+- Monday 5 July 2027, 9:30-17:00, online
+- Monday 12 July 2027, 15:30-16:30, online
+- Monday 19 July 2027, 9:30-17:00, online
+
+### Apprenticeship Engagement Weeks
+
+• w/c 2 November 2026
+• w/c 1 February 2027
+• w/c 17 May 2027"
+2026-12-09,2026-12-09T19:45:32+00:00,mmu.ac.uk,https://mmu.ac.uk/study/international/study-abroad/offer-holders/turing-scheme-funded,ok,Turing Scheme funded exchanges | Manchester Metropolitan University Manchester Metropolitan University Facebook X YouTube LinkedIn Instagram TikTok Threads,2550,"# Turing Scheme Terms and Conditions
+
+## Turing Scheme terms and conditions
+
+Turing Scheme Grant rates for the 2026-2027 academic year
+
+### Turing Scheme Grant rates for the 2026-2027 academic year
+
+The Turing Scheme is the UK government’s flagship student mobility funding programme that provides funding to UK organisations to unlock life-changing experiences across the world for their students.
+
+The funding is a contribution towards the cost of studying abroad to provide you with the chance to develop new skills, gain vital international experience and boost your employability. You can also use the funding to develop your language skills and a deeper understanding of other cultures.
+
+To be eligible for Turing Scheme funding, you must:
+
+- have been accepted by the Study Abroad and Exchange team as being eligible for Turing Scheme funding.
+
+have completed an online Pre-travel survey and received formal approval from Manchester Metropolitan University to travel abroad to undertake your mobility placement at your host organisation.
+
+complete all of the required Stage 1 and Stage 2 Turing Scheme documentation – details can be found under the heading “Documentation” within these terms and conditions.
+
+remain a registered student at Manchester Metropolitan University, be actively undertaking your mobility placement, and physically living in your host country abroad for the full duration of the mobility period.
+
+- meet all of the Turing Scheme requirements set out in these Terms and Conditions.
+
+#### Turing Scheme Grant Rates for 2026 - 2027 academic year
+
+The Turing Scheme provides funding to help with daily living costs.
+
+The amount you can receive depends on the group the destination is in.
+
+Groups are based on an assessment of the general cost of living in those destinations:
+
+- group 1 – higher cost of living
+- group 2 – lower cost of living
+
+Information on the destinations in each group is available in the list of destinations and grant rates.
+
+There are different rates depending on the length of the placement. Students who complete a placement lasting more than 57 days will receive the 57 to 365 days rate for the whole placement, including the first 14 to 56 days.
+
+#### The standard funding amount for students is:
+
+Placement duration Group 1 Group 2
+
+14 to 56 days £19 per day £17 per day
+
+57 to 365 days £14 per day £12 per day
+
+#### The higher rate funding amount for students who meet the criteria for disadvantage within the Turing Scheme is:
+
+Placement duration Group 1 Group 2
+
+14 to 56 days £23 per day £21 per day
+
+57 to 365 days £18 per day £16 per day
+
+Supporting students from backgrounds underrepresented in higher education
+
+### Supporting students from backgrounds underrepresented in higher education
+
+A higher grant rate plus travel grant may be available to home undergraduate students who meet the Turing Scheme criteria for disadvantage, as follows:
+
+- someone with an annual household income of £35,000 or less
+
+someone who receives Universal Credit or income-related benefits because they are financially supporting:
+
+- themselves
+
+themselves and someone who is dependent on them, such as a child or partner
+
+- someone with experience of being in care or who is a care leaver – including anyone who is or has been in care, or from a looked after background, at any stage of their life
+
+- a carer, meaning anyone who both:
+
+- looks after a family member, partner or friend who needs help because of their illness, frailty, disability, a mental health problem or an addiction, and cannot cope without their support
+
+is not paid for this care
+
+someone who is estranged – including anyone who has had no contact with their biological or adoptive parents for 12 months or more, or the relationship with their parents has broken down within the last 12 months
+
+- a refugee or an asylum seeker
+
+To make an award, we will need to assess your eligibility for higher rate funding and we will ask you to provide evidence of this.
+
+We can accept the following as evidence:
+
+- Qualifying for support by the Inclusion Service at Manchester Metropolitan University
+- Universal credit or other income-related benefits award letter
+- Income assessment by the Student Loans Company
+
+Official documentation or residence permit confirming humanitarian status as a refugee or asylum-seeker
+
+If you are in receipt of a UK government student loan, you are income assessed when submitting an application to student finance for loans purposes. Manchester Metropolitan University will use this information to assess your household income level. If you are in receipt of a UK government student loan, we would advise you to contact student finance directly to confirm your HRI (household residual income) status and check that you have granted sharing of this information with Manchester Metropolitan University.
+
+If you are not in receipt of a UK government student loan but are eligible to apply, we will ask you to complete an income assessment with the Student Loans Company.
+
+If you are care experienced but do not qualify for support as a care leaver with the Inclusion Service, we will ask for any evidence that you have (either formal or informal) to confirm that you are care experienced. Being care experienced means you will have spent time living with foster carers under local authority care, in residential care (e.g. a children’s home), looked after at home under a supervision order, or in kinship care with relatives or friends, either officially (e.g. a special guardianship order) or informally without local authority support. If you identify with any of the above criteria, please contact the Study Abroad and Exchange team at [email protected] to discuss your eligibility for the higher rate Turing Scheme funding.
+
+Please note: eligibility for these grants depends on the funding received, and not all criteria may apply in every case. Final decisions will be made by Manchester Metropolitan University.
+
+#### Travel funding
+
+The Turing Scheme provides funding towards the direct costs of travel for students who meet the Turing Scheme criteria for disadvantage for one return journey, including transfers.
+
+Funding will be provided based on a travel grant for each destination. There is a list of destinations and grant rates.
+
+If actual costs are less than the published rate, you will only receive funding up to the actual cost.
+
+We will request evidence of the actual travel costs and travel dates and this will include:
+
+- booking confirmation (showing the passenger name and cost)
+- boarding pass (screenshot / download or scan)
+
+How your Mobility Grant will be calculated
+
+### How your Mobility Grant will be calculated
+
+If you are successful in being awarded Turing Scheme funding for your mobility placement abroad, you will be informed of your total mobility grant allowance.
+
+Your total mobility grant allowance is calculated according to the actual length of your mobility period abroad in days, as specified in the Certificate of Start of Mobility and Certificate of End of Mobility.
+
+The start date of the mobility period is the first day that you are required to be present at your host organisation - for mobility periods that start before September, your first day of funding will be 1 September 2026.
+
+- The end date of the mobility period is the last day you are required to be present at your host organisation – your mobility cannot be funded after 31 August 2027.
+
+You will receive 80% of your expected total grant allowance at the start of the mobility period subject to submission of the required Stage 1 documentation.
+
+If you are eligible for a travel grant, you will receive 100% of the actual cost of travel, up to the travel grant rate specified for your destination at the start of the mobility period subject to submission of the required documentation.
+
+You will receive your second instalment of funding at the end of your mobility period abroad, upon submission of the required Stage 2 documentation.
+
+- If the end date on your Stage 2 documentation shows that you completed your mobility placement earlier than outlined in Certificate of Start of Mobility, your total grant allowance will be recalculated according to your actual number of mobility days at your host organisation.
+
+- If the end date on your Stage 2 documentation shows that you completed your mobility placement later than outlined in your Certificate of Start of Mobility and you have not had formal approval for an extension to your funding allowance, your second instalment will be paid according to the original dates outlined in the Certificate of Start of Mobility.
+
+If your travel dates specified in your travel booking/tickets show that you are travelling either after the start of mobility or before the confirmed end of mobility, we will use your travel dates to confirm start and end dates. This is because you can only be funded if you are physically in the host country within the confirmed dates of your study placement abroad.
+
+Payments will be made to you in pound sterling into the UK bank account that you have provided to us on the Bank Form.
+
+Turing Scheme Grant restrictions
+
+### Turing Scheme Grant restrictions
+
+#### Length of mobility period
+
+The Turing Scheme cannot fund mobility periods that are less than 14 days or more than 12 months in duration. All mobility periods abroad must end before 31 August 2027. For mobility periods that start before September, your first day of funding will be 1 September 2026.
+
+#### Travel restrictions
+
+Placements can take place in any destination, but you must follow official foreign travel advice (https://www.gov.uk/foreign-travel-advice). You cannot receive Turing Scheme funding if you are travelling to a destination that has a travel advisory against “all travel” or “all but essential travel”.
+
+#### Restrictions on double-funding
+
+The Turing Scheme prohibits double-funding of placements abroad. This means that participants should not be funded twice for the same expense. Participants cannot use Turing Scheme funding to pay for assets (e.g., IT equipment) or services (e.g., travel) where a participant is, or expects to be, in receipt of funding provided by another source for the same assets or services. For example, if you are in receipt of a Turing Scheme travel grant, you are not allowed to apply for a travel grant via Student Finance England (and vice versa).
+
+As part of the award of Turing Scheme funding, we will ask you to declare whether you are in receipt of any other sources of grant funding or whether you intend to apply for any other sources of grant funding. We will then assess whether this would be classed as double-funding for the Turing Scheme.
+
+Participants can ‘top up’ funding where one source of funding does not meet the full costs of participation in the placement. For example, if travel is more expensive than the amount of funding provided by the Turing Scheme, participants can use funding from another source to cover the additional costs of travel, although this should not exceed the actual travel costs. Similarly, if the Turing Scheme cost-of-living grant does not cover the actual cost of living abroad, participants are allowed to make up the difference between the amount available to them and their total living costs through funding from other sources.
+
+#### Changes to duration of mobility periods
+
+If you wish to extend the duration of your mobility period whilst abroad, you will need to make a request to [email protected] more than one month before the end of the mobility period. We cannot guarantee the availability of funding for extension requests.
+
+If you wish to reduce the duration of your mobility period whilst abroad, please contact the Study Abroad and Exchange team at [email protected] to discuss the academic, financial and wellbeing implications to inform your decision.
+
+Depending on your circumstances, you may need to pay back your grant allowance (in part or in full) if you terminate the mobility period before its expected end date.
+
+How Manchester Metropolitan University will share your data
+
+### How Manchester Metropolitan University will share your data
+
+Manchester Metropolitan University will use Turing Scheme participant information in accordance with the privacy notice information provided during the mobility application stage,
+
+The University is required, as part of the Turing Scheme, to share information about all participants with the Department for Education, the Turing Scheme Delivery Partner. In participating in the Turing Scheme, you acknowledge that the following information will be shared with the DfE, via the Turing Scheme Live Reporting Tool as part of the Turing reporting requirements:
+
+- First name and last name
+- Email address and telephone number, or the email address and telephone number of the person accompanying you if you are under 18
+- Date of birth
+- Learner or student ID number / HUSID ID
+- Home postcode
+- Nationality
+- Ethnicity
+- Gender
+- Level of education
+- Care Leaver, Carer, Asylum Seeker or Refugee status
+- Whether you have a special educational need or a disability
+- Whether you are eligible for extra financial support provided to students who receive funding from the scheme and who are from disadvantaged backgrounds
+- Details of your host organisation location and contact information
+- Start and end dates of your placement
+
+For further information about how the DfE use your information, please see their privacy notice: Privacy notice for the Turing Scheme - Turing Scheme (apply-for-turing-scheme-study-abroad-funding.service.gov.uk)
+
+Documentation you have completed in relation to the award of funding will be held for a period of 7 years from 31 August 2027 and may be shared with the DfE in case of financial audit.
+
+Any information that you share as part of your final report may also be shared with the DfE (Turing Scheme Delivery Partner), if requested.
+
+How the DfE will use your data
+
+### How the DfE will use your data
+
+To find out more about how the Department for Education (DfE) will use your data, please refer to their website.
+
+Documentation
+
+### Documentation
+
+To be eligible for Turing Scheme funding, you must complete all the required documentation. These are split into stage 1 and stage 2 documents, as follows:
+
+Stage 1 Documentation – completed at the start of your exchange
+
+- Student declaration – this confirms that you agree to the Turing Scheme terms and conditions.
+- Certificate of start of mobility – this is signed by your host university to confirm the start of your exchange.
+- Travel Grant Funding Options 2026 – 2027 form – this tells us about your travel expenses and sources of any additional funding.
+- Bank form – this tells us which bank account to pay your funds into.
+- Career and skills questionnaire (first of two) – this is used to assess the impact of your exchange on your professional skills and career outlook.
+
+Stage 2 Documentation – completed at the end of your exchange.
+
+- Certificate of end of mobility – this is signed by your host university to confirm the start and end dates of your exchange.
+- Career and skills questionnaire (second of two) – this is used to assess the impact of your exchange on your professional skills and career outlook.
+- Final report form – this is your chance to give us feedback on your exchange.
+
+Further guidance on how to complete these steps will be sent to you via email.
+
+### Funder"
+2026-12-09,2026-12-09T19:45:35+00:00,solent.ac.uk,https://www.solent.ac.uk/media-hub/news/solent-and-southampton-city-council-strengthen-partnership-to-drive-growth-and-prosperity,ok,Solent and Southampton City Council strengthen partnership to drive growth and prosperity,633,"# Solent and Southampton City Council strengthen partnership to drive growth and prosperity
+
+9 December 2026
+
+Southampton Solent University and Southampton City Council have reaffirmed their shared commitment to supporting economic growth and prosperity across the city, and the wider region, by signing a new Memorandum of Understanding (MoU) today (9 December).
+
+The agreement builds on Solent's Civic Charter and formalises the partnership between the University and Council as they work together to support the city's long term ambitions.
+
+The official signing ceremony took place in the University’s award-winning Spark building. The MoU was signed by Professor James Knowles, Vice-Chancellor of Southampton Solent University, Jillian Kay, Chief Executive of Southampton City Council and Councillor Sarah Bogle, Leader of Southampton City Council. Following the ceremony, representatives from both organisations took part in a roundtable discussion to explore shared priorities and opportunities for collaboration in 2027.
+
+The agreement reflects Solent's commitment to civic partnership as set out in its Strategy 2035, which emphasises collaboration with other civic leaders, businesses and wider society to solve the challenges and opportunities facing the city and region.
+
+With strong roots in Southampton, Solent plays an important role in supporting the city's economic and social development. The University’s ethos is to equip students with the skills, knowledge and practical experience needed to make an immediate contribution to employers and industries through its career-ready approach to education.
+
+15% of Solent students come from Southampton itself, underlining the University's longstanding commitment to widening access to higher education and creating opportunities for local people. While Solent continues to develop international partnerships and extend its global reach, its commitment to Southampton and the communities it serves remains central to its mission.
+
+Professor James Knowles, Vice-Chancellor of Southampton Solent University, said:
+
+""Universities have a vital role to play in the success of their cities, and this agreement demonstrates our shared commitment to Southampton's future. Through closer collaboration with Southampton City Council, we can combine our expertise, resources and networks to create new opportunities for residents, support economic growth and help address some of the key challenges facing our communities.
+
+""As a university deeply rooted in Southampton, we are proud of the contribution our students, graduates and staff make to the city every day. This partnership will help us build on that impact and ensure we continue to support Southampton's ambitions for the years ahead.""
+
+Councillor Sarah Bogle, Leader of Southampton City Council, said:
+
+“Southampton is a key engine of growth for the region and we want to ensure that growth means more opportunities for local people. Southampton Solent University’s practice-led approach can help people build the skills they need for rewarding careers and help businesses find and develop the talent they need to grow.
+
+Working more closely allows us to better use our combined strengths to realise our ambitions for an inclusive, vibrant and thriving Southampton, driving opportunities for both people and businesses and I look forward to putting this agreement into practice together.”
+
+Tags:
+
+General news
+
+General
+
+Share article:
+
+## Related articles
+
+View all news
+
+news
+
+General
+
+### Solent Dean awarded highest level of professional recognition for creative industries education
+
+Dr Allan Taylor, Dean of the School of Creative Industries, has been awarded Principal Fellowship (PFHEA).
+
+1 December 2026
+
+news
+
+General
+
+### 'a space' arts becomes latest Civic Charter partner
+
+Another prominent local partner has signed Solent's civic charter
+
+30 November 2026
+
+news
+
+General
+
+### Solent Dean to help shape future academic leaders across UK business schools
+
+Professor Lois Farquharson will co-lead a national programme developing the next generation of academic leaders in UK business schools.
+
+27 November 2026
+
+news
+
+General
+
+### Autonomous vessel facility to power future maritime skills
+
+Following a successful bid for funding from the OfS, Solent will launch a project to establish an Uncrewed Surface Vessel facility
+
+24 November 2026"
+2026-12-09,2026-12-09T19:45:37+00:00,solent.ac.uk,https://www.solent.ac.uk/media-hub/news/students-conjure-folklore-superstition-and-the-uncanny-at-front-competition-202,ok,"Students conjure folklore, superstition and the uncanny at the FRONT Competition",971,"# Students conjure folklore, superstition and the uncanny at the FRONT Competition
+
+9 December 2026
+
+Student make-up and hair artists took on superstition, folklore and the unsettling at the FRONT Competition 2026, held on Friday 13th November.
+
+Organised by the academic teams behind Southampton Solent University's BA (Hons) Make-up and Hair Design and BA (Hons) Prosthetics and Special Effects courses, the annual competition challenges emerging creative talent to develop and showcase their skills through make-up and creative design.
+
+The competition provides an opportunity for emerging talent to showcase their work, with organisers behind it keen to celebrate and encourage students to develop their creative skills.
+
+This year’s theme, The 13th Night, was inspired by Robert Eggers’ fascination with folklore, ritual, history, isolation, nature, religion and superstition.
+
+Entrants were invited to explore beauty and unease, the familiar and the strange, and transformation and mystery, creating looks that were beautiful, uncanny and slightly unsettling.
+
+Students from Fareham College and Southampton College joined Solent University students, along with students from one of the courses’ progression partners in Norway, Image Akademiet, who joined via a live stream to compete with their UK-based peers.
+
+Entries were judged across three categories: Beauty Unbound, Body Illusions, and a separate college category. Each competitor completed their final look on the day, presented a concept board and discussed their research and design process.
+
+In the college category, entrants drew on myth, magic and legend. Lily Tigg, who placed first in the competition created a 'pagan princess Viking' look, incorporating runes and fur inspired by the Viking era.
+
+Mary Ann Arga who placed second, brought to life Herne the Hunter. ""He’s an English folklore superstition,"" she explained. “He was a huntsman... and so when he died, his ghost then stayed in those woods. It’s seen to be bad luck, danger if you see him.""
+
+Isabel Bucus who placed third, took inspiration from voodoo dolls. ""There’s a spiritual belief called sympathetic magic... with all the pins and the needles embedded in the costume, in the makeup. You can see the stitching. It pretty much shows vulnerability and pain,"" she said. ""I made the costume all by myself, and a makeup that combines kind of creative glam. I experimented with different specialisms, and I think it went pretty well.""
+
+In Beauty Unbound, entrants turned to moths, sirens and mythology. Prosthetics and Special Effects student, Daisy Moody, who placed first, based their look on a moth, a symbol of the dead and of tradition, creating a “caged” design to represent a trapped soul, with wings painted across the face.
+
+Third-year students, Lucy Parkes and Izzy Swift, who placed second, combined the goddess Freya, associated with fertility, with a siren, a figure known for allure and misfortune. They created tentacles emerging from the mouth to represent the siren’s song, painted purple to match the melody, and made ears from wire and hot glue.
+
+Second-year make-up and hair design student, Taylor Mears who took third place, also explored the siren, describing the figure as alluring and glamorous but uncanny.
+
+In Body Illusions, entrants brought some of Europe’s most unsettling folklore to life. Millie Young and Ella Morley, who placed first, created a creature said to live in marshes and moss and snatch children. The pair said their look was inspired by Nordic folklore.
+
+Ffion Davies and Faun Rowe, who placed second, recreated the Cyhyraeth, a Welsh death omen. The spirit is heard screaming three times, they explained, and ""every time she gets closer, it gets a bit quieter and more like a death rattle."" The legend holds that whoever hears it will die the next day. Because the creature is never seen, they said, the design was their full interpretation of what she would look like.
+
+Sebastian Gevaux-Ross, who placed third, turned to Greek mythology with a Sphinx, a creature with the head and body of a woman, the lower body of a lion and the wings of an eagle.
+
+Charlotte Logue, Lecturer in make-up and hair design, said: “A huge congratulations to all the winners of FRONT Competition 2026. We loved watching your ideas take shape and step into a world of superstition and transformation.
+
+""Teaching across both the BA Makeup and Hair Design and BA Prosthetics and Special Effects Design courses, our academic team know firsthand just how valuable FRONT Competition is for students. It offers entrants at every level the chance to test their skills, experiment boldly, and build confidence under real-time industry pressure.
+
+""Producing their finished look on the day, pairing it with a concept board, and talking through research challenges entrants to articulate and defend their vision on the spot. An essential skill for stepping into creative industries. Just as importantly, this competition opens doors to share work, learn from peers, and grow portfolios. Every year we are amazed by what these students produce, and each year FRONT gets bigger and better.
+
+""To this year's winners and every student who entered, well done. You make FRONT Competition something truly special and a delight to host every single year.""
+
+Tags:
+
+Student experience
+
+Fashion, make-up and prosthetics
+
+Share article:
+
+## Related articles
+
+View all news
+
+news
+
+Digital art, animation, games and VFX
+
+### Creating film-ready visual effects through live briefs
+
+Southampton Solent University students have seen their visual effects work on screen in two feature films.
+
+8 December 2026
+
+news
+
+Architecture, interiors and construction
+
+### Students tackle sustainability in Global Design Challenge
+
+Foundation STEM students explore issues affecting coastal communities in Peru.
+
+3 December 2026
+
+news
+
+Film, TV and media
+
+### Keeping the cameras rolling on a global tour
+
+Solent graduate lands behind-the-scenes role on J Cole world tour.
+
+3 December 2026
+
+news
+
+Sport and fitness
+
+### Muay Thai champion sets sights on next title defence
+
+Charlie Pearce is already preparing for his next fight after his recent championship win
+
+18 November 2026"
+2026-12-09,2026-12-09T19:45:38+00:00,leepgroup.com,https://leepgroup.com/courses/adult-social-care-courses-staffordshire,ok,Adult Social Care Courses for 16–18 Year Olds | Staffordshire | Leep,1106,"# Adult Social Care Courses in Staffordshire
+
+Aged 16–18 and interested in a career in care? Start building your knowledge and skills with Leep Futures.
+
+Thinking about what to do next after school or college? If you're aged 16–18 and live in Staffordshire, Leep Futures could help you take your first steps towards a career in adult health and social care.
+
+Our Level 2 and Level 3 NCFE CACHE qualifications in Preparing to Work in Adult Social Care are designed to introduce you to the knowledge, principles and responsibilities involved in supporting adults.
+
+You'll explore important topics such as safeguarding, communication, equality and diversity, health and safety, and person-centred care.
+
+Whether you're considering a career supporting older people, adults with additional needs or people who require care and support, these qualifications can help you understand the sector and prepare for your next steps.
+
+With two separate qualification routes available, you can explore the option that best suits your interests and ambitions.
+
+Live in Staffordshire and aged 16–18? Get in touch with Leep Futures to find out more and check your eligibility.
+
+Call our team today:
+
+01785 815 115
+
+Enquire here
+
+## Choose your adult social care qualification
+
+We offer two separate NCFE CACHE qualification routes for eligible young people interested in learning more about adult social care.
+
+Both qualifications cover nine mandatory units, but are separate qualifications with different levels of learning and credit requirements.
+
+Not sure which qualification is right for you? Speak to our team to discuss your options.
+
+##### Level 2 Certificate in Preparing to Work in Adult Social Care
+
+NCFE CACHE Qualification number: 600/0047/8
+
+The Level 2 Certificate in Preparing to Work in Adult Social Care provides an introduction to the knowledge and principles needed to understand the adult social care sector.
+
+It's designed for people who are new to care or considering a future career supporting adults. You'll explore the responsibilities of a social care worker and learn about the importance of providing safe, respectful and person-centred support.
+
+You'll develop your understanding of:
+
+- Communication in adult social care.
+- Equality, diversity and inclusion.
+- Safeguarding and protection.
+- The role of the social care worker.
+- Duty of care and professional responsibilities.
+- Person-centred approaches to care.
+- Health and safety.
+- Handling information and confidentiality.
+- Personal development within the care sector.
+
+This qualification provides a useful foundation if you're interested in exploring adult social care and considering further training or employment opportunities.
+
+Get started
+
+##### Level 3 Certificate in Preparing to Work in Adult Social Care
+
+NCFE CACHE Qualification number: 600/0048/X
+
+The Level 3 Certificate in Preparing to Work in Adult Social Care offers an opportunity to develop your understanding of the knowledge and responsibilities involved in supporting adults.
+
+You'll explore the principles of good care practice in greater depth, developing your understanding of professional responsibilities, safeguarding, person-centred approaches and the importance of effective communication.
+
+You'll develop your knowledge of:
+
+- Communication in adult social care.
+- Equality, diversity and inclusion.
+- Safeguarding and protection.
+- The role and responsibilities of a social care worker.
+- Duty of care.
+- Person-centred approaches to supporting adults.
+- Health and safety in care settings.
+- Handling information and maintaining confidentiality.
+- Personal development and professional practice.
+
+This qualification is suitable for young people who want to develop their understanding of adult social care and prepare for further learning or opportunities within the sector.
+
+Apply here
+
+Adult Social Care Courses
+
+## What you'll learn
+
+Depending on your chosen qualification, you'll develop knowledge and understanding across several important areas of adult social care.
+
+- Safeguarding: Understand how adults can be protected from abuse, neglect and harm, and why safeguarding is everyone's responsibility.
+- Person-centred care: Learn why individuals should be treated with dignity and respect, with care and support built around their needs, preferences and choices.
+- Communication: Understand how to communicate effectively with individuals, families and colleagues, recognising different communication needs and preferences.
+- Equality and diversity: Explore the importance of treating everyone fairly, respecting individual differences and promoting inclusion.
+- Health and safety: Develop an understanding of safe working practices and responsibilities within adult social care settings.
+- Duty of care: Learn about the responsibilities involved in providing appropriate care and support while protecting individuals' rights and wellbeing.
+- Professional development: Understand the importance of developing your knowledge, reflecting on your learning and maintaining professional standards.
+
+These subjects will help you build a better understanding of what working in adult social care involves and the responsibilities that come with supporting others.
+
+Get started
+
+Progression routes
+
+## Where could an adult social care qualification take you?
+
+Adult social care offers opportunities to build a rewarding career supporting people to live healthier, happier and more independent lives.
+
+Developing your knowledge through an adult social care qualification could help you explore future opportunities in areas such as:
+
+- Residential care.
+- Domiciliary care and home support.
+- Supporting older people.
+- Supporting adults with learning disabilities.
+- Community-based care and support.
+- Health and social care services.
+
+You could also consider progressing onto further vocational qualifications, including more advanced health and social care training.
+
+These certificates provide underpinning knowledge and preparation for further learning. They don't, on their own, qualify you to work as a care worker or demonstrate occupational competence.
+
+Eligibility
+
+## Who can apply?
+
+These adult social care training opportunities are aimed at eligible young people aged 16–18 living in Staffordshire who are interested in developing their knowledge and exploring a future career in care.
+
+You might be:
+
+- Looking for an alternative to a traditional academic route after school.
+- Interested in supporting older people or adults with additional needs.
+- Considering a career in health and social care.
+- Interested in understanding safeguarding, care responsibilities and supporting vulnerable adults.
+- Looking to gain a recognised qualification to support your future education and employment prospects.
+
+You don't necessarily need previous experience working in care to get started. These qualifications are designed to introduce learners to the sector and develop their understanding of adult social care.
+
+Age and geographical eligibility criteria apply. Contact our team to find out whether you qualify and which qualification route is right for you.
+
+Enquire now
+
+## Frequently Asked Questions
+
+Adult Social Care Courses
+
+# ""I needed to renew some qualifications quickly and within a week, I was sitting the courses. Absolutely amazing service, highly recommended""
+
+Lee Bates, Gas Engineer
+
+To book, please fill out the form opposite and a member of our team will get back to you to discuss the next steps.
+
+- Call our team today:
+
+0161 480 5656
+
+#### Get started today"
+2026-12-09,2026-12-09T19:45:39+00:00,leepgroup.com,https://leepgroup.com/courses/barbering-courses-staffordshire,ok,Barbering Courses for 16–18 Year Olds | Staffordshire | Leep Futures,719,"# Level 2 Barbering Courses in Staffordshire
+
+Aged 16–18 and interested in becoming a barber? Start building your skills today with Leep Futures.
+
+Thinking about what to do next after school or college?
+
+If you're aged 16–18 and live in Staffordshire, Leep Futures could help you take your first steps towards a career in barbering.
+
+Our Level 2 barbering training opportunities are designed to help eligible young people develop practical skills, gain a recognised qualification and explore opportunities within the barbering industry.
+
+Whether you're passionate about hair and grooming, enjoy working with people or simply want to learn something new, barbering could be the start of an exciting career.
+
+With two separate Level 2 qualification routes available, you can explore the option that best suits your interests and ambitions.
+
+Call our team today:
+
+01785 815 115
+
+Enquire here
+
+## Choose your Barbering qualification:
+
+There are two qualification routes available, depending on the training and qualification you're looking to achieve.
+
+Both qualifications can support progression into the barbering industry, but they're separate qualifications with different requirements.
+
+##### Level 2 Certificate in Barbering
+
+VTCT Qualification number: 500/8730/7
+
+The Level 2 Certificate in Barbering is designed to help you develop the essential knowledge and practical skills needed to begin a career in barbering.
+
+You'll learn key techniques in men's hair cutting and facial hair cutting, alongside client consultation and salon health and safety.
+
+This qualification provides a foundation for anyone looking to develop their barbering skills and explore opportunities within the industry.
+
+Get started
+
+##### Level 2 NVQ Diploma in Barbering
+
+NVQ Qualification number: 601/5887/6
+
+The Level 2 NVQ Diploma in Barbering is a separate vocational qualification offering an alternative route for learners looking to develop and demonstrate their occupational barbering skills.
+
+This route focuses on developing the practical competence and knowledge required to work as a barber, with learners demonstrating their abilities against the requirements of the qualification.
+
+Apply here
+
+Level 2 Barbering Courses
+
+## What you'll learn
+
+Depending on your chosen qualification route, you'll develop practical barbering skills and knowledge across areas such as:
+
+- Men's hair cutting: Learn how to cut hair using barbering techniques, developing your understanding of different styles, cutting methods and finishes.
+- Facial hair cutting: Develop techniques for cutting and shaping facial hair, including creating neat and professional finishes.
+- Client consultation: Learn how to communicate with clients, understand their requirements and recommend appropriate hair services.
+- Health and safety: Understand how to maintain a safe, clean and hygienic working environment, following salon health and safety practices.
+
+Get started
+
+Progression routes
+
+## What could you do after completing your qualification?
+
+The barbering industry offers opportunities to develop a practical, creative career, working directly with clients and helping them look and feel their best.
+
+Depending on your experience and practical skills, you could explore opportunities such as:
+
+- Junior barber
+- Barbering assistant
+- Barbershop trainee
+- Salon assistant
+- Self-employment or setting up your own barbering business, with further experience and development.
+
+You could also consider progressing onto further barbering qualifications to develop more advanced techniques and expand your range of services.
+
+Eligibility
+
+## Who are these courses for?
+
+These barbering training opportunities are specifically aimed at eligible young people aged 16–18 who live in Staffordshire.
+
+You could be interested in this opportunity if you:
+
+- Have recently left school or college and are exploring your next steps.
+- Want to gain a vocational qualification rather than follow a traditional academic route.
+- Enjoy practical, creative activities and working with people.
+- Are interested in hair, grooming and the barbering industry.
+- Want to develop new skills and improve your future employment opportunities.
+
+You don't necessarily need previous barbering experience to explore these opportunities. Entry requirements will depend on your chosen qualification.
+
+Age and geographical eligibility criteria apply. Contact Leep Futures to check whether you qualify and find out about available training.
+
+Enquire now
+
+## Frequently Asked Questions
+
+Training to become a barber
+
+# ""I needed to renew some qualifications quickly and within a week, I was sitting the courses. Absolutely amazing service, highly recommended""
+
+Lee Bates, Gas Engineer
+
+To book, please fill out the form opposite and a member of our team will get back to you to discuss the next steps.
+
+- Call our team today:
+
+0161 480 5656
+
+#### Get started today"
+2026-12-09,2026-12-09T19:45:40+00:00,leepgroup.com,https://leepgroup.com/courses/womens-hairdressing-courses-staffordshire,ok,Hairdressing Courses for 16–18 Year Olds | Staffordshire | Leep,899,"# Women's Hairdressing Courses in Staffordshire
+
+Aged 16–18 and interested in hairdressing? Turn your creativity into a career with Leep Futures.
+
+Thinking about what to do next after school or college?
+
+If you're aged 16–18 and live in Staffordshire, Leep Futures could help you turn your interest in hairdressing into a practical career.
+
+Our Level 2 and Level 3 Women's Hairdressing qualifications are designed to help eligible young people develop professional hairdressing skills, gain recognised qualifications and explore opportunities within the hair and beauty industry.
+
+Whether you're just starting out or looking to develop more advanced techniques, there's a qualification route to help you build your skills and confidence.
+
+From cutting and colouring to styling and dressing hair, you'll learn practical techniques that could help you take your first steps towards working in a salon.
+
+Call our team today:
+
+01785 815 115
+
+Enquire here
+
+## Choose your Hairdressing qualification
+
+We offer two separate qualification routes for eligible young people aged 16-18 interested in developing a career in women's hairdressing.
+
+##### Level 2 Diploma in Women's Hairdressing
+
+VTCT Qualification number: 500/8976/6
+
+The Level 2 Diploma in Women's Hairdressing is designed to develop your essential hairdressing skills and knowledge, helping you build a strong foundation for a future career in the industry.
+
+You'll learn a range of practical techniques, including cutting, styling, dressing and colouring hair, alongside shampooing, conditioning and client consultation.
+
+This qualification is ideal for developing your confidence and learning the fundamentals of professional hairdressing.
+
+What you'll learn:
+
+- Cutting and dressing women's hair.
+- Shampooing and conditioning hair.
+- Hair colouring and lightening techniques.
+- Client consultation and customer service.
+- Health and safety within a salon environment.
+
+Get started
+
+##### Level 3 Diploma in Women's Hairdressing
+
+VTCT Qualification number: 600/1482/9
+
+Ready to take your hairdressing skills further? The Level 3 Diploma in Women's Hairdressing is designed to develop your practical abilities to a more advanced level.
+
+You'll build on your existing hairdressing knowledge and develop more creative techniques in cutting, colouring, styling and dressing hair.
+
+You'll also have opportunities to explore specialist areas of hairdressing through optional units, which can include bridal hairstyling, hair colour correction and creative hairdressing design.
+
+What you'll learn:
+
+- Advanced women's hair cutting techniques.
+- Creative hair colouring techniques.
+- Styling and dressing hair using a variety of methods.
+- Supporting colleagues with hairdressing consultations.
+- Promoting and selling hairdressing products and services.
+- Maintaining health and safety standards in the salon.
+
+The Level 3 qualification provides an opportunity to develop your technical ability, creativity and confidence within the hairdressing industry.
+
+Apply here
+
+Women's Hairdressing Courses
+
+## What you'll learn
+
+Across the two qualification routes, you'll develop practical skills and knowledge that are relevant to working in a professional hair salon.
+
+Depending on your chosen qualification, you'll cover areas such as:
+
+- Hair cutting: Learn techniques for cutting and shaping hair to create different styles and finishes.
+- Hair colouring: Develop your understanding of colouring and lightening techniques to achieve different looks.
+- Styling and dressing: Learn how to style, finish and dress hair using a variety of professional techniques.
+- Shampooing and conditioning: Understand how to prepare hair for treatments and provide appropriate care.
+- Client consultation: Develop communication skills and learn how to understand and respond to clients' needs.
+- Salon health and safety: Understand how to maintain a safe, clean and professional working environment.
+
+You'll develop practical skills that could help you progress towards employment and further training within the hairdressing industry.
+
+Get started
+
+Progression routes
+
+## Where could a hairdressing qualification take you?
+
+Hairdressing offers an exciting opportunity to turn creativity into a career. You'll develop practical skills, work with different people and help clients look and feel their best.
+
+After completing your qualification and developing your experience, you could explore opportunities such as:
+
+- Junior hairdresser.
+- Salon assistant.
+- Trainee stylist.
+- Hair stylist.
+- Salon colour technician.
+
+You could also progress onto further hairdressing qualifications, specialise in areas such as colouring or styling, or eventually explore self-employment and running your own salon business.
+
+Eligibility
+
+## Who can apply?
+
+These hairdressing training opportunities are aimed at eligible young people aged 16–18 living in Staffordshire who are interested in developing practical skills and exploring a career in the hair and beauty industry.
+
+You might be:
+
+- Looking for an alternative to a traditional academic route after school.
+- Interested in hair, beauty, fashion and personal styling.
+- A creative person who enjoys practical, hands-on activities.
+- Interested in learning professional hair cutting, colouring and styling techniques.
+- Looking to gain a recognised qualification to support your future employment prospects.
+
+Whether you're completely new to hairdressing or looking to develop existing skills, there may be a suitable qualification route for you.
+
+Entry requirements will depend on your chosen qualification, particularly for the Level 3 route.
+
+Age and geographical eligibility criteria apply. Contact Leep Futures to find out whether you qualify and which course is right for you.
+
+Enquire now
+
+## Frequently Asked Questions
+
+Women's Hairdressing Courses
+
+# ""I needed to renew some qualifications quickly and within a week, I was sitting the courses. Absolutely amazing service, highly recommended""
+
+Lee Bates, Gas Engineer
+
+To book, please fill out the form opposite and a member of our team will get back to you to discuss the next steps.
+
+- Call our team today:
+
+0161 480 5656
+
+#### Get started today"
+2026-12-09,2026-12-09T19:45:45+00:00,balticapprenticeships.com,https://www.balticapprenticeships.com/course/itil-foundation-certification/,ok,ITIL Foundation Course | Online IT Service Management Training,965,"Home / Certifications & Courses / ITIL® Foundation (Version 5) Certification
+
+# ITIL Foundation (Version 5) Certification Course
+
+Our ITIL Foundation course provides participants with a practical understanding of modern IT service management principles, helping teams deliver consistent, efficient, and customer-focused IT services.
+
+- How can we help you?*
+
+- Full Name*
+
+- Job Title*
+
+- Work Email*
+
+- Mobile/Telephone*
+
+- Company Name*
+
+- What is the size of your company?*
+
+- Do you pay into the Apprenticeship Levy?*
+
+- Your company’s postcode*
+
+- How did you find us?*
+
+- Message
+
+### ITIL TRAINING DELIVERED OVER 3 DAYS
+
+### REMOTE LEARNING
+
+### ITIL V5 FOUNDATION EXAM INCLUDED
+
+This ITIL Foundation (Version 5) course provides a practical introduction to IT service management (ITSM), helping participants understand how high-performing IT teams deliver reliable, efficient, and customer-focused services.
+
+This course is designed for those working in operational, technical, or support-led environments, the course explores the core principles of the ITIL® framework and how structured service management improves collaboration, incident response, change delivery, and continual improvement across modern organisations.
+
+The course includes sitting the ITIL® Foundation exam to achieve the globally recognised ITIL® v5 Foundation Certification.
+
+## Join the course
+
+The numbers below include tickets for this event already in your cart. Clicking “Get Tickets” will allow you to edit any existing attendee information as well as change ticket quantities.
+
+ITIL Foundation V5 12/04/2027
+
+Can’t make this date? Enquire below for alternative options.
+
+£ 1,350.00
+
+20 available
+
+Quantity
+
+Quantity: 0
+
+Total: £ 0.00
+
+### Looking for Other Dates?
+
+We run this course regularly, with additional start dates available.
+
+Request Alternative Course Dates
+
+### The ITIL Foundation course covers…
+
+#### Service Management Concepts & TerminologyToggle
+
+This course teaches participants the core principles of IT service management, helping them understand key terminology and how IT services create value for organisations and users.
+
+#### Incident, Change & Service OperationsToggle
+
+Our learners explore best-practice approaches to incident management, change management, service delivery, and operational support within modern IT environments.
+
+#### The ITIL® Value System & Continual ImprovementToggle
+
+Through this course, we introduce learners to the ITIL® Value System and how structured service management supports collaboration, value creation, and continual improvement across technical teams.
+
+#### Service-Focused Thinking in Technical RolesToggle
+
+Our learners develop a service-led mindset, understanding how customer-focused approaches improve reliability, efficiency, and overall user experience.
+
+professionals-discussing-data-on-tablet-in-server-2026-01-09-10-41-19-utc
+
+## Why ITIL® Matters
+
+ITIL® is one of the world’s most widely recognised IT service management frameworks, used by organisations globally to standardise service delivery and improve operational performance.
+
+This ITIL Foundation (Version 5) certification helps professionals understand how IT services create value for businesses and customers, while providing a common language and structured approach for IT teams.
+
+By adopting ITIL principles, organisations can improve efficiency, reduce disruption, and create more scalable service operations.
+
+## KEY ITIL FOUNDATION COURSE DETAILS
+
+### ITIL Foundation Course Duration
+
+This course runs across 3 trainer-led days, building knowledge through guided teaching and practical examples.
+
+### ITIL Foundation Delivery Method
+
+This course is delivered entirely online over 3 days via Microsoft Teams.
+
+### ITIL Foundation Exam Details
+
+At the end of the course, participants will sit the ITIL® v5 Foundation exam.
+
+### Expert Trainers
+
+Our training is delivered by our expert, internal trainers.
+
+### Qualification Achieved
+
+Participants will achieve the ITIL® v5 Foundation Certification.
+
+### Available Discounts
+
+We offer our employer partners exclusive discounts (up to 50%) on our courses.
+
+## ITIL Foundation Course Prerequisites
+
+Please ensure all prerequisites are met before course commencement to avoid technical difficulties during your learning experience.
+
+#### Hardware RequirementsToggle
+
+- Webcam: Required for live sessions and practical demonstrations.
+- Microphone: Essential for participation in interactive sessions.
+- Stable internet connection: Minimum broadband speed recommended.
+
+#### Software & System RequirementsToggle
+
+Windows Users
+
+- Operating System: Windows 10 Pro or Windows 11 Pro (or higher editions)
+- Remote Desktop Access: Use the built-in Remote Desktop Connection app
+
+Note: Windows Home editions are not supported as Microsoft has discontinued remote desktop support for these versions
+
+Mac Users
+
+Remote Desktop Client: Install one of the following:
+
+- Microsoft Remote Desktop for Mac
+- Windows App for Mac
+
+#### Important NotesToggle
+
+- All learners will need to connect to exam virtual machines (VMs) using RDP
+- Test your remote desktop connection before the course begins
+- Have backup internet access available if possible
+
+Oustanding_Celebrate_Confetti
+
+## The Baltic Advantage
+
+Our ITIL Foundation (Version 5) course is delivered by in-house certified trainers with deep product expertise, providing participants with tailored guidance and access to bespoke mock exams designed to support their success.
+
+Participants learn in small groups of just 14, benefit from peer networking, and receive full guidance throughout their journey.
+
+At Baltic, we push for success, ensuring all participants are fully prepared to sit and achieve their official ITIL® certification.
+
+## WHY LEARN WITH BALTIC?
+
+As an award-winning Ofsted Outstanding education provider, we are renowned for delivering high-quality, engaging, and results-driven data & digital training.
+
+### 15+
+
+YEARS DELIVERING HIGH-QUALITY TRAINING
+
+### 5,000+
+
+LEARNERS TRAINED IN DATA & DIGITAL
+
+### 99%
+
+LEARNER SATISFACTION RATE
+
+### 4.7
+
+STAR RATING ON TRUSTPILOT
+
+### 15+
+
+YEARS DELIVERING HIGH-QUALITY TRAINING
+
+### 5,000+
+
+LEARNERS TRAINED IN DATA & DIGITAL
+
+### 99%
+
+LEARNER SATISFACTION RATE
+
+### 4.7
+
+STAR RATING ON TRUSTPILOT
+
+### GET IN TOUCH
+
+Do you have a question or query about our courses? Reach out and a member of a team will be in touch.
+
+## LOOKING FOR MORE TRAINING OPTIONS?
+
+In partnership with:
+
+#### AZ-900 Microsoft Azure Fundamentals
+
+£800 + VAT | Online Course | 27/01/2027
+
+Book now Find out more
+
+In partnership with:
+
+#### CompTIA Security+
+
+£2,500 + VAT | Online Course | 18/01/2027
+
+Book now Find out more
+
+In partnership with:
+
+#### Microsoft Power BI: Dashboard in a Day
+
+£800 + VAT | Online Course | 22/03/2027
+
+Book now Find out more"
+2026-12-09,2026-12-09T19:45:49+00:00,balticapprenticeships.com,https://www.balticapprenticeships.com/vacancy/j-014888/,ok,AI Automation Practitioner Apprenticeship - Baltic Apprenticeships,797,"Home / AI Automation Practitioner Apprenticeship
+
+# AI Automation Practitioner Apprenticeship
+
+Start Your Career in AI & Business Automation! Baltic Apprenticeships are excited to be working in partnership with The Optoplast Actman Eyewear Company, part of the Millmead Optical Group, to recruit their next AI for Business Automation Level 4 Apprentice! With a heritage dating back to 1946, Millmead is a family-owned business with a proud […]
+
+Apply Now
+
+- How can we help you?*
+
+- Full Name*
+
+- Job Title*
+
+- Work Email*
+
+- Mobile/Telephone*
+
+- Company Name*
+
+- What is the size of your company?*
+
+- Do you pay into the Apprenticeship Levy?*
+
+- Your company’s postcode*
+
+- How did you find us?*
+
+- Message
+
+Start Your Career in AI & Business Automation!
+
+Baltic Apprenticeships are excited to be working in partnership with The Optoplast Actman Eyewear Company, part of the Millmead Optical Group, to recruit their next AI for Business Automation Level 4 Apprentice!
+
+With a heritage dating back to 1946, Millmead is a family-owned business with a proud reputation for quality, innovation and craftsmanship within the eyewear industry. Combining decades of experience with a forward-thinking approach, the business continues to embrace new technologies and ways of working.
+
+This is an exciting opportunity to join a well-established business and play a part in its digital transformation. Working alongside different departments, you will explore how AI and automation can improve everyday processes, develop AI-powered agents and create automated workflows using Microsoft technologies. You'll gain hands-on experience with tools such as Microsoft Copilot Studio and Power Automate, while developing valuable skills that will help shape the future of business technology.
+
+A Typical Day in The Job:
+
+- Identify repetitive tasks and areas of inefficiency across different departments, including IT, HR, Supply Chain, Operations and Customer Service.
+- Review and map existing business processes, identifying opportunities for improvement and automation.
+- Develop and configure AI agents using Microsoft Copilot Studio to support and improve business processes.
+- Build automated workflows using Microsoft Power Automate to reduce manual tasks and improve efficiency.
+- Test, troubleshoot and refine automations to ensure they are accurate, secure and reliable.
+- Support the implementation of new AI and automation solutions, including providing training and guidance to colleagues.
+- Monitor the performance of automated solutions and measure improvements, such as time saved, reduced errors and increased productivity.
+- Work with colleagues across different departments to understand business needs and identify opportunities to use AI and automation to improve processes
+- Tools you will use: Microsoft 365 Copilot, Copilot Studio, Power Automate, SharePoint, Teams, Outlook and Excel.
+
+Desired Skills, Knowledge and Behaviours:
+
+- Passion for AI
+- Good Communication skills
+- Ability to work well within a team
+- Grade 4/C or above in GCSE Maths and English is required for this programme.
+
+Salary, Hours and Benefits:
+
+- £22,000 per annum
+- Monday-Friday 9am-5pm
+- Fully office based
+- 24 Days annual leave plus bank holidays
+- Free car parking
+- Discounts on glasses for family and friends
+
+Your Training with Baltic Apprenticeships
+
+You will receive structured training, one-to-one support and regular coaching from Baltic Apprenticeships throughout your learning journey.
+
+In this role, you will be working towards the AI for Business automation Level 4 apprenticeship programme. This apprenticeship equips you with the skills, knowledge, and confidence to become a trusted AI & Digital Champion within your organisation. You’ll develop expertise in analysing business processes, interpreting data, and using digital tools and AI technologies to drive improvement and innovation.
+
+With a mix of online learning, real-time classes, and one-to-one support, you’ll gain hands-on experience in projects that enhance efficiency, implement digital solutions, and improve decision-making. This programme will help you understand how to collect requirements, communicate insights, and lead change initiatives, preparing you for a pivotal role in shaping the digital future of your business.
+
+To apply, please submit your CV explaining your interest in AI, automation and technology, along with what you hope to gain from an apprenticeship with Platform Logic. If your application is successful, one of our recruitment consultants will be in touch to discuss your application further.
+
+Eligibility Criteria
+
+You must have the legal right to work in the UK to apply for this apprenticeship.
+
+INDDA
+
+### Vacancy Information
+
+Location
+
+Liverpool
+
+Postcode
+
+L31 8BU
+
+Programme
+
+AI for Business Automation - Level 4
+
+Salary
+
+£22,000
+
+Reference
+
+J-014888
+
+Apply Now
+
+## Similar Vacancies
+
+View All Vacancies
+
+#### AI Automation Practitioner Apprenticeship
+
+Location Liverpool
+
+Salary £22,000
+
+Postcode L31 8BU
+
+View this vacancy
+
+#### AI Automation Practitioner Apprenticeship
+
+Location Hartlepool,
+
+Salary £18,000 - £20,000
+
+Postcode TS25 1PW
+
+View this vacancy
+
+#### AI Automation Practitioner Apprenticeship
+
+Location Wallsend
+
+Salary £18,000 - £20,000
+
+Postcode NE287AT
+
+View this vacancy
+
+#### AI Automation Practitioner Apprenticeship
+
+Location Farnborough
+
+Salary £22,000
+
+Postcode GU14 8FF
+
+View this vacancy
+
+View all vacancies"
+2026-12-09,2026-12-09T19:45:53+00:00,balticapprenticeships.com,https://www.balticapprenticeships.com/vacancy/j-014903/,ok,Modern Marketing Apprenticeship - Baltic Apprenticeships,872,"Home / Modern Marketing Apprenticeship
+
+# Modern Marketing Apprenticeship
+
+Baltic Apprenticeships are delighted to be partnering with Simon Acres Group Ltd to recruit a creative and enthusiastic Level 3 Multichannel Marketer Apprentice. Working alongside the Marketing Director, you'll gain hands-on experience across social media, content creation and digital marketing campaigns while working towards a recognised Level 3 apprenticeship. This is a fantastic opportunity for […]
+
+Apply Now
+
+- How can we help you?*
+
+- Full Name*
+
+- Job Title*
+
+- Work Email*
+
+- Mobile/Telephone*
+
+- Company Name*
+
+- What is the size of your company?*
+
+- Do you pay into the Apprenticeship Levy?*
+
+- Your company’s postcode*
+
+- How did you find us?*
+
+- Message
+
+Baltic Apprenticeships are delighted to be partnering with Simon Acres Group Ltd to recruit a creative and enthusiastic Level 3 Multichannel Marketer Apprentice.
+
+Working alongside the Marketing Director, you'll gain hands-on experience across social media, content creation and digital marketing campaigns while working towards a recognised Level 3 apprenticeship. This is a fantastic opportunity for someone looking to turn their passion for social media and creativity into a career, with the chance to develop their skills, bring fresh ideas to life and make a real contribution to the business's digital presence.
+
+We're particularly interested in someone who enjoys creating content, understands platforms such as TikTok and Instagram, and is confident or willing to develop their confidence in front of the camera. You'll have the opportunity to create engaging videos, experiment with different content styles, explore emerging technologies such as AI and discover new ways to grow audience engagement across multiple digital channels.
+
+No previous marketing experience is required. Simon Acres Group is looking for someone with a creative mindset, plenty of enthusiasm, a proactive attitude, and a genuine willingness to learn. With support from your workplace mentor and the team at Baltic Apprenticeships, you'll receive the training and guidance needed to develop your skills, build confidence, and kick-start your career in digital marketing.
+
+In this role, you’ll work towards your Level 3 Modern Marketing Professional qualification, delivered by our expert training team at Baltic Apprenticeships.
+
+A Typical Day in the Job:
+
+· Creating engaging video and social media content for TikTok, Instagram, Facebook, and LinkedIn.
+
+· Appearing in videos and helping represent the business across our digital channels.
+
+· Developing creative ideas to grow our TikTok presence and audience engagement.
+
+· Supporting digital marketing campaigns, content planning, and scheduling.
+
+· Exploring AI tools, researching trends, and identifying new content opportunities.
+
+· Supporting website updates, email marketing, and monitoring campaign performance.
+
+Full training and support will be provided by your workplace mentor and from the team at Baltic Apprenticeships.
+
+Desired Qualities, Skills, and Knowledge
+
+· A genuine interest in social media and digital marketing.
+
+· A creative mindset with plenty of ideas and enthusiasm for content creation.
+
+· Confidence or a willingness to develop confidence in front of the camera.
+
+· An interest in technology, AI, and emerging marketing trends.
+
+· Good communication, organisation, and attention to detail.
+
+· A proactive attitude, willingness to learn and openness to feedback.
+
+Salary, Hours & Benefits:
+
+· Monday to Friday, 8:30am–5:00pm
+
+· £16,000–£18,000 per annum, candidate dependent
+
+· Access to a dedicated wellness room and Employee Assistance Programme (EAP), providing space to recharge and additional support when needed.
+
+· Join a welcoming team that values individuality, different perspectives, and a neurodiversity-aware working environment.
+
+· Benefit from a structured induction, ongoing guidance, e-learning, and opportunities to develop new skills.
+
+· Enjoy company incentives, rewards, team celebrations, and social events.
+
+· Based at our Atlanta House office in historic Higham Ferrers, with free on-site parking and our impressive office fish tank!
+
+This apprenticeship programme will provide you with everything you need to launch and develop your career in digital marketing. Afterwards, we’ll support you to take the next steps, including further training and progression onto a Level 4 qualification.
+
+Your Training with Baltic Apprenticeships
+
+This Level 3 apprenticeship provides the skills, qualification and experience you need to immerse yourself within an exciting, fast-moving industry and become an effective digital marketer. With our expert online training and one-to-one support, you’ll channel your creativity and learn to create, implement, and analyse successful campaigns as part of a professional marketing team. To apply, please submit your CV and a cover letter explaining your interest in the role and what you hope to gain from an apprenticeship with Your NRG. If your application is then successful, one of our recruitment consultants will be in touch to discuss your application further.
+
+Eligibility Criteria
+
+You must have the right to work in the UK, and valid residency status to apply for this apprenticeship.
+
+INDMA
+
+### Vacancy Information
+
+Location
+
+Northhampton
+
+Postcode
+
+NN9 5QF
+
+Programme
+
+Modern Marketing Professional - Level 3
+
+Salary
+
+£16,000 - £18,000
+
+Reference
+
+J-014903
+
+Apply Now
+
+## Similar Vacancies
+
+View All Vacancies
+
+#### Modern Marketing Apprenticeship
+
+Location Hartlepool
+
+Salary £22,000 - £25,000
+
+Postcode TS25 1PW
+
+View this vacancy
+
+#### Modern Marketing Apprenticeship
+
+Location Northhampton
+
+Salary £16,000 - £18,000
+
+Postcode NN9 5QF
+
+View this vacancy
+
+#### Modern Marketing Professional Apprenticeship
+
+Location Kent
+
+Salary £15,250 - £15,250
+
+Postcode TN23 1EP
+
+View this vacancy
+
+#### Digital Marketing Apprenticeship
+
+Location Harrogate
+
+Salary £18,000
+
+Postcode HG1 5LY
+
+View this vacancy
+
+View all vacancies"
+2026-12-09,2026-12-09T19:45:57+00:00,balticapprenticeships.com,https://www.balticapprenticeships.com/vacancy/j-014905/,ok,Modern Marketing Professional Apprenticeship - Baltic Apprenticeships,678,"Home / Modern Marketing Professional Apprenticeship
+
+# Modern Marketing Professional Apprenticeship
+
+Are you creative, enthusiastic and excited by the world of digital marketing? Baltic Apprenticeships are delighted to be working in partnership with Smart Design UK to recruit a Digital Marketing Apprentice. Based in Ashford, Smart Design is a multi-service creative business specialising in website design, eCommerce, SEO, Google Ads, social media, graphic design and […]
+
+Apply Now
+
+- How can we help you?*
+
+- Full Name*
+
+- Job Title*
+
+- Work Email*
+
+- Mobile/Telephone*
+
+- Company Name*
+
+- What is the size of your company?*
+
+- Do you pay into the Apprenticeship Levy?*
+
+- Your company’s postcode*
+
+- How did you find us?*
+
+- Message
+
+Are you creative, enthusiastic and excited by the world of digital marketing?
+
+Baltic Apprenticeships are delighted to be working in partnership with Smart Design UK to recruit a Digital Marketing Apprentice.
+
+Based in Ashford, Smart Design is a multi-service creative business specialising in website design, eCommerce, SEO, Google Ads, social media, graphic design and print solutions. This is a fantastic opportunity to join a creative and supportive team, gain hands-on experience across a variety of digital marketing channels and develop the skills needed to build a successful career in the industry.
+
+In this role, you’ll work towards your Level 3 Multi-Channel Marketer qualification, delivered by our expert training team at Baltic Apprenticeships.
+
+A Typical Day in the Job:
+
+- Supporting the planning, creation and scheduling of engaging social media content across various platforms.
+- Assisting with social media engagement, responding to audiences and building online communities.
+- Conducting team interviews and helping to produce creative video content.
+- Carrying out keyword and SEO research to support website visibility and organic growth.
+- Supporting the management of client briefs and creating engaging, on-brand copy for digital channels.
+- Monitoring campaign performance, analysing social media insights and reporting on key metrics.
+- Assisting with the setup, management and optimisation of Meta advertising campaigns, including budget monitoring.
+- Full training and support will be provided by your workplace mentor and from the team at Baltic Apprenticeships.
+
+Desired Qualities, Skills and Knowledge
+
+- Passion for Digital Marketing
+- Understanding social media platforms.
+- Ability to create engaging content.
+- Basic understanding of SEO principles.
+- A Grade 5 in GCSE Maths & Grade 4 in GCSE English.
+
+Salary, Hours & Benefits:
+
+- £15,250 per annum
+- Monday to Friday
+- Fully office based
+- 22 Days annual leave
+- Free parking
+- Pension scheme
+
+This apprenticeship programme will provide you with everything you need to launch and develop your career in digital marketing. Afterwards, we’ll support you to take the next steps, including further training and progression onto a Level 4 qualification.
+
+Your Training with Baltic Apprenticeships
+
+This Level 3 apprenticeship provides the skills, qualification and experience you need to immerse yourself within an exciting, fast-moving industry and become an effective digital marketer.
+
+With our expert online training and one-to-one support, you’ll channel your creativity and learn to create, implement, and analyse successful campaigns as part of a professional marketing team.
+
+To apply, please submit your CV and a cover letter explaining your interest in the role and what you hope to gain from an apprenticeship with Smart design. If your application is then successful, one of our recruitment consultants will be in touch to discuss your application further.
+
+Eligibility Criteria
+
+You must have the right to work in the UK, and valid residency status to apply for this apprenticeship.
+
+INDMA
+
+### Vacancy Information
+
+Location
+
+Kent
+
+Postcode
+
+TN23 1EP
+
+Programme
+
+Modern Marketing Professional - Level 3
+
+Salary
+
+£15,250 - £15,250
+
+Reference
+
+J-014905
+
+Apply Now
+
+## Similar Vacancies
+
+View All Vacancies
+
+#### Modern Marketing Apprenticeship
+
+Location Hartlepool
+
+Salary £22,000 - £25,000
+
+Postcode TS25 1PW
+
+View this vacancy
+
+#### Modern Marketing Apprenticeship
+
+Location Northhampton
+
+Salary £16,000 - £18,000
+
+Postcode NN9 5QF
+
+View this vacancy
+
+#### Modern Marketing Professional Apprenticeship
+
+Location Kent
+
+Salary £15,250 - £15,250
+
+Postcode TN23 1EP
+
+View this vacancy
+
+#### Digital Marketing Apprenticeship
+
+Location Harrogate
+
+Salary £18,000
+
+Postcode HG1 5LY
+
+View this vacancy
+
+View all vacancies"
