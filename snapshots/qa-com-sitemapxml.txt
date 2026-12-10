@@ -72,6 +72,7 @@ https://www.qa.com/about/news/qa-urges-for-a-joined-up-approach-to-get-young-peo
 https://www.qa.com/about/news/qa-will-accelerate-ai-skills-across-the-uk-together-with-nvidia/
 https://www.qa.com/about/news/qa-wins-databricks-emea-training-partner-of-the-year-2025/
 https://www.qa.com/about/news/qa-wins-government-contract-to-deliver-civil-service-apprenticeships/
+https://www.qa.com/about/news/recognising-progress-achievement-badges-are-here-on-the-qa-learning-platform/
 https://www.qa.com/about/news/scottish-apprenticeship-awards-celebrate-young-talent/
 https://www.qa.com/about/news/stemettes-free-agile-academy/
 https://www.qa.com/about/news/tech-sector-celebrates-government-s-fund-for-technical-bootcamps/
@@ -830,6 +831,12 @@ https://www.qa.com/course-catalogue/courses/adversary-ops-infrastructure-edition
 https://www.qa.com/course-catalogue/courses/agentic-ai-foundations-amwsaaif/
 https://www.qa.com/course-catalogue/courses/agentic-blast-qacfpanc/
 https://www.qa.com/course-catalogue/courses/agile-service-management-qaaglsm/
+https://www.qa.com/course-catalogue/courses/agile-webinar-introduction-to-agile-principles-and-practices-qaiapp/
+https://www.qa.com/course-catalogue/courses/agile-webinar-kanban-for-continuous-delivery-qakcd/
+https://www.qa.com/course-catalogue/courses/agile-webinar-project-management-in-agile-environments-qapmae/
+https://www.qa.com/course-catalogue/courses/agile-webinar-scrum-fundamentals-qasf/
+https://www.qa.com/course-catalogue/courses/agile-webinar-understanding-safe-for-scaling-agile-qausafe/
+https://www.qa.com/course-catalogue/courses/agile-webinar-visual-thinking-superpowers-for-agilists-qavtsa/
 https://www.qa.com/course-catalogue/courses/ai-agent-essentials-on-google-cloud-gcpaegc/
 https://www.qa.com/course-catalogue/courses/ai-assisted-secure-software-development-qascaaidev/
 https://www.qa.com/course-catalogue/courses/ai-audience-segmentation-qadmaas/
@@ -1134,7 +1141,6 @@ https://www.qa.com/course-catalogue/courses/copilot-champions-super-user-role-in
 https://www.qa.com/course-catalogue/courses/copilot-immersion-experience-ms-4021-ms4021/
 https://www.qa.com/course-catalogue/courses/core-archive-for-sap-solutions-tp50465/
 https://www.qa.com/course-catalogue/courses/core-statistics-for-data-literacy-qastatfund/
-https://www.qa.com/course-catalogue/courses/crafting-a-product-vision-qacpv/
 https://www.qa.com/course-catalogue/courses/create-agents-in-microsoft-copilot-studio-applied-skills-workshop-mpl7008/
 https://www.qa.com/course-catalogue/courses/create-and-manage-automated-processes-by-using-power-automate-applied-skills-workshop-mpl7002/
 https://www.qa.com/course-catalogue/courses/create-and-manage-canvas-apps-with-power-apps-applied-skills-workshop-mpl7001/
@@ -1452,7 +1458,6 @@ https://www.qa.com/course-catalogue/courses/intermediate-terraform-cloud-automat
 https://www.qa.com/course-catalogue/courses/introducing-devops-qadevopsint/
 https://www.qa.com/course-catalogue/courses/introducing-docker-qadocker/
 https://www.qa.com/course-catalogue/courses/introducing-git-qadevopsgit/
-https://www.qa.com/course-catalogue/courses/introduction-to-agile-principles-and-practices-qaiapp/
 https://www.qa.com/course-catalogue/courses/introduction-to-ai-and-machine-learning-on-google-cloud-gcpaiml/
 https://www.qa.com/course-catalogue/courses/introduction-to-ai-engineering-projects-qaaiiaie-bl/
 https://www.qa.com/course-catalogue/courses/introduction-to-ai-in-azure-ai-901t00-a-mai901/
@@ -1464,7 +1469,6 @@ https://www.qa.com/course-catalogue/courses/introduction-to-data-analytics-on-go
 https://www.qa.com/course-catalogue/courses/introduction-to-data-communications-networking-tpidc/
 https://www.qa.com/course-catalogue/courses/introduction-to-data-engineering-on-google-cloud-gcpide/
 https://www.qa.com/course-catalogue/courses/introduction-to-data-science-for-data-professionals-qaidsdp/
-https://www.qa.com/course-catalogue/courses/introduction-to-design-thinking-solving-problems-the-human-way-qaitdt/
 https://www.qa.com/course-catalogue/courses/introduction-to-developer-efficiency-with-gemini-on-google-cloud-gcpdeg/
 https://www.qa.com/course-catalogue/courses/introduction-to-dynamics-365-sales-qad365ntro/
 https://www.qa.com/course-catalogue/courses/introduction-to-emotional-intelligence-qaiei/
@@ -1562,7 +1566,6 @@ https://www.qa.com/course-catalogue/courses/jes2-implementation-customisation-tp
 https://www.qa.com/course-catalogue/courses/juniper-security-jsec-tpjun_jsec/
 https://www.qa.com/course-catalogue/courses/junos-enterprise-switching-jex-tpjun_jex/
 https://www.qa.com/course-catalogue/courses/junos-intermediate-routing-jir-tpjun_jir/
-https://www.qa.com/course-catalogue/courses/kanban-for-continuous-delivery-qakcd/
 https://www.qa.com/course-catalogue/courses/kubernetes-administrator-cka-lfs458/
 https://www.qa.com/course-catalogue/courses/kubernetes-application-developer-ckad-lfd459/
 https://www.qa.com/course-catalogue/courses/kubernetes-fundamentals-qakf/
@@ -1819,9 +1822,12 @@ https://www.qa.com/course-catalogue/courses/prince2-project-programme-portfolio-
 https://www.qa.com/course-catalogue/courses/prince2-project-programme-portfolio-office-management-practitioner-formerly-p3o-pbpp3opp/
 https://www.qa.com/course-catalogue/courses/prince2-risk-management-practitioner-enhanced-formerly-mor4-qamor4/
 https://www.qa.com/course-catalogue/courses/prince2-risk-management-practitioner-formerly-mor4-qamor4-3/
-https://www.qa.com/course-catalogue/courses/problem-discovery-finding-and-defining-the-right-problems-qapd/
-https://www.qa.com/course-catalogue/courses/product-thinking-agile-mindsets-for-business-value-qapt/
 https://www.qa.com/course-catalogue/courses/product-way-of-thinking-qapwt/
+https://www.qa.com/course-catalogue/courses/product-webinar-crafting-a-product-vision-qacpv/
+https://www.qa.com/course-catalogue/courses/product-webinar-introduction-to-design-thinking-solving-problems-the-human-way-qaitdt/
+https://www.qa.com/course-catalogue/courses/product-webinar-problem-discovery-finding-and-defining-the-right-problems-qapd/
+https://www.qa.com/course-catalogue/courses/product-webinar-product-thinking-agile-mindsets-for-business-value-qapt/
+https://www.qa.com/course-catalogue/courses/product-webinar-turning-vision-into-action-roadmaps-and-goals-qatvia/
 https://www.qa.com/course-catalogue/courses/professional-agile-leadership-essentials-pal-e-qapale/
 https://www.qa.com/course-catalogue/courses/professional-certificate-in-ux-design-qapcux/
 https://www.qa.com/course-catalogue/courses/professional-product-discovery-and-validation-qappdv/
@@ -1837,7 +1843,6 @@ https://www.qa.com/course-catalogue/courses/programming-foundations-qaprogfou/
 https://www.qa.com/course-catalogue/courses/programming-in-r-qarprog/
 https://www.qa.com/course-catalogue/courses/programming-with-typescript-qapts/
 https://www.qa.com/course-catalogue/courses/project-management-for-non-project-managers-pmnpm/
-https://www.qa.com/course-catalogue/courses/project-management-in-agile-environments-qapmae/
 https://www.qa.com/course-catalogue/courses/protect-sensitive-information-with-microsoft-purview-in-the-ai-era-msc401/
 https://www.qa.com/course-catalogue/courses/puppet-essentials-qapuppetess/
 https://www.qa.com/course-catalogue/courses/python-for-network-engineers-tpnetpython/
@@ -1929,7 +1934,6 @@ https://www.qa.com/course-catalogue/courses/scrum-alliance-certified-scrum-maste
 https://www.qa.com/course-catalogue/courses/scrum-alliance-conflict-management-skills-micro-credential-qasacms/
 https://www.qa.com/course-catalogue/courses/scrum-alliance-introduction-to-agile-coaching-micro-credential-qasaic/
 https://www.qa.com/course-catalogue/courses/scrum-alliance-scrum-essentials-micro-credential-qasase/
-https://www.qa.com/course-catalogue/courses/scrum-fundamentals-qasf/
 https://www.qa.com/course-catalogue/courses/sdi-service-desk-analyst-sda-sdi-sda/
 https://www.qa.com/course-catalogue/courses/sdi-service-desk-manager-sdm-sdi-sdm/
 https://www.qa.com/course-catalogue/courses/search-and-discoverability-qadmsad/
@@ -2011,14 +2015,12 @@ https://www.qa.com/course-catalogue/courses/transform-your-everyday-business-pro
 https://www.qa.com/course-catalogue/courses/troubleshooting-big-ip-v175-tpf5n_big-trbl-int2/
 https://www.qa.com/course-catalogue/courses/troubleshooting-cisco-data-center-infrastructure-dcit/
 https://www.qa.com/course-catalogue/courses/tsoispf-users-workshop-tpmtso/
-https://www.qa.com/course-catalogue/courses/turning-vision-into-action-roadmaps-and-goals-qatvia/
 https://www.qa.com/course-catalogue/courses/understanding-agile-and-scrum-qauas/
 https://www.qa.com/course-catalogue/courses/understanding-cisco-collaboration-foundations-clfndu/
 https://www.qa.com/course-catalogue/courses/understanding-cisco-data-center-foundations-dcfndu/
 https://www.qa.com/course-catalogue/courses/understanding-cisco-sda-fundamentals-tpci-sdafndx/
 https://www.qa.com/course-catalogue/courses/understanding-cisco-wireless-foundations-wlfndu/
 https://www.qa.com/course-catalogue/courses/understanding-racf-tp3092/
-https://www.qa.com/course-catalogue/courses/understanding-safe-for-scaling-agile-qausafe/
 https://www.qa.com/course-catalogue/courses/user-acceptance-testing-uat-2/
 https://www.qa.com/course-catalogue/courses/user-experience-fundamentals-qaux/
 https://www.qa.com/course-catalogue/courses/using-dax-in-power-bi-qapbidax/
@@ -2030,7 +2032,6 @@ https://www.qa.com/course-catalogue/courses/using-vendor-invoice-management-for-
 https://www.qa.com/course-catalogue/courses/using-zos-assembler-tpas/
 https://www.qa.com/course-catalogue/courses/value-stream-management-foundation-doivsmf/
 https://www.qa.com/course-catalogue/courses/vertex-ai-agent-builder-gcpvaiab/
-https://www.qa.com/course-catalogue/courses/visual-thinking-superpowers-for-agilists-qavtsa/
 https://www.qa.com/course-catalogue/courses/vmware-aria-automation-install-configure-manage-v817-vmaaicm817/
 https://www.qa.com/course-catalogue/courses/vmware-aria-operations-install-configure-manage-v817-vmaolicm817/
 https://www.qa.com/course-catalogue/courses/vmware-cloud-director-deploy-configure-manage-v106-vmcdicm106/

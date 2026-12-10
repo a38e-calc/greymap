@@ -85,6 +85,7 @@ https://kaplan.co.uk/about/qaa
 https://kaplan.co.uk/about/regional-reach
 https://kaplan.co.uk/about/regional-reach/greater-london
 https://kaplan.co.uk/about/regional-reach/greater-manchester
+https://kaplan.co.uk/about/regional-reach/west-yorkshire
 https://kaplan.co.uk/about/teaching-learning-assessment
 https://kaplan.co.uk/about/terms-conditions
 https://kaplan.co.uk/apprenticeships
@@ -452,7 +453,6 @@ https://kaplan.co.uk/blog/features/meet-our-new-senco
 https://kaplan.co.uk/blog/features/mens-mental-health-awareness-andys-man-club-webinar
 https://kaplan.co.uk/blog/features/mental-health-awareness-week-2026
 https://kaplan.co.uk/blog/features/mp-visits-kaplan
-https://kaplan.co.uk/blog/features/mustafa-davies-power-bi
 https://kaplan.co.uk/blog/features/national-apprenticeship-week-2026-highlights
 https://kaplan.co.uk/blog/features/new-year-new-challenge-more-fitness
 https://kaplan.co.uk/blog/features/ondemand-is-in-demand-learning-technology-awards
@@ -750,6 +750,7 @@ https://kaplan.co.uk/blog/transformations/lloyds-banking-group-apprenticeships-d
 https://kaplan.co.uk/blog/transformations/marias-story-success-in-the-21st-century-classroom
 https://kaplan.co.uk/blog/transformations/maya-bhardwa-audit-and-business-service-trainee
 https://kaplan.co.uk/blog/transformations/meet-rohit-acca-online-learning
+https://kaplan.co.uk/blog/transformations/mustafa-davies-power-bi
 https://kaplan.co.uk/blog/transformations/my-advice-for-aat-distance-learning-get-a-dog
 https://kaplan.co.uk/blog/transformations/natalie-coutts-acca-journey
 https://kaplan.co.uk/blog/transformations/network-rail-finance-apprenticeship-katie

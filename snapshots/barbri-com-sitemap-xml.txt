@@ -1201,6 +1201,7 @@ https://www.barbri.com/course/professional-development/cle/confronting-organized
 https://www.barbri.com/course/professional-development/cle/consequential-damages-in-design-and-construction-contracts-m_2024-05-14
 https://www.barbri.com/course/professional-development/cle/consequential-damages-in-design-and-construction-contracts-m_2026-06-11
 https://www.barbri.com/course/professional-development/cle/conservation-easements-defending-irs-challenges-overcoming-a_2024-02-20
+https://www.barbri.com/course/professional-development/cle/conservation-easements-drafting-to-preserve-tax-deductions-v_2027-02-09
 https://www.barbri.com/course/professional-development/cle/conservation-easements-structuring-effective-documents-and-e_2025-08-12
 https://www.barbri.com/course/professional-development/cle/consignments-and-reclamation-rights-documentation-ucc-rules_2021-05-05
 https://www.barbri.com/course/professional-development/cle/consignments-and-reclamation-rights-documentation-ucc-rules_2026-06-23
@@ -1761,7 +1762,7 @@ https://www.barbri.com/course/professional-development/cle/due-diligence-in-heal
 https://www.barbri.com/course/professional-development/cle/due-diligence-in-healthcare-transactions-mitigating-risks_2025-11-11
 https://www.barbri.com/course/professional-development/cle/duty-to-mitigate-damages-in-employment-discrimination-and-te_2024-09-18
 https://www.barbri.com/course/professional-development/cle/duty-to-protect-from-thirdparty-harm-in-sexual-abuse-cases_2025-03-04
-https://www.barbri.com/course/professional-development/cle/ear-violations-and-bis-policy-shift-incentivized-selfdisclos_2023-09-27
+https://www.barbri.com/course/professional-development/cle/ear-violations-and-heightened-bis-enforcement-incentivized-s_2027-01-13
 https://www.barbri.com/course/professional-development/cle/early-case-assessments-in-employment-disputes-minimizing-ris_2016-05-24
 https://www.barbri.com/course/professional-development/cle/early-stages-of-a-commercial-loan-workout-prenegotiation-agr_2022-05-05
 https://www.barbri.com/course/professional-development/cle/earnouts-in-healthcare-transactions-bridging-the-valuation-g_2024-11-26
@@ -1998,7 +1999,7 @@ https://www.barbri.com/course/professional-development/cle/ethical-duties-of-ins
 https://www.barbri.com/course/professional-development/cle/ethical-duties-of-insurance-defense-counsel-to-preserve-cove_2026-11-12
 https://www.barbri.com/course/professional-development/cle/ethical-issues-for-alternative-business-structures-and-manag_2026-08-19
 https://www.barbri.com/course/professional-development/cle/ethical-issues-in-cryptocurrency-transactions-model-rules-gu_2026-03-03
-https://www.barbri.com/course/professional-development/cle/ethical-issues-in-employment-litigation-joint-representation_2025-05-22
+https://www.barbri.com/course/professional-development/cle/ethical-issues-in-employment-litigation-joint-representation_2027-02-17
 https://www.barbri.com/course/professional-development/cle/ethical-issues-in-negotiating-contracts-and-settlements-best_2025-07-22
 https://www.barbri.com/course/professional-development/cle/ethical-issues-in-representing-cannabis-clients-conflicting_2025-09-16
 https://www.barbri.com/course/professional-development/cle/ethical-risks-of-attorney-social-media-activity-navigating-t_2021-10-06
@@ -2546,6 +2547,7 @@ https://www.barbri.com/course/professional-development/cle/insurer-duty-to-defen
 https://www.barbri.com/course/professional-development/cle/insurer-liability-for-retained-counsels-malpractice-causes-o_2023-11-07
 https://www.barbri.com/course/professional-development/cle/insurer-loss-of-attorneyclient-privilege-with-outside-covera_2024-07-29
 https://www.barbri.com/course/professional-development/cle/insurer-malpractice-claims-against-defense-counsel-recognizi_2023-01-24
+https://www.barbri.com/course/professional-development/cle/insurer-malpractice-claims-against-defense-counsel-recognizi_2027-02-04
 https://www.barbri.com/course/professional-development/cle/insurers-duties-to-excess-carrier-and-bad-faith-litigating-c_2024-09-17
 https://www.barbri.com/course/professional-development/cle/insurers-duty-to-defend-navigating-the-eight-corners-rule-wi_2022-09-13
 https://www.barbri.com/course/professional-development/cle/insurers-duty-to-defend-presuit-demands-avoiding-unintention_2023-12-21
@@ -2759,6 +2761,7 @@ https://www.barbri.com/course/professional-development/cle/litigating-parental-a
 https://www.barbri.com/course/professional-development/cle/litigating-private-nuisance-claims-plaintiff-and-defense-str_2026-06-30
 https://www.barbri.com/course/professional-development/cle/litigating-professional-liability-claims-in-construction-pro_2018-12-20
 https://www.barbri.com/course/professional-development/cle/litigating-quiet-title-actions-key-considerations-and-strate_2024-02-08
+https://www.barbri.com/course/professional-development/cle/litigating-quiet-title-actions-key-considerations-and-strate_2027-03-03
 https://www.barbri.com/course/professional-development/cle/litigating-the-meaning-of-emojis-admitting-and-using-emoji-e_2025-07-08
 https://www.barbri.com/course/professional-development/cle/litigating-trucking-accident-injury-claims-theories-of-liabi_2023-07-26
 https://www.barbri.com/course/professional-development/cle/litigating-trucking-accident-injury-claims-theories-of-liabi_2024-08-28
@@ -4744,7 +4747,7 @@ https://www.barbri.com/course/professional-development/cpe/charitable-remainder-
 https://www.barbri.com/course/professional-development/cpe/checkthebox-elections-for-foreign-subsidiaries-and-branches_2025-05-05
 https://www.barbri.com/course/professional-development/cpe/circular-230-ethics-for-tax-practitioners-tax-opinions-confi_2026-12-08
 https://www.barbri.com/course/professional-development/cpe/classifying-foreign-entity-structures-for-us-taxation-us-rep_2024-11-25
-https://www.barbri.com/course/professional-development/cpe/clergy-taxation-understanding-the-unique-tax-aspects_2024-02-21
+https://www.barbri.com/course/professional-development/cpe/clergy-taxation-understanding-the-unique-tax-aspects_2027-02-17
 https://www.barbri.com/course/professional-development/cpe/client-accounting-and-advisory-services-implementing-and-mon_2024-03-27
 https://www.barbri.com/course/professional-development/cpe/closer-connection-exception-determining-tax-home-treaty-tieb_2025-07-08
 https://www.barbri.com/course/professional-development/cpe/colorado-state-and-local-tax-developments-saas-taxability-ho_2027-02-01
@@ -4831,6 +4834,7 @@ https://www.barbri.com/course/professional-development/cpe/exemptnonexempt-joint
 https://www.barbri.com/course/professional-development/cpe/expanding-economic-nexus-beyond-state-sales-tax-managing-uni_2025-06-26
 https://www.barbri.com/course/professional-development/cpe/expatriation-and-exit-tax-planning-section-877a-covered-expa_2026-08-11
 https://www.barbri.com/course/professional-development/cpe/exploiting-and-avoiding-selfrental-rules-grouping-exceptions_2024-11-12
+https://www.barbri.com/course/professional-development/cpe/exploiting-and-avoiding-selfrental-rules-grouping-exceptions_2027-01-19
 https://www.barbri.com/course/professional-development/cpe/f-reorganizations-and-other-tax-planning-for-s-corporation-a_2025-11-10
 https://www.barbri.com/course/professional-development/cpe/family-office-tax-update-foundational-principles-and-emergin_2024-02-19
 https://www.barbri.com/course/professional-development/cpe/family-office-tax-update-foundational-principles-obbba-oppor_2026-02-26
@@ -5068,9 +5072,11 @@ https://www.barbri.com/course/professional-development/cpe/new-ssars-no-27-and-c
 https://www.barbri.com/course/professional-development/cpe/new-york-and-nyc-recent-tax-developments-final-corporate-reg_2024-03-28
 https://www.barbri.com/course/professional-development/cpe/nexus-and-apportionment-issues-state-and-local-taxes-sales-a_2022-11-10
 https://www.barbri.com/course/professional-development/cpe/niit-for-trusts-and-estates-net-investment-income-tax-planni_2026-08-03
+https://www.barbri.com/course/professional-development/cpe/nongrantor-trust-planning-after-obbba-income-shifting-salt-s_2027-02-01
 https://www.barbri.com/course/professional-development/cpe/nonprofit-dissolutions-board-approval-state-filings-asset-di_2027-01-27
 https://www.barbri.com/course/professional-development/cpe/nonresident-and-mobile-workers-nexus-triggers-state-tax-trap_2023-03-16
 https://www.barbri.com/course/professional-development/cpe/nonresident-and-mobile-workers-nexus-triggers-state-tax-trap_2026-05-15
+https://www.barbri.com/course/professional-development/cpe/nonresident-rental-income-net-elections-form-1040nr-form-547_2027-02-22
 https://www.barbri.com/course/professional-development/cpe/nonresident-spouses-tax-considerations-for-us-citizens_2024-08-22
 https://www.barbri.com/course/professional-development/cpe/nonresident-tax-issues-eci-structures-for-holding-us-assets_2023-07-06
 https://www.barbri.com/course/professional-development/cpe/nonresident-tax-issues-eci-structures-for-holding-us-assets_2026-06-29
@@ -5394,6 +5400,7 @@ https://www.barbri.com/course/professional-development/cpe/trump-accounts-naviga
 https://www.barbri.com/course/professional-development/cpe/trump-accounts-new-form-4547-1000-initial-deposit-eligibilit_2026-05-12
 https://www.barbri.com/course/professional-development/cpe/trust-and-estate-planning-after-obbba-section-1202-qsbs-item_2027-01-25
 https://www.barbri.com/course/professional-development/cpe/trust-decanting-income-and-transfer-tax-ramifications-and-re_2024-03-13
+https://www.barbri.com/course/professional-development/cpe/trust-decanting-income-and-transfer-tax-ramifications-and-re_2027-02-08
 https://www.barbri.com/course/professional-development/cpe/trust-distributions-to-foreign-beneficiaries-complex-plannin_2022-12-14
 https://www.barbri.com/course/professional-development/cpe/trust-distributions-to-foreign-beneficiaries-complex-plannin_2025-11-05
 https://www.barbri.com/course/professional-development/cpe/trust-establishment-and-termination_2026-07-16
@@ -5887,6 +5894,7 @@ https://www.barbri.com/resources/charting-a-new-pathway-for-human-capability-dev
 https://www.barbri.com/resources/cheating-on-the-lsat-part-i-a-short-history
 https://www.barbri.com/resources/cheating-on-the-lsat-part-ii-enforcement
 https://www.barbri.com/resources/civil-procedure-quick-tip-relation-back-of-amendments
+https://www.barbri.com/resources/cle-by-practice-area
 https://www.barbri.com/resources/cle-requirements-for-suspended-attorneys
 https://www.barbri.com/resources/cognitive-biases-in-test-reviews-when-smart-people-can-be-stupid
 https://www.barbri.com/resources/combating-imposter-syndrome-when-considering-law-school
@@ -5984,6 +5992,7 @@ https://www.barbri.com/resources/essay-self-assessment-a-key-to-bar-exam-success
 https://www.barbri.com/resources/essential-career-milestones-every-lawyer-should-plan-for
 https://www.barbri.com/resources/essential-law-school-casebooks-every-student-should-know
 https://www.barbri.com/resources/essential-negotiation-tips-for-new-attorneys
+https://www.barbri.com/resources/estate-planning-cle
 https://www.barbri.com/resources/excelling-in-law-school-with-barbri
 https://www.barbri.com/resources/expert-interview-dennis-kennedy-and-the-generational-ai-education-mismatch
 https://www.barbri.com/resources/expert-interview-kayla-broom-and-the-role-of-professional-development-in-newer-lawyers-success

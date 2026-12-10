@@ -679,10 +679,12 @@ https://mmu.ac.uk/accommodation/chandos-house-private-partner
 https://mmu.ac.uk/accommodation/current-students
 https://mmu.ac.uk/accommodation/mill-point-private-partner
 https://mmu.ac.uk/ad-1760-z-listing
-https://mmu.ac.uk/aj-bell-case-study
 https://mmu.ac.uk/alumni
 https://mmu.ac.uk/alumni/benefits-and-discounts
 https://mmu.ac.uk/alumni/benefits/certificates
+https://mmu.ac.uk/alumni/benefits/certificates/awards
+https://mmu.ac.uk/alumni/benefits/certificates/courseaccreditation
+https://mmu.ac.uk/alumni/benefits/certificates/verifications
 https://mmu.ac.uk/alumni/benefits/library
 https://mmu.ac.uk/alumni/community
 https://mmu.ac.uk/alumni/community/alumni-chapter-hong-kong
@@ -1138,6 +1140,7 @@ https://mmu.ac.uk/drupal_dev/PGR-fees
 https://mmu.ac.uk/drupal_dev/abi-homepage-test-page
 https://mmu.ac.uk/drupal_dev/about-us/faculties/arts-humanities/about/cultural-resources/theatre
 https://mmu.ac.uk/drupal_dev/about-us/faculties/arts-humanities/schools/english/manchester-school-of-theatre
+https://mmu.ac.uk/drupal_dev/about-us/faculties/arts-humanities/schools/english/manchester-school-of-theatre/alumni
 https://mmu.ac.uk/drupal_dev/about-us/faculties/arts-humanities/schools/english/manchester-school-of-theatre/contact-us
 https://mmu.ac.uk/drupal_dev/about-us/faculties/arts-humanities/schools/english/manchester-school-of-theatre/courses
 https://mmu.ac.uk/drupal_dev/about-us/faculties/arts-humanities/schools/english/manchester-school-of-theatre/future-flares-festival
@@ -1472,11 +1475,18 @@ https://mmu.ac.uk/graduation/after/certificates-and-transcripts
 https://mmu.ac.uk/graduation/after/video-archive
 https://mmu.ac.uk/graduation/after/video-archive/2023
 https://mmu.ac.uk/graduation/after/video-archive/2026
+https://mmu.ac.uk/graduation/before
+https://mmu.ac.uk/graduation/before/book-robes-photography
 https://mmu.ac.uk/graduation/before/book-your-place-guest-tickets
+https://mmu.ac.uk/graduation/before/buy-guest-tickets
+https://mmu.ac.uk/graduation/before/hotel-and-restaurant-deals
+https://mmu.ac.uk/graduation/before/international
 https://mmu.ac.uk/graduation/ceremony-schedule
 https://mmu.ac.uk/graduation/class/2020
 https://mmu.ac.uk/graduation/grad-stream-test
 https://mmu.ac.uk/graduation/on-the-day
+https://mmu.ac.uk/graduation/on-the-day/ceremony
+https://mmu.ac.uk/graduation/on-the-day/registration
 https://mmu.ac.uk/graduation/on-the-day/watch-online
 https://mmu.ac.uk/graduation/welcome
 https://mmu.ac.uk/graduationguide
@@ -1975,6 +1985,8 @@ https://mmu.ac.uk/hidden/individual-profile/emma-thompson
 https://mmu.ac.uk/hidden/individual-profile/emmanuella
 https://mmu.ac.uk/hidden/individual-profile/emmie-rose-eastwood
 https://mmu.ac.uk/hidden/individual-profile/enya-darby
+https://mmu.ac.uk/hidden/individual-profile/esther-lisk-carew
+https://mmu.ac.uk/hidden/individual-profile/esther-lisk-carew-0
 https://mmu.ac.uk/hidden/individual-profile/esther-rantzen-obe
 https://mmu.ac.uk/hidden/individual-profile/eva-karasaite
 https://mmu.ac.uk/hidden/individual-profile/eva-karasaite-0
@@ -4073,7 +4085,6 @@ https://mmu.ac.uk/llm-international-sports-law-and-governance-webinar
 https://mmu.ac.uk/manchester-met-matters-newsletter-archive
 https://mmu.ac.uk/manchester-metropolitan-university-homepage
 https://mmu.ac.uk/manchester-metropolitan-university-homepage-24-2-2025
-https://mmu.ac.uk/manchester-school-theatre-alumni
 https://mmu.ac.uk/manchester-school-theatre-elevator-festival
 https://mmu.ac.uk/maximise-employee-performance-business-services-copy
 https://mmu.ac.uk/mcrmettogether/dr-angelica-michelis-dr-emma-liggins

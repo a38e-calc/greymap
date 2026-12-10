@@ -57,6 +57,7 @@ https://leepgroup.com/blog/b2w-group-rebrands-as-leep-group
 https://leepgroup.com/blog/back-to-work-recognised-in-ofsted-annual-report
 https://leepgroup.com/blog/beyond-the-ofsted-rating-why-quality-training-means-more-than-an-ofsted-outcome
 https://leepgroup.com/blog/choosing-the-right-apprenticeship-for-your-organisation
+https://leepgroup.com/blog/christmas-opening-hours
 https://leepgroup.com/blog/creating-more-inclusive-technology-teams-insights-from-our-women-in-tech-roundtable
 https://leepgroup.com/blog/data-hygiene-the-foundation-employers-need-for-ai-success
 https://leepgroup.com/blog/do-you-need-coding-skills-to-work-with-ai-what-individuals-and-businesses-should-know
@@ -112,6 +113,7 @@ https://leepgroup.com/courses/barbering-courses-staffordshire
 https://leepgroup.com/courses/become-a-gas-engineer-course
 https://leepgroup.com/courses/business-analysis-apprenticeship
 https://leepgroup.com/courses/carbon-monoxide-testing-course
+https://leepgroup.com/courses/childcare-early-years-courses-staffordshire
 https://leepgroup.com/courses/cipd-level-3-certificate-in-people-practice
 https://leepgroup.com/courses/cipd-level-5-diploma-in-people-management
 https://leepgroup.com/courses/cipd-level-5-diploma-ld
@@ -168,18 +170,14 @@ https://leepgroup.com/landing-page
 https://leepgroup.com/leep-job-account-executive-/-senior-/-manager
 https://leepgroup.com/leep-job-account-manager-cpd-short-courses-self-funded-sales
 https://leepgroup.com/leep-job-ai-engineer-apprenticeship
-https://leepgroup.com/leep-job-business-analyst-business-coach
 https://leepgroup.com/leep-job-business-development-executive
 https://leepgroup.com/leep-job-business-development-manager-1
 https://leepgroup.com/leep-job-candidate-engagement-executive-training-sales
-https://leepgroup.com/leep-job-data-analyst-business-coach
 https://leepgroup.com/leep-job-data-analyst-technical-trainer-training
 https://leepgroup.com/leep-job-data-and-ai-technical-trainer
 https://leepgroup.com/leep-job-hr-business-coach
-https://leepgroup.com/leep-job-it-business-coach
 https://leepgroup.com/leep-job-it-digital-skills-trainer
 https://leepgroup.com/leep-job-professional-development-trainer-training-freelance
-https://leepgroup.com/leep-job-progressions-manager
 https://leepgroup.com/leep-job-recruitment-1st-line-support-technician
 https://leepgroup.com/leep-job-recruitment-2nd-/3rd-line-engineer
 https://leepgroup.com/leep-job-recruitment-2nd-line-support-engineer

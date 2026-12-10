@@ -181,7 +181,6 @@ https://arden.ac.uk/berlin/studying-with-us/student-support/getting-started-in-b
 https://arden.ac.uk/berlin/studying-with-us/what-our-students-say
 https://arden.ac.uk/berlin/studying-with-us/working-in-berlin
 https://arden.ac.uk/black-history-month-2023
-https://arden.ac.uk/blended-learning-london
 https://arden.ac.uk/blended-learning-moving-online
 https://arden.ac.uk/brain-awareness-week-art-competition
 https://arden.ac.uk/brain-awareness-week-art-competition-2024
@@ -199,7 +198,6 @@ https://arden.ac.uk/cookie-policy
 https://arden.ac.uk/coronavirus-advice-and-updates
 https://arden.ac.uk/course-comparison-tool
 https://arden.ac.uk/critical-psych-conference/keynote-speakers
-https://arden.ac.uk/degree-courses-online
 https://arden.ac.uk/discount-for-alumni-postgraduate-courses
 https://arden.ac.uk/distance-learning-go-get-going
 https://arden.ac.uk/diversity-fest-2023
@@ -249,7 +247,6 @@ https://arden.ac.uk/graduation/virtual-graduation-ceremony-class-of-2021
 https://arden.ac.uk/graduation/visa-information
 https://arden.ac.uk/graduation/which-class-do-i-belong-to
 https://arden.ac.uk/graduationuk
-https://arden.ac.uk/higher-education-home-courses
 https://arden.ac.uk/international-students
 https://arden.ac.uk/international-students/accomodation
 https://arden.ac.uk/international-students/blended-learning
@@ -902,7 +899,6 @@ https://arden.ac.uk/mfa
 https://arden.ac.uk/modern-slavery
 https://arden.ac.uk/newsroom
 https://arden.ac.uk/nicola-wingate
-https://arden.ac.uk/online-bachelors-degrees
 https://arden.ac.uk/online-degree-top-ups-africa
 https://arden.ac.uk/online-degree-top-ups-europe
 https://arden.ac.uk/online-degree-top-ups-middle-east
@@ -1046,7 +1042,6 @@ https://arden.ac.uk/our-courses/undergraduate/psychology-degrees/bsc-hons-psycho
 https://arden.ac.uk/our-courses/undergraduate/psychology-degrees/bsc-hons-psychology-bps1
 https://arden.ac.uk/our-courses/undergraduate/psychology-degrees/bsc-hons-psychology-counselling
 https://arden.ac.uk/our-courses/undergraduate/psychology-degrees/bsc-hons-psychology-counselling-foundation-degree
-https://arden.ac.uk/part-time-university-courses
 https://arden.ac.uk/payment-plan-faqs
 https://arden.ac.uk/ppc-clearing-london
 https://arden.ac.uk/privacy-policy
@@ -1130,7 +1125,6 @@ https://arden.ac.uk/uk-university-courses-in-south-america
 https://arden.ac.uk/uk-university-courses-in-the-caribbean-distance-learning
 https://arden.ac.uk/uk-university-courses-in-the-caribbean-online
 https://arden.ac.uk/uk-university-courses-in-the-caribbean-part-time
-https://arden.ac.uk/university-home-courses
 https://arden.ac.uk/university-open-courses-at-arden
 https://arden.ac.uk/where-to-study
 https://arden.ac.uk/where-to-study/berlin/studying-in-berlin
