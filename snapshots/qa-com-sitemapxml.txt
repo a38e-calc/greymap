@@ -1202,6 +1202,7 @@ https://www.qa.com/course-catalogue/courses/deploy-and-administer-linux-virtual-
 https://www.qa.com/course-catalogue/courses/deploy-and-configure-azure-monitor-applied-skills-workshop-maz1004/
 https://www.qa.com/course-catalogue/courses/deploy-cloud-native-apps-using-azure-container-apps-applied-skills-workshop-maz2003/
 https://www.qa.com/course-catalogue/courses/design-and-build-integrated-ai-agent-solutions-in-copilot-studio-mab620/
+https://www.qa.com/course-catalogue/courses/design-and-implement-microsoft-agentic-devops-solutions-maz401/
 https://www.qa.com/course-catalogue/courses/design-and-implement-microsoft-azure-network-solutions-az-700-maz700/
 https://www.qa.com/course-catalogue/courses/design-and-implement-microsoft-devops-solutions-maz400/
 https://www.qa.com/course-catalogue/courses/design-and-manage-analytics-solutions-using-power-bi-pl-300-mpl300/
@@ -2156,6 +2157,7 @@ https://www.qa.com/course-catalogue/locations/virtual-on-line-psp_120/
 https://www.qa.com/course-catalogue/micro/
 https://www.qa.com/course-catalogue/micro/agentic-security-identity-and-autonomy-qaasia-m/
 https://www.qa.com/course-catalogue/micro/build-ai-agents-that-take-action-with-azure-ai-qabaiaaz-m/
+https://www.qa.com/course-catalogue/micro/build-and-run-an-end-to-end-ai-agent-factory-with-github-copilot-qabraifgc-m/
 https://www.qa.com/course-catalogue/micro/defending-ai-systems-against-emerging-cyber-threats-qaaaisect-m/
 https://www.qa.com/course-catalogue/micro/designing-agentic-workflows-with-gemini-enterprise-agent-platform-not-just-code-qadawg-m/
 https://www.qa.com/course-catalogue/micro/designing-ai-agents-for-rapid-user-research-qadaiarur-m/
@@ -2164,12 +2166,16 @@ https://www.qa.com/course-catalogue/micro/from-code-to-intent-build-your-first-k
 https://www.qa.com/course-catalogue/micro/from-runaway-spend-to-financial-control-engineering-led-finops-on-aws-qarsfcfo-m/
 https://www.qa.com/course-catalogue/micro/guardrails-not-guesswork-governing-ai-agents-at-scale-with-amazon-bedrock-qagggasab-m/
 https://www.qa.com/course-catalogue/micro/how-to-stop-bad-data-from-ruining-your-ai-strategy-qasbdrais-m/
+https://www.qa.com/course-catalogue/micro/master-daily-ai-development-workflows-with-github-copilot-qamaidwgc-m/
 https://www.qa.com/course-catalogue/micro/mcp-security-architecture-and-attack-surface-qamcpaas-m/
 https://www.qa.com/course-catalogue/micro/mcp-security-defense-and-mitigations-qamcpdm-m/
 https://www.qa.com/course-catalogue/micro/multi-agent-systems-with-gemini-enterprise-agent-platform-when-one-ai-isnt-enough-qamasgem-m/
 https://www.qa.com/course-catalogue/micro/prompting-workshop-bring-your-own-ai-qabyod-m/
+https://www.qa.com/course-catalogue/micro/run-ai-code-reviews-that-actually-improve-outcomes-with-github-copilot-qarariogc-m/
 https://www.qa.com/course-catalogue/micro/running-agile-teams-with-ai-agents-qarataia-m/
+https://www.qa.com/course-catalogue/micro/secure-ai-driven-development-without-slowing-down-with-github-copilot-qasadsdgc-m/
 https://www.qa.com/course-catalogue/micro/turn-an-idea-into-a-functional-app-using-vibe-coding-qatifavbe-m/
+https://www.qa.com/course-catalogue/micro/turn-business-problems-into-ai-ready-specs-with-github-copilot-qatbpasgc-m/
 https://www.qa.com/course-catalogue/micro/why-people-push-back-on-change-and-what-to-do-about-it-qawppbc-m/
 https://www.qa.com/course-catalogue/platform-courses/
 https://www.qa.com/course-catalogue/products/

@@ -1121,6 +1121,7 @@ https://mmu.ac.uk/degree-apprenticeship-events
 https://mmu.ac.uk/department-nursing-test-2
 https://mmu.ac.uk/dhanish-being-first-generation-scholar
 https://mmu.ac.uk/digitalportfolio
+https://mmu.ac.uk/digitalportfolio/ba-acting
 https://mmu.ac.uk/digitalportfolio/ba-animation
 https://mmu.ac.uk/digitalportfolio/ba-fashion
 https://mmu.ac.uk/digitalportfolio/ba-fashion-art-direction
@@ -3291,7 +3292,6 @@ https://mmu.ac.uk/individual-profile/naytanael-israel
 https://mmu.ac.uk/individual-profile/nejc-lisjak
 https://mmu.ac.uk/individual-profile/nestle
 https://mmu.ac.uk/individual-profile/niall-hay
-https://mmu.ac.uk/individual-profile/nick-holland
 https://mmu.ac.uk/individual-profile/nick-manifold
 https://mmu.ac.uk/individual-profile/nick-owen
 https://mmu.ac.uk/individual-profile/nick-read
@@ -3424,6 +3424,7 @@ https://mmu.ac.uk/individual-profile/raffaele
 https://mmu.ac.uk/individual-profile/raffaele-okyere
 https://mmu.ac.uk/individual-profile/rahma-jawad
 https://mmu.ac.uk/individual-profile/rajminder-singh
+https://mmu.ac.uk/individual-profile/ramial-aqeel
 https://mmu.ac.uk/individual-profile/rayhan-iqbal
 https://mmu.ac.uk/individual-profile/rebecca
 https://mmu.ac.uk/individual-profile/rebecca-0
@@ -3539,6 +3540,7 @@ https://mmu.ac.uk/individual-profile/stacy-burrows
 https://mmu.ac.uk/individual-profile/stacy-procter
 https://mmu.ac.uk/individual-profile/stanley-lam
 https://mmu.ac.uk/individual-profile/stephanie-duguay
+https://mmu.ac.uk/individual-profile/stephanie-ranson
 https://mmu.ac.uk/individual-profile/stephen-kingdom
 https://mmu.ac.uk/individual-profile/sterling-kelly
 https://mmu.ac.uk/individual-profile/steve-everitt
@@ -5967,7 +5969,6 @@ https://www.mmu.ac.uk/research/our-impact
 https://www.mmu.ac.uk/research/our-impact/research-excellence-framework
 https://www.mmu.ac.uk/research/our-impact/research-impact-stories
 https://www.mmu.ac.uk/research/our-people
-https://www.mmu.ac.uk/research/our-people/commitment-researchers
 https://www.mmu.ac.uk/research/our-people/equality-diversity-inclusion
 https://www.mmu.ac.uk/research/public-engagement
 https://www.mmu.ac.uk/research/research-integrity/ethics-and-governance
@@ -6000,13 +6001,8 @@ https://www.mmu.ac.uk/study/open-days/postgraduate
 https://www.mmu.ac.uk/study/open-days/undergraduate
 https://www.mmu.ac.uk/study/postgraduate
 https://www.mmu.ac.uk/study/postgraduate/find-a-course
-https://www.mmu.ac.uk/study/postgraduate/research-study/choose-manchester-met
 https://www.mmu.ac.uk/study/postgraduate/research-study/doctoral-college
-https://www.mmu.ac.uk/study/postgraduate/research-study/phd
-https://www.mmu.ac.uk/study/postgraduate/research-study/phd/fees
 https://www.mmu.ac.uk/study/postgraduate/research-study/phd/funding
-https://www.mmu.ac.uk/study/postgraduate/research-study/subject
-https://www.mmu.ac.uk/study/postgraduate/research-study/why-doctoral-degree
 https://www.mmu.ac.uk/study/postgraduate/why-study-a-masters/choose-manchester-met
 https://www.mmu.ac.uk/study/undergraduate
 https://www.mmu.ac.uk/study/undergraduate/how-to-apply

@@ -25486,3 +25486,1979 @@ View this vacancy
 View all vacancies"
 2026-12-10,2026-12-10T20:04:19+00:00,makers.tech,https://makers.tech/the-growth-and-skills-levy-the-milburn-review,ok_thin,The Growth and Skills Levy & the Milburn Review,0,
 2026-12-10,2026-12-10T20:04:20+00:00,makers.tech,https://makers.tech/the-growth-and-skills-levy-the-milburn-review-what-uk-employers-need-to-know,ok_thin,The Growth and Skills Levy & the Milburn Review: What UK Employers Need to Know,0,
+2026-12-07,2026-12-11T20:01:02+00:00,barbri.com,https://www.barbri.com/course/professional-development/cpe/how-tax-professionals-are-leveraging-ai-practical-applicatio_2027-02-19,robots_unreadable,,0,
+2026-12-07,2026-12-11T20:01:02+00:00,barbri.com,https://www.barbri.com/resources/how-to-choose-nevada-fle-prep,robots_unreadable,,0,
+2026-12-07,2026-12-11T20:01:02+00:00,barbri.com,https://www.barbri.com/resources/whats-included-barbri-nevada-fle-and-lpe-prep,robots_unreadable,,0,
+2026-12-11,2026-12-11T20:01:04+00:00,qa.com,https://www.qa.com/course-catalogue/courses/design-and-implement-microsoft-agentic-devops-solutions-maz401/,ok,Design and Implement Microsoft Agentic DevOps Solutions (MAZ401),2517,"Let’s make it work for you
+
+Talk to us
+
+Get in touch
+
+- Home
+- Browse
+- Cloud
+- Design and Implement Microsoft Agentic DevOps Solutions (MAZ401)
+
+Share
+Email Download LinkedIn Facebook Twitter
+
+New
+Cloud Artificial Intelligence
+
+# Design and Implement Microsoft Agentic DevOps Solutions
+
+Get in touch to book
+
+From £2,600 + VAT
+
+Accredited by
+
+Details
+
+Categories:
+
+Cloud Artificial Intelligence
+
+Level:
+
+Expert
+
+Tier type:
+
+PerformancePlus
+
+Code:
+
+MAZ401
+
+Exam:
+
+Yes - Available separately
+
+Virtual Classroom: 4 Days
+
+Overview What's included Dates Outline Learning outcomes Good to know
+
+## Overview
+
+This course teaches delegates how to modernize software delivery with agentic DevOps across Azure DevOps and GitHub. Building on existing experience with traditional DevOps practices, it explores how GitHub Copilot and AI agents can support planning, building, testing, securing, reviewing, deploying, operating, and evolving software.
+
+Delegates develop the DevOps foundations required for this transition, including source control, pipelines, packages, infrastructure as code, deployment, automation, monitoring, and continuous feedback. The course then applies AI assistance to work management, source control, code review, CI/CD, cloud operations, observability, and reliability. Throughout the course, delegates examine autonomy boundaries, governance, security, traceability, evidence, and human oversight to support a reliable AI-assisted software development lifecycle at enterprise scale.
+
+## Prerequisites
+
+Participants should have:
+
+- Existing experience in traditional DevOps practices.
+- Familiarity with development or infrastructure administration, people, processes, products, continuous delivery, and DevOps practices
+
+### Target audience
+
+This course is designed for:
+
+- Microsoft Agentic DevOps Engineers working as developers or infrastructure administrators.
+- Professionals responsible for DevOps solutions spanning security, integration, testing, delivery, deployment, monitoring, reliability, and feedback, as well as designing workflows, collaboration, communication, source control, automation, and AI-assisted DevOps processes.
+
+## What's included
+
+Select your preferred way to learn:
+
+Virtual Classroom Bespoke
+
+### What is Virtual?
+
+Live, instructor-led training delivered online
+
+Enables teams or individuals to learn together without travel, maintaining interaction, discussion and practical exercises while minimising time away from the business and supporting scalable training delivery.
+
+Who is it for: Individuals and teams needing flexible, instructor-led learning without time away from the business.
+
+Do you know about our Attend from Anywhere (AFA) option?
+
+Join in person or remotely, with the same live instruction, interaction and hands-on experience—wherever you are.
+
+### What's included?
+
+4 Days instructor led course
+
+Exam: Yes - Available separately
+
+6 month free access to QA learning platform
+
+### Free 6-Month Access: Learning Platform Discovery plan
+
+Included FREE with every instructor‑led course
+
+Get free guided access to the QA Learning Platform. Assess your skills, explore in-demand topics, and understand which areas to focus on.
+
+Learn AI, Cloud, Data, and Leadership skills at your own pace.
+
+Put skills into practice with hands-on Labs and Simulabs.
+
+Validate knowledge and highlight gaps with skills assessments.
+
+### What is bespoke training?
+
+Custom instructor-led training designed by QA to fit your needs
+
+Tailored programmes built around your organisation’s goals, challenges, and skill levels. Delivered in the format that suits you to maximise relevance and impact.
+
+Best for: Organisations and teams looking to target specific business priorities and capabilities with QA subject matter expertise.
+
+Talk to us
+
+Find out more about the course:
+
+- Overview
+- What's included
+- Dates
+- Outline
+- Learning outcomes
+- Good to know
+
+## Dates
+
+No dates available?
+
+Can't find a date that fits? Need to train your whole team, explore classroom options, or looking for a discount?
+
+Speak to our Team
+
+## Outline
+
+DevOps Foundations and Collaborative Planning
+
+- Define DevOps through people, processes, and products, and examine transformation teams, organizational structures, shared goals, timelines, cycle time, validated learning, and continuous improvement.
+- Explore Azure DevOps, GitHub, source control, local Git workflows, Azure Repos, and GitHub repositories.
+- Plan and manage work with GitHub Projects, Project Boards, and Azure Boards, including linked environments, customized views, discussions, feedback cycles, and traceability.
+- Examine secure DevOps pipelines, continuous security validation, threat modeling, SQL injection, GitHub CodeQL, and key validation points.
+- Compare branching and collaboration approaches, including feature branches, continuous delivery branch models, GitHub flow, fork workflows, merging restrictions, and Git in Azure Repos.
+
+Build, Package, and Integrate Software
+
+- Explore Azure Pipelines concepts and GitHub Actions fundamentals, including workflows, events, jobs, runners, and workflow syntax.
+- Implement continuous integration with GitHub Actions using environment variables, artifacts, encrypted secrets, Git tags, and CI/CD practices.
+- Plan container builds using Docker, Dockerfiles, multi-stage builds, Azure container services, and container deployment to Azure App Service.
+- Manage packages and feeds using Azure Artifacts and other package sources, including consuming, creating, publishing, versioning, promoting, and controlling packages.
+- Explore open-source components, common licenses, commercial-use implications, corporate concerns, and strategies for managing open-source software.
+
+Infrastructure, Environments, and Deployment
+
+- Apply Infrastructure as Code concepts, including imperative and declarative configuration, idempotent configuration, and version-controlled infrastructure operations.
+- Create and manage Azure resources with Azure CLI, Bash automation, and Bicep templates integrated with Azure Pipelines and GitHub workflows.
+- Provision target environments, configure service connections, automate integration and functional testing, apply shift-left approaches, and use availability and load testing.
+- Create release pipelines using artifact sources, stages, build and release tasks, release jobs, database deployment tasks, and YAML pipelines.
+- Examine deployment patterns, microservices, A/B testing, progressive exposure, deployment rings, Azure Automation, and Desired State Configuration.
+
+Monitoring and Continuous Feedback
+
+- Automate health inspection through events, notifications, service hooks, release quality measures, release documentation, and release management tooling.
+- Track application usage, performance, flow, and system health with Azure Monitor, Log Analytics, Application Insights, and Azure Load Testing.
+- Use Kusto Query Language to support data analysis, metrics, queries, and continuous monitoring.
+- Apply continuous feedback and inner-loop development practices to support faster feedback cycles.
+
+Planning and Governing Agentic DevOps
+
+- Define agentic DevOps for Microsoft environments and map day-to-day DevOps activities to agentic opportunities.
+- Establish autonomy boundaries and human control points, and classify DevOps backlog work by autonomy level.
+- Integrate Azure Boards with GitHub Copilot to analyze, refine, delegate, coordinate, steer, and review work while preserving traceability.
+- Use Azure DevOps MCP Server with natural-language prompts to work with project context, work items, pull requests, pipelines, and build logs.
+- Apply governance, permissions, authentication, authorization, security practices, adoption, and continuous improvement to AI-assisted workflows.
+
+Build and Validate with Governed AI Assistance
+
+- Use GitHub Copilot across repository setup, branching, pull requests, conflict resolution, review, and merge workflows.
+- Define acceptance criteria, verification evidence, contribution controls, merge authority, bounded context, and appropriate integration identities.
+- Threat-model changes, evaluate generated tests against requirements, and preserve evidence through repository migration and recovery.
+- Build tested ZIP, package, or container candidates using Azure Pipelines, GitHub Actions, Docker, and approved dependency sources.
+- Evaluate Copilot-generated build and publication changes using scoped execution, governed workers and runtime agents, and retained evidence.
+
+AI-Assisted Deployment and Cloud Operations
+
+- Design reusable deployment components, release strategies, health gates, secretless identity, configuration, and controlled environment promotion.
+- Generate and review release pipeline proposals for Azure Pipelines and GitHub Actions, using candidate-linked security and health evidence.
+- Use GitHub Copilot plan mode for infrastructure configuration, system administration, operational automation, and cloud infrastructure changes.
+- Apply prompt engineering to infrastructure as code, generate Bicep templates, and use Copilot with Azure CLI and PowerShell.
+- Use Copilot for container infrastructure, CI/CD pipeline generation, infrastructure documentation, and log and configuration analysis.
+
+Operate and Evolve Agentic Systems
+
+- Design OpenTelemetry correlation, telemetry access, dashboards, and actionable alerts that connect delivery changes with operational behavior.
+- Verify AI-generated KQL analysis and govern agent telemetry and Azure Copilot Observability Agent findings.
+- Use evidence, knowledge, evaluation, delivery measures, and agent-effectiveness measures to improve agentic workflows.
+- Explore Site Reliability Engineering in Azure and Azure SRE Agent architecture, deployment, use cases, trust, safety, and governance.
+- Transition manual operations towards AI-assisted workflows using agent instructions, skills, prompts, and multi-agent orchestration for infrastructure tasks.
+
+### Exams and assessments
+
+- Assessment is embedded throughout the course. The source content includes module assessments, knowledge checks, and practical exercises across both foundational DevOps and agentic DevOps topics.
+- Assessments cover areas such as DevOps concepts, planning, security, source control, pipelines, infrastructure, deployment, monitoring, GitHub Copilot, Azure DevOps MCP Server, observability, and reliability. Exercises provide opportunities to apply concepts including backlog classification, AI-assisted work item management, Copilot code review, CI builds, deployment pipelines, cloud operations, observability, and Azure SRE Agent.
+- The AZ-401 exam is available separately
+
+### Hands-on learning
+
+This course includes:
+
+- Practical exercises are included throughout the course. Delegates work with Bicep templates, Azure Pipelines, GitHub workflows, service connections, functional testing, and other DevOps activities.
+- Agentic exercises include classifying work by autonomy level, managing Azure Boards with AI assistance, using Azure DevOps MCP Server, practicing GitHub Copilot code review, building CI workflows, deploying with Copilot-assisted pipelines, planning and performing cloud operations, observing applications with Copilot, using Azure SRE Agent, and transitioning infrastructure tasks to agentic workflows.
+
+## Learning outcomes
+
+By the end of this course, learners will be able to:
+
+- Apply core DevOps principles across people, processes, and products, using source control, Agile planning, secure DevOps practices, branching strategies, CI/CD pipelines, package management, and continuous feedback to support continuous value delivery.
+- Work with Azure DevOps and GitHub capabilities, including Azure Boards, GitHub Projects, Azure Repos, GitHub Actions, Azure Pipelines, Azure Artifacts, GitHub Packages, monitoring tools, and release management approaches.
+- Use infrastructure as code and automation through Azure CLI, Bicep, Azure Automation, Desired State Configuration, containers, environment provisioning, and configuration management.
+- Apply GitHub Copilot and agentic approaches to work planning, source control, code review, build validation, deployment pipelines, infrastructure tasks, system administration, operational automation, and analysis.
+- Establish governance for AI-assisted DevOps by defining autonomy boundaries, human control points, permissions, security practices, traceability, scoped identities, repository controls, verification evidence, and promotion decisions.
+- Design observability, continuous feedback, and reliability practices using Azure Monitor, Log Analytics, Application Insights, KQL, OpenTelemetry, Azure Copilot Observability Agent, and Azure SRE Agent.
+- Evolve traditional operational and DevOps activities into agentic workflows using agent instructions, skills, prompts, and multi-agent orchestration while retaining appropriate engineering oversight.
+
+## Good to know
+
+### Why choose QA
+
+- Award-winning training, top NPS scores
+- Over 500,000 learners in 2024
+- Our training experts are industry leaders
+- Read more about QA
+
+#### Get in touch for pricing, team bookings and exclusive discounts
+
+#### Ready to book? Complete the form and a member of our team will be in touch shortly to discuss your options.
+
+#### Let’s make it work for you. Speak to one of our learning experts today.
+
+Are you a new or existing customer
+New Customer Existing Customer
+
+Let us know how we can help*
+
+What market sector is your business in?*
+
+Business Email Address*
+
+First Name*
+
+Last Name*
+
+Phone*
+
+Company Name*
+
+Country*
+
+Keep me up to date with QA news, events, blogs & exclusive offers.
+
+By submitting this form, you agree to QA processing your data in accordance with our Privacy Policy and Terms & Conditions. You can unsubscribe at any time by clicking the link in our emails or contacting us directly.
+
+## What our customers are saying
+
+“The Azure training which has been provided in partnership with QA and Microsoft has played a critical role in equipping our colleagues with the technical skills required as part of our technology transformation. Their ability to switch everything virtually for us has also been really important.”
+
+Samantha Tweedale
+
+Supplier Relationship Manager, Co-op
+
+“Excellent courses with fantastic instructors and well-structured labs. I managed to upskill my Kubernetes knowledge and get more in-depth AWS knowledge, which helped me improve at my job.”
+
+Traian C
+
+QA learner
+
+“Certification Paths are precise and easy to sift through along with the hands-on labs. I have cleared Google Cloud Professional Cloud Architect and Certified Kubernetes Administrator by following the training paths.”
+
+Vinay Reddy Guda
+
+Cloud Engineer, Cognizant
+
+Portfolio Director
+
+Stuart Scott
+
+Cloud Portfolio Director - Cloud
+
+Stuart leads the strategic direction of the cloud training portfolio, empowering organisations and individuals to build practical, scalable skills across AWS and other platforms. He designs learning experiences that make cloud adoption more accessible, efficient, and aligned to real-world business goals. Visit my page
+
+Need to know
+
+## Frequently asked questions
+
+### How can I create an account on myQA.com?
+
+There are a number of ways to create an account. If you are a self-funder, simply select the ""Create account"" option on the login page.
+
+If you have been booked onto a course by your company, you will receive a confirmation email. From this email, select ""Sign into myQA"" and you will be taken to the ""Create account"" page. Complete all of the details and select ""Create account"".
+
+If you have the booking number you can also go here and select the ""I have a booking number"" option. Enter the booking reference and your surname. If the details match, you will be taken to the ""Create account"" page from where you can enter your details and confirm your account.
+
+Find more answers to frequently asked questions in our FAQs: Bookings & Cancellations page.
+
+### How do QA’s virtual classroom courses work?
+
+Our virtual classroom courses allow you to access award-winning classroom training, without leaving your home or office. Our learning professionals are specially trained on how to interact with remote attendees and our remote labs ensure all participants can take part in hands-on exercises wherever they are.
+
+We use the WebEx video conferencing platform by Cisco. Before you book, check that you meet the WebEx system requirements and run a test meeting to ensure the software is compatible with your firewall settings. If it doesn’t work, try adjusting your settings or contact your IT department about permitting the website.
+
+### How do QA’s online courses work?
+
+QA online courses, also commonly known as distance learning courses or elearning courses, take the form of interactive software designed for individual learning, but you will also have access to full support from our subject-matter experts for the duration of your course.
+
+Once you have purchased the Online course and have completed your registration, you will receive the necessary details to enable you to immediately access it through our e-learning platform and you can start to learn straight away, from any compatible device. Access to the online learning platform is valid for one year from the booking date.
+
+All courses are built around case studies and presented in an engaging format, which includes storytelling elements, video, audio and humour. Every case study is supported by sample documents and a collection of Knowledge Nuggets that provide more in-depth detail on the wider processes.
+
+### When will I receive my joining instructions?
+
+Joining instructions for QA courses are sent two weeks prior to the course start date, or immediately if the booking is confirmed within this timeframe. For course bookings made via QA but delivered by a third-party supplier, joining instructions are sent to attendees prior to the training course, but timescales vary depending on each supplier’s terms. Read more FAQs.
+
+### When will I receive my certificate?
+
+Certificates of Achievement are issued at the end the course, either as a hard copy or via email. Read more here."
+2026-12-11,2026-12-11T20:01:06+00:00,qa.com,https://www.qa.com/course-catalogue/micro/build-and-run-an-end-to-end-ai-agent-factory-with-github-copilot-qabraifgc-m/,ok,Build and Run an End-to-End AI Agent Factory with GitHub Copilot (QABRAIFGC-M),1116,"Get in touch
+
+- Home
+- Course catalogue
+- Micro
+- Build and Run an End-to-End AI Agent Factory with GitHub Copilot (QABRAIFGC-M)
+
+Share
+Email Download LinkedIn Facebook Twitter
+
+Software and DevOps Artificial Intelligence
+
+# Build and Run an End-to-End AI Agent Factory with GitHub Copilot
+
+Buying more than one? Pick a date and book
+
+£199 + VAT
+
+Details
+
+Categories:
+
+Software and DevOps Artificial Intelligence
+
+Level:
+
+Fundamentals
+
+Tier type:
+
+Micro
+
+Code:
+
+QABRAIFGC-M
+
+Exam:
+
+Not Applicable
+
+Micro: 2 Hours
+
+Overview What's included
+
+## Overview
+
+This course helps senior engineers and architects design an AI agent factory with GitHub Copilot, coordinating agent tasks for safe and error-handled execution.
+
+## Who is this course for?
+
+This course is suitable for senior software and AI engineers, consultants, and software architects who want to shift to a more orchestration-focused management of software development using agent workflows.
+
+## What will you learn on this course?
+
+During the course, you will gain an understanding of the four key pillars needed to design a well-structured agent factory; architecture, tooling, logic and deployment. You will understand how to use Ask mode in GitHub Copilot alongside Copilot Agent, Pydantic and circuit breakers to define multi-file systems with appropriate boundaries and safety.
+
+## What will you be able to do after this course?
+
+By the end of this session, you will be able to design and build a GitHub Copilot-focused AI agent factory workflow to coordinate agent interactions and task execution, and define proactive safety circuit breakers for automated interception of invalid inputs.
+
+## What's included
+
+Select your preferred way to learn:
+
+Micro Bespoke
+
+### What is QA Micro?
+
+Two-hour live courses for practical skills
+
+Expert-led learning designed to fit into busy schedules. Each session tackles a specific topic or challenge through live discussion, hands-on activities and AI-enhanced support, helping learners apply what they've learned immediately.
+
+Every course includes a QA Skills Badge to recognise newly developed capabilities.
+
+Best for: Busy professionals and teams who need focused, high-impact learning with immediate workplace relevance.
+
+### What's included?
+
+2 Hours instructor led course
+
+Exam: Not Applicable
+
+AI-enhanced by Ela
+
+### What is bespoke training?
+
+Custom instructor-led training designed by QA to fit your needs
+
+Tailored programmes built around your organisation’s goals, challenges, and skill levels. Delivered in the format that suits you to maximise relevance and impact.
+
+Best for: Organisations and teams looking to target specific business priorities and capabilities with QA subject matter expertise.
+
+Talk to us
+
+Find out more about the course:
+
+- Overview
+- What's included
+
+## Pick a date and book
+
+All course dates and times are shown in UK time (GMT)
+
+#### Get in touch for team bookings and exclusive discounts Micro
+
+### Ready to book? Complete the form and a member of our team will be in touch shortly to discuss your options Micro.
+
+#### Let’s make it work for you. Speak to one of our learning experts today.
+
+Are you a new or existing customer
+New Customer Existing Customer
+
+Let us know how we can help*
+
+What market sector is your business in?*
+
+Business Email Address*
+
+First Name*
+
+Last Name*
+
+Phone*
+
+Company Name*
+
+Country*
+
+Keep me up to date with QA news, events, blogs & exclusive offers.
+
+By submitting this form, you agree to QA processing your data in accordance with our Privacy Policy and Terms & Conditions. You can unsubscribe at any time by clicking the link in our emails or contacting us directly.
+
+Portfolio Director
+
+Andy Smith
+
+Portfolio Director – Software and DevOps
+
+Andy is an experienced people leader and software developer with 18 years in education. From training Microsoft engineers to leading colleges, he has a wealth of knowledge and experience with improving the skills of learners. Visit my page
+
+Need to know
+
+## Frequently asked questions
+
+### How can I create an account on myQA.com?
+
+There are a number of ways to create an account. If you are a self-funder, simply select the ""Create account"" option on the login page.
+
+If you have been booked onto a course by your company, you will receive a confirmation email. From this email, select ""Sign into myQA"" and you will be taken to the ""Create account"" page. Complete all of the details and select ""Create account"".
+
+If you have the booking number you can also go here and select the ""I have a booking number"" option. Enter the booking reference and your surname. If the details match, you will be taken to the ""Create account"" page from where you can enter your details and confirm your account.
+
+Find more answers to frequently asked questions in our FAQs: Bookings & Cancellations page.
+
+### How do QA’s virtual classroom courses work?
+
+Our virtual classroom courses allow you to access award-winning classroom training, without leaving your home or office. Our learning professionals are specially trained on how to interact with remote attendees and our remote labs ensure all participants can take part in hands-on exercises wherever they are.
+
+We use the WebEx video conferencing platform by Cisco. Before you book, check that you meet the WebEx system requirements and run a test meeting to ensure the software is compatible with your firewall settings. If it doesn’t work, try adjusting your settings or contact your IT department about permitting the website.
+
+### How do QA’s online courses work?
+
+QA online courses, also commonly known as distance learning courses or elearning courses, take the form of interactive software designed for individual learning, but you will also have access to full support from our subject-matter experts for the duration of your course.
+
+Once you have purchased the Online course and have completed your registration, you will receive the necessary details to enable you to immediately access it through our e-learning platform and you can start to learn straight away, from any compatible device. Access to the online learning platform is valid for one year from the booking date.
+
+All courses are built around case studies and presented in an engaging format, which includes storytelling elements, video, audio and humour. Every case study is supported by sample documents and a collection of Knowledge Nuggets that provide more in-depth detail on the wider processes.
+
+### When will I receive my joining instructions?
+
+Joining instructions for QA courses are sent two weeks prior to the course start date, or immediately if the booking is confirmed within this timeframe. For course bookings made via QA but delivered by a third-party supplier, joining instructions are sent to attendees prior to the training course, but timescales vary depending on each supplier’s terms. Read more FAQs.
+
+### When will I receive my certificate?
+
+Certificates of Achievement are issued at the end the course, either as a hard copy or via email. Read more here."
+2026-12-11,2026-12-11T20:01:08+00:00,qa.com,https://www.qa.com/course-catalogue/micro/master-daily-ai-development-workflows-with-github-copilot-qamaidwgc-m/,ok,Master Daily AI Development Workflows with GitHub Copilot (QAMAIDWGC-M),1119,"Get in touch
+
+- Home
+- Course catalogue
+- Micro
+- Master Daily AI Development Workflows with GitHub Copilot (QAMAIDWGC-M)
+
+Share
+Email Download LinkedIn Facebook Twitter
+
+Software and DevOps Artificial Intelligence
+
+# Master Daily AI Development Workflows with GitHub Copilot
+
+Buying more than one? Pick a date and book
+
+£199 + VAT
+
+Details
+
+Categories:
+
+Software and DevOps Artificial Intelligence
+
+Level:
+
+Fundamentals
+
+Tier type:
+
+Micro
+
+Code:
+
+QAMAIDWGC-M
+
+Exam:
+
+Not Applicable
+
+Micro: 2 Hours
+
+Overview What's included
+
+## Overview
+
+This course helps developers integrate GitHub Copilot into their daily development tasks for writing, testing and reviewing code.
+
+## Who is this course for?
+
+This course is suitable for software developer professionals of all levels looking to understand how to incorporate AI into their daily development, testing and code review tasks using GitHub Copilot.
+
+## What will you learn on this course?
+
+During the course, you will gain an understanding of common workflow challenges within software development and understanding how a daily AI development loop can support reducing these challenges. You will also gain an appreciation for the human interventions required within AI development workflows and how best to construct a workflow with these interventions in mind.
+
+## What will you be able to do after this course?
+
+By the end of this session, you will be able to use GitHub Copilot AI assistance across common development workflows to understand, plan, implement, test, and review a code change. You will also be able to decide when to rely on AI assistance and when manual developer intervention is required.
+
+## What's included
+
+Select your preferred way to learn:
+
+Micro Bespoke
+
+### What is QA Micro?
+
+Two-hour live courses for practical skills
+
+Expert-led learning designed to fit into busy schedules. Each session tackles a specific topic or challenge through live discussion, hands-on activities and AI-enhanced support, helping learners apply what they've learned immediately.
+
+Every course includes a QA Skills Badge to recognise newly developed capabilities.
+
+Best for: Busy professionals and teams who need focused, high-impact learning with immediate workplace relevance.
+
+### What's included?
+
+2 Hours instructor led course
+
+Exam: Not Applicable
+
+AI-enhanced by Ela
+
+### What is bespoke training?
+
+Custom instructor-led training designed by QA to fit your needs
+
+Tailored programmes built around your organisation’s goals, challenges, and skill levels. Delivered in the format that suits you to maximise relevance and impact.
+
+Best for: Organisations and teams looking to target specific business priorities and capabilities with QA subject matter expertise.
+
+Talk to us
+
+Find out more about the course:
+
+- Overview
+- What's included
+
+## Pick a date and book
+
+All course dates and times are shown in UK time (GMT)
+
+#### Get in touch for team bookings and exclusive discounts Micro
+
+### Ready to book? Complete the form and a member of our team will be in touch shortly to discuss your options Micro.
+
+#### Let’s make it work for you. Speak to one of our learning experts today.
+
+Are you a new or existing customer
+New Customer Existing Customer
+
+Let us know how we can help*
+
+What market sector is your business in?*
+
+Business Email Address*
+
+First Name*
+
+Last Name*
+
+Phone*
+
+Company Name*
+
+Country*
+
+Keep me up to date with QA news, events, blogs & exclusive offers.
+
+By submitting this form, you agree to QA processing your data in accordance with our Privacy Policy and Terms & Conditions. You can unsubscribe at any time by clicking the link in our emails or contacting us directly.
+
+Portfolio Director
+
+Andy Smith
+
+Portfolio Director – Software and DevOps
+
+Andy is an experienced people leader and software developer with 18 years in education. From training Microsoft engineers to leading colleges, he has a wealth of knowledge and experience with improving the skills of learners. Visit my page
+
+Need to know
+
+## Frequently asked questions
+
+### How can I create an account on myQA.com?
+
+There are a number of ways to create an account. If you are a self-funder, simply select the ""Create account"" option on the login page.
+
+If you have been booked onto a course by your company, you will receive a confirmation email. From this email, select ""Sign into myQA"" and you will be taken to the ""Create account"" page. Complete all of the details and select ""Create account"".
+
+If you have the booking number you can also go here and select the ""I have a booking number"" option. Enter the booking reference and your surname. If the details match, you will be taken to the ""Create account"" page from where you can enter your details and confirm your account.
+
+Find more answers to frequently asked questions in our FAQs: Bookings & Cancellations page.
+
+### How do QA’s virtual classroom courses work?
+
+Our virtual classroom courses allow you to access award-winning classroom training, without leaving your home or office. Our learning professionals are specially trained on how to interact with remote attendees and our remote labs ensure all participants can take part in hands-on exercises wherever they are.
+
+We use the WebEx video conferencing platform by Cisco. Before you book, check that you meet the WebEx system requirements and run a test meeting to ensure the software is compatible with your firewall settings. If it doesn’t work, try adjusting your settings or contact your IT department about permitting the website.
+
+### How do QA’s online courses work?
+
+QA online courses, also commonly known as distance learning courses or elearning courses, take the form of interactive software designed for individual learning, but you will also have access to full support from our subject-matter experts for the duration of your course.
+
+Once you have purchased the Online course and have completed your registration, you will receive the necessary details to enable you to immediately access it through our e-learning platform and you can start to learn straight away, from any compatible device. Access to the online learning platform is valid for one year from the booking date.
+
+All courses are built around case studies and presented in an engaging format, which includes storytelling elements, video, audio and humour. Every case study is supported by sample documents and a collection of Knowledge Nuggets that provide more in-depth detail on the wider processes.
+
+### When will I receive my joining instructions?
+
+Joining instructions for QA courses are sent two weeks prior to the course start date, or immediately if the booking is confirmed within this timeframe. For course bookings made via QA but delivered by a third-party supplier, joining instructions are sent to attendees prior to the training course, but timescales vary depending on each supplier’s terms. Read more FAQs.
+
+### When will I receive my certificate?
+
+Certificates of Achievement are issued at the end the course, either as a hard copy or via email. Read more here."
+2026-12-11,2026-12-11T20:01:09+00:00,qa.com,https://www.qa.com/course-catalogue/micro/run-ai-code-reviews-that-actually-improve-outcomes-with-github-copilot-qarariogc-m/,ok,Run AI Code Reviews That Actually Improve Outcomes with GitHub Copilot (QARARIOGC-M),1117,"Get in touch
+
+- Home
+- Course catalogue
+- Micro
+- Run AI Code Reviews That Actually Improve Outcomes with GitHub Copilot (QARARIOGC-M)
+
+Share
+Email Download LinkedIn Facebook Twitter
+
+New
+Software and DevOps
+
+# Run AI Code Reviews That Actually Improve Outcomes with GitHub Copilot
+
+Buying more than one? Pick a date and book
+
+£199 + VAT
+
+Details
+
+Categories:
+
+Software and DevOps
+
+Level:
+
+Fundamentals
+
+Tier type:
+
+Micro
+
+Code:
+
+QARARIOGC-M
+
+Exam:
+
+Not Applicable
+
+Micro: 2 Hours
+
+Overview What's included
+
+## Overview
+
+This course helps Senior Software Engineers structure GitHub Copilot specific AI code reviews within development projects for improved software quality.
+
+## Who is this course for?
+
+This course is suitable for senior software engineers, code reviewers and engineering leads looking to incorporate structured GitHub Copilot-driven code review processes within the development lifecycle.
+
+## What will you learn on this course?
+
+During the course, you will gain an understanding of what code reviews are, and what questions should be asked during a code review with accompanying evidence. You will also gain an understanding of how GitHub Copilot can drive code reviews through structured prompts and a consistent workflow, using evidence and examples to improve Copilot outputs.
+
+## What will you be able to do after this course?
+
+By the end of this session, you will be able to execute structured AI code reviews that identify meaningful quality issues with GitHub Copilot. You will also be able to apply review practices that lead to measurable improvement in code quality and development outcomes with GitHub Copilot.
+
+## What's included
+
+Select your preferred way to learn:
+
+Micro Bespoke
+
+### What is QA Micro?
+
+Two-hour live courses for practical skills
+
+Expert-led learning designed to fit into busy schedules. Each session tackles a specific topic or challenge through live discussion, hands-on activities and AI-enhanced support, helping learners apply what they've learned immediately.
+
+Every course includes a QA Skills Badge to recognise newly developed capabilities.
+
+Best for: Busy professionals and teams who need focused, high-impact learning with immediate workplace relevance.
+
+### What's included?
+
+2 Hours instructor led course
+
+Exam: Not Applicable
+
+AI-enhanced by Ela
+
+### What is bespoke training?
+
+Custom instructor-led training designed by QA to fit your needs
+
+Tailored programmes built around your organisation’s goals, challenges, and skill levels. Delivered in the format that suits you to maximise relevance and impact.
+
+Best for: Organisations and teams looking to target specific business priorities and capabilities with QA subject matter expertise.
+
+Talk to us
+
+Find out more about the course:
+
+- Overview
+- What's included
+
+## Pick a date and book
+
+All course dates and times are shown in UK time (GMT)
+
+#### Get in touch for team bookings and exclusive discounts Micro
+
+### Ready to book? Complete the form and a member of our team will be in touch shortly to discuss your options Micro.
+
+#### Let’s make it work for you. Speak to one of our learning experts today.
+
+Are you a new or existing customer
+New Customer Existing Customer
+
+Let us know how we can help*
+
+What market sector is your business in?*
+
+Business Email Address*
+
+First Name*
+
+Last Name*
+
+Phone*
+
+Company Name*
+
+Country*
+
+Keep me up to date with QA news, events, blogs & exclusive offers.
+
+By submitting this form, you agree to QA processing your data in accordance with our Privacy Policy and Terms & Conditions. You can unsubscribe at any time by clicking the link in our emails or contacting us directly.
+
+Portfolio Director
+
+Andy Smith
+
+Portfolio Director – Software and DevOps
+
+Andy is an experienced people leader and software developer with 18 years in education. From training Microsoft engineers to leading colleges, he has a wealth of knowledge and experience with improving the skills of learners. Visit my page
+
+Need to know
+
+## Frequently asked questions
+
+### How can I create an account on myQA.com?
+
+There are a number of ways to create an account. If you are a self-funder, simply select the ""Create account"" option on the login page.
+
+If you have been booked onto a course by your company, you will receive a confirmation email. From this email, select ""Sign into myQA"" and you will be taken to the ""Create account"" page. Complete all of the details and select ""Create account"".
+
+If you have the booking number you can also go here and select the ""I have a booking number"" option. Enter the booking reference and your surname. If the details match, you will be taken to the ""Create account"" page from where you can enter your details and confirm your account.
+
+Find more answers to frequently asked questions in our FAQs: Bookings & Cancellations page.
+
+### How do QA’s virtual classroom courses work?
+
+Our virtual classroom courses allow you to access award-winning classroom training, without leaving your home or office. Our learning professionals are specially trained on how to interact with remote attendees and our remote labs ensure all participants can take part in hands-on exercises wherever they are.
+
+We use the WebEx video conferencing platform by Cisco. Before you book, check that you meet the WebEx system requirements and run a test meeting to ensure the software is compatible with your firewall settings. If it doesn’t work, try adjusting your settings or contact your IT department about permitting the website.
+
+### How do QA’s online courses work?
+
+QA online courses, also commonly known as distance learning courses or elearning courses, take the form of interactive software designed for individual learning, but you will also have access to full support from our subject-matter experts for the duration of your course.
+
+Once you have purchased the Online course and have completed your registration, you will receive the necessary details to enable you to immediately access it through our e-learning platform and you can start to learn straight away, from any compatible device. Access to the online learning platform is valid for one year from the booking date.
+
+All courses are built around case studies and presented in an engaging format, which includes storytelling elements, video, audio and humour. Every case study is supported by sample documents and a collection of Knowledge Nuggets that provide more in-depth detail on the wider processes.
+
+### When will I receive my joining instructions?
+
+Joining instructions for QA courses are sent two weeks prior to the course start date, or immediately if the booking is confirmed within this timeframe. For course bookings made via QA but delivered by a third-party supplier, joining instructions are sent to attendees prior to the training course, but timescales vary depending on each supplier’s terms. Read more FAQs.
+
+### When will I receive my certificate?
+
+Certificates of Achievement are issued at the end the course, either as a hard copy or via email. Read more here."
+2026-12-11,2026-12-11T20:01:11+00:00,qa.com,https://www.qa.com/course-catalogue/micro/secure-ai-driven-development-without-slowing-down-with-github-copilot-qasadsdgc-m/,ok,Secure AI-Driven Development Without Slowing Down with GitHub Copilot (QASADSDGC-M),1099,"Get in touch
+
+- Home
+- Course catalogue
+- Micro
+- Secure AI-Driven Development Without Slowing Down with GitHub Copilot (QASADSDGC-M)
+
+Share
+Email Download LinkedIn Facebook Twitter
+
+New
+Software and DevOps
+
+# Secure AI-Driven Development Without Slowing Down with GitHub Copilot
+
+Buying more than one? Pick a date and book
+
+£199 + VAT
+
+Details
+
+Categories:
+
+Software and DevOps
+
+Level:
+
+Fundamentals
+
+Tier type:
+
+Micro
+
+Code:
+
+QASADSDGC-M
+
+Exam:
+
+Not Applicable
+
+Micro: 2 Hours
+
+Overview What's included
+
+## Overview
+
+This course helps Senior Software Professionals define security and governance controls in their GitHub Copilot workflows.
+
+## Who is this course for?
+
+This course is suitable for senior software architects, tech leads, senior software engineers and security-aware developers looking to incorporate security and governance controls into GitHub Copilot AI-driven development workflows.
+
+## What will you learn on this course?
+
+During the course, you will gain an understanding of the security risks introduced with AI-assisted development, including context poisoning, unsanitized execution and data leakages. You will also gain an appreciation of how to manage these risks, implementing guardrails and data security measures within GitHub Copilot.
+
+## What will you be able to do after this course?
+
+By the end of this session, you will be able to identify key security risks within GitHub Copilot AI-assisted development workflows. You will also be able to apply practical security controls and governance practices within GitHub Copilot that maintain both security and delivery efficiency.
+
+## What's included
+
+Select your preferred way to learn:
+
+Micro Bespoke
+
+### What is QA Micro?
+
+Two-hour live courses for practical skills
+
+Expert-led learning designed to fit into busy schedules. Each session tackles a specific topic or challenge through live discussion, hands-on activities and AI-enhanced support, helping learners apply what they've learned immediately.
+
+Every course includes a QA Skills Badge to recognise newly developed capabilities.
+
+Best for: Busy professionals and teams who need focused, high-impact learning with immediate workplace relevance.
+
+### What's included?
+
+2 Hours instructor led course
+
+Exam: Not Applicable
+
+AI-enhanced by Ela
+
+### What is bespoke training?
+
+Custom instructor-led training designed by QA to fit your needs
+
+Tailored programmes built around your organisation’s goals, challenges, and skill levels. Delivered in the format that suits you to maximise relevance and impact.
+
+Best for: Organisations and teams looking to target specific business priorities and capabilities with QA subject matter expertise.
+
+Talk to us
+
+Find out more about the course:
+
+- Overview
+- What's included
+
+## Pick a date and book
+
+All course dates and times are shown in UK time (GMT)
+
+#### Get in touch for team bookings and exclusive discounts Micro
+
+### Ready to book? Complete the form and a member of our team will be in touch shortly to discuss your options Micro.
+
+#### Let’s make it work for you. Speak to one of our learning experts today.
+
+Are you a new or existing customer
+New Customer Existing Customer
+
+Let us know how we can help*
+
+What market sector is your business in?*
+
+Business Email Address*
+
+First Name*
+
+Last Name*
+
+Phone*
+
+Company Name*
+
+Country*
+
+Keep me up to date with QA news, events, blogs & exclusive offers.
+
+By submitting this form, you agree to QA processing your data in accordance with our Privacy Policy and Terms & Conditions. You can unsubscribe at any time by clicking the link in our emails or contacting us directly.
+
+Portfolio Director
+
+Andy Smith
+
+Portfolio Director – Software and DevOps
+
+Andy is an experienced people leader and software developer with 18 years in education. From training Microsoft engineers to leading colleges, he has a wealth of knowledge and experience with improving the skills of learners. Visit my page
+
+Need to know
+
+## Frequently asked questions
+
+### How can I create an account on myQA.com?
+
+There are a number of ways to create an account. If you are a self-funder, simply select the ""Create account"" option on the login page.
+
+If you have been booked onto a course by your company, you will receive a confirmation email. From this email, select ""Sign into myQA"" and you will be taken to the ""Create account"" page. Complete all of the details and select ""Create account"".
+
+If you have the booking number you can also go here and select the ""I have a booking number"" option. Enter the booking reference and your surname. If the details match, you will be taken to the ""Create account"" page from where you can enter your details and confirm your account.
+
+Find more answers to frequently asked questions in our FAQs: Bookings & Cancellations page.
+
+### How do QA’s virtual classroom courses work?
+
+Our virtual classroom courses allow you to access award-winning classroom training, without leaving your home or office. Our learning professionals are specially trained on how to interact with remote attendees and our remote labs ensure all participants can take part in hands-on exercises wherever they are.
+
+We use the WebEx video conferencing platform by Cisco. Before you book, check that you meet the WebEx system requirements and run a test meeting to ensure the software is compatible with your firewall settings. If it doesn’t work, try adjusting your settings or contact your IT department about permitting the website.
+
+### How do QA’s online courses work?
+
+QA online courses, also commonly known as distance learning courses or elearning courses, take the form of interactive software designed for individual learning, but you will also have access to full support from our subject-matter experts for the duration of your course.
+
+Once you have purchased the Online course and have completed your registration, you will receive the necessary details to enable you to immediately access it through our e-learning platform and you can start to learn straight away, from any compatible device. Access to the online learning platform is valid for one year from the booking date.
+
+All courses are built around case studies and presented in an engaging format, which includes storytelling elements, video, audio and humour. Every case study is supported by sample documents and a collection of Knowledge Nuggets that provide more in-depth detail on the wider processes.
+
+### When will I receive my joining instructions?
+
+Joining instructions for QA courses are sent two weeks prior to the course start date, or immediately if the booking is confirmed within this timeframe. For course bookings made via QA but delivered by a third-party supplier, joining instructions are sent to attendees prior to the training course, but timescales vary depending on each supplier’s terms. Read more FAQs.
+
+### When will I receive my certificate?
+
+Certificates of Achievement are issued at the end the course, either as a hard copy or via email. Read more here."
+2026-12-11,2026-12-11T20:01:13+00:00,qa.com,https://www.qa.com/course-catalogue/micro/turn-business-problems-into-ai-ready-specs-with-github-copilot-qatbpasgc-m/,ok,Turn Business Problems into AI-Ready Specs with GitHub Copilot (QATBPASGC-M),1107,"Get in touch
+
+- Home
+- Course catalogue
+- Micro
+- Turn Business Problems into AI-Ready Specs with GitHub Copilot (QATBPASGC-M)
+
+Share
+Email Download LinkedIn Facebook Twitter
+
+New
+Software and DevOps
+
+# Turn Business Problems into AI-Ready Specs with GitHub Copilot
+
+Buying more than one? Pick a date and book
+
+£199 + VAT
+
+Details
+
+Categories:
+
+Software and DevOps
+
+Level:
+
+Fundamentals
+
+Tier type:
+
+Micro
+
+Code:
+
+QATBPASGC-M
+
+Exam:
+
+Not Applicable
+
+Micro: 2 Hours
+
+Overview What's included
+
+## Overview
+
+This course helps Business Analysts, Product Managers or other AI-using professionals utilise GitHub Copilot for product spec definition.
+
+## Who is this course for?
+
+This course is suitable for Business Analysts, Product Managers, tech leads and AI engineers with access to GitHub Copilot AI and need to produce specs for a project.
+
+## What will you learn on this course?
+
+During the course, you will gain an understanding of how to decompose a workflow based on tasks, results and recipients before analysing how best to implement AI assistance into a workflow. You will also understand how to define an actionable specification with inputs, outputs, conditions and cases that GitHub Copilot can use to support a workflow.
+
+## What will you be able to do after this course?
+
+By the end of this session, you will be able to decompose business problems into structured tasks suitable for GitHub Copilot AI implementation. You will also create clear, actionable, GitHub Copilot AI-ready specifications with defined inputs, outputs, and success criteria.
+
+## What's included
+
+Select your preferred way to learn:
+
+Micro Bespoke
+
+### What is QA Micro?
+
+Two-hour live courses for practical skills
+
+Expert-led learning designed to fit into busy schedules. Each session tackles a specific topic or challenge through live discussion, hands-on activities and AI-enhanced support, helping learners apply what they've learned immediately.
+
+Every course includes a QA Skills Badge to recognise newly developed capabilities.
+
+Best for: Busy professionals and teams who need focused, high-impact learning with immediate workplace relevance.
+
+### What's included?
+
+2 Hours instructor led course
+
+Exam: Not Applicable
+
+AI-enhanced by Ela
+
+### What is bespoke training?
+
+Custom instructor-led training designed by QA to fit your needs
+
+Tailored programmes built around your organisation’s goals, challenges, and skill levels. Delivered in the format that suits you to maximise relevance and impact.
+
+Best for: Organisations and teams looking to target specific business priorities and capabilities with QA subject matter expertise.
+
+Talk to us
+
+Find out more about the course:
+
+- Overview
+- What's included
+
+## Pick a date and book
+
+All course dates and times are shown in UK time (GMT)
+
+#### Get in touch for team bookings and exclusive discounts Micro
+
+### Ready to book? Complete the form and a member of our team will be in touch shortly to discuss your options Micro.
+
+#### Let’s make it work for you. Speak to one of our learning experts today.
+
+Are you a new or existing customer
+New Customer Existing Customer
+
+Let us know how we can help*
+
+What market sector is your business in?*
+
+Business Email Address*
+
+First Name*
+
+Last Name*
+
+Phone*
+
+Company Name*
+
+Country*
+
+Keep me up to date with QA news, events, blogs & exclusive offers.
+
+By submitting this form, you agree to QA processing your data in accordance with our Privacy Policy and Terms & Conditions. You can unsubscribe at any time by clicking the link in our emails or contacting us directly.
+
+Portfolio Director
+
+Andy Smith
+
+Portfolio Director – Software and DevOps
+
+Andy is an experienced people leader and software developer with 18 years in education. From training Microsoft engineers to leading colleges, he has a wealth of knowledge and experience with improving the skills of learners. Visit my page
+
+Need to know
+
+## Frequently asked questions
+
+### How can I create an account on myQA.com?
+
+There are a number of ways to create an account. If you are a self-funder, simply select the ""Create account"" option on the login page.
+
+If you have been booked onto a course by your company, you will receive a confirmation email. From this email, select ""Sign into myQA"" and you will be taken to the ""Create account"" page. Complete all of the details and select ""Create account"".
+
+If you have the booking number you can also go here and select the ""I have a booking number"" option. Enter the booking reference and your surname. If the details match, you will be taken to the ""Create account"" page from where you can enter your details and confirm your account.
+
+Find more answers to frequently asked questions in our FAQs: Bookings & Cancellations page.
+
+### How do QA’s virtual classroom courses work?
+
+Our virtual classroom courses allow you to access award-winning classroom training, without leaving your home or office. Our learning professionals are specially trained on how to interact with remote attendees and our remote labs ensure all participants can take part in hands-on exercises wherever they are.
+
+We use the WebEx video conferencing platform by Cisco. Before you book, check that you meet the WebEx system requirements and run a test meeting to ensure the software is compatible with your firewall settings. If it doesn’t work, try adjusting your settings or contact your IT department about permitting the website.
+
+### How do QA’s online courses work?
+
+QA online courses, also commonly known as distance learning courses or elearning courses, take the form of interactive software designed for individual learning, but you will also have access to full support from our subject-matter experts for the duration of your course.
+
+Once you have purchased the Online course and have completed your registration, you will receive the necessary details to enable you to immediately access it through our e-learning platform and you can start to learn straight away, from any compatible device. Access to the online learning platform is valid for one year from the booking date.
+
+All courses are built around case studies and presented in an engaging format, which includes storytelling elements, video, audio and humour. Every case study is supported by sample documents and a collection of Knowledge Nuggets that provide more in-depth detail on the wider processes.
+
+### When will I receive my joining instructions?
+
+Joining instructions for QA courses are sent two weeks prior to the course start date, or immediately if the booking is confirmed within this timeframe. For course bookings made via QA but delivered by a third-party supplier, joining instructions are sent to attendees prior to the training course, but timescales vary depending on each supplier’s terms. Read more FAQs.
+
+### When will I receive my certificate?
+
+Certificates of Achievement are issued at the end the course, either as a hard copy or via email. Read more here."
+2026-12-11,2026-12-11T20:01:16+00:00,collegalpractice.com,https://www.collegalpractice.com/events/2027/01/21/discover-the-llm-in-legal-practice,ok,More Than SQE Preparation: Discover the LLM in Legal Practice,290,"We use necessary cookies to make our site work. We would also like to set certain functional and advertising cookies to help us improve our site. We won't set optional cookies unless you enable them. Using this tool will set a cookie on your device to remember your preferences.
+
+You can click ""Accept all cookies"" below to accept use of all cookies on this website, or select ""Manage cookies preferences"" to choose which cookies we can use. For more information about the cookies we use, see our Cookie Notice
+
+- Home
+- Events
+- Discover the LLM in Legal Practice
+
+12 December 2026
+
+# More Than SQE Preparation: Discover the LLM in Legal Practice
+
+Published on 12 December 2026
+
+Share This
+
+- Facebook
+- Twitter
+- LinkedIn
+- Email
+
+More Than SQE Preparation: Discover the LLM in Legal Practice
+
+Date: 21 January 2027, 6pm
+
+Considering your next step towards qualifying as a solicitor? Join The College of Legal Practice's Student Recruitment Team for an informative webinar exploring the LLM in Legal Practice and how it combines postgraduate study with preparation for the Solicitors Qualifying Examination (SQE).
+
+We'll be joined by Sara Ismail, LLM Module Leader, who will talk through the programme, including its content, structure and online delivery.
+
+You'll discover what makes the LLM different from standalone SQE preparation, the benefits of gaining a Master's qualification alongside your SQE studies, and how the programme can support your journey towards becoming a solicitor.
+
+There will also be an opportunity to ask questions and find out more about our upcoming February and March start dates.
+
+Whether you're actively considering the LLM or simply exploring your options, this session will help you decide whether it's the right next step for you.
+
+Register now"
+2026-12-11,2026-12-11T20:01:17+00:00,law.ac.uk,https://www.law.ac.uk/resources/blog/meet-our-trailblazers-carolina-quintero-paulsen/,ok,Meet our Trailblazers - Carolina Quintero-Paulsen | The University of Law,1806,"5 mins read
+
+Meet Carolina Quintero-Paulsen, a PGDL student at our London Moorgate campus. Read on to learn more about how she overcame health battles to pursue her ambitions, her work with the Students' Union across pro bono opportunities and her dreams for her future career.
+
+By Abbie Wilson. Published 11 December 2026.
+
+## What inspired you to study a postgraduate law degree?
+
+I come from a family of employment lawyers in Colombia and, rather rebelliously, decided not to follow that path. Instead, I studied something completely different: Comparative Religions. Over time, however, I realised that law was the field where I could most effectively do what I had always been passionate about: advocating for people who had experienced discrimination because of their disabilities, as I had in the past.
+
+## How have your ambitions changed since you started University?
+
+When I first started the law conversion course, I was determined not to specialise in Employment law, the rebellious part of me again, but I knew I wanted to become a barrister. During the time away from my studies, I volunteered for organisations that mostly focused on employment law. To my Dad's delight, that confirmed that employment law was exactly where I belonged, but it also made me realise that there were experiences and skills I still needed to develop if I wanted to pursue a career at the Bar.
+
+Since returning to University, that ambition has only grown stronger. My focus has been not just on qualifying, but on making the most of every opportunity to prepare myself for practice, whether through competitions, advocacy or supporting other students.
+
+I've also realised that success isn't defined by the big milestones alone. It's built through the small decisions you make every day and the consistency to keep moving forward, even when the journey isn't straightforward.
+
+## Why study at The University of Law?
+
+I chose ULaw because my friends completed the conversion course and spoke so highly of it, particularly its practical approach and its reputation for helping students build successful legal careers.
+
+Even though I wasn’t able to complete my studies, I continued working in the legal sector and advocating for disabled employees. I also stayed connected to The University of Law by supporting the Moorgate campus with competitions. When I eventually decided to return to my studies, there was never any doubt that I wanted to come back here. I knew the university would support me in taking that step, and I haven't regretted that decision for a moment.
+
+## What are some of your recent accomplishments and what do they mean to you?
+
+Earlier this year my mental health started to decline. I found out I had to move out of the home I'd lived in for 17 years, alongside dealing with health and personal challenges, while trying to balance work, university and volunteering. Years ago, that would have meant stepping away from everything.
+
+Instead, I relied on the support system I had spent years building.
+
+Looking back, that's one of my greatest accomplishments. It proved to me that success isn't something that simply happens; it's something you prepare for. C.S. Lewis wrote that we ""fail forwards towards success"", and that idea has stayed with me.
+
+Receiving the Significant Achievement Award at The University of Law Students' Union (SU) awards has also meant a great deal to me. This award recognises academic or external achievements whilst overcoming personal difficulties beyond a student's control, and to know that people thought my journey was worthy of nomination was incredibly humbling.
+
+Receiving the President's Award was a complete surprise. For a number of years, I've had the privilege of supporting the Moorgate campus with client interviewing, mooting and negotiation competitions, and, more recently, the Students' Union with the Inter-Campus Mooting Competition.
+
+Outside of work and university, I enjoy giving back to my community. Over the years I've volunteered during the Colombian elections in the UK, helping members of the Colombian community exercise their right to vote. It's something I've always been proud to be part of.
+
+## What motivates you to work with the SU and volunteer to support other students in finding pro bono opportunities?
+
+Like I mentioned, I was already helping to organise competitions at the Moorgate campus, but I always felt there was a gap. Students didn't have the opportunity to take part in a university-wide mooting competition, and I also felt there was room for more initiatives that were led by students, for students.
+
+My work also influenced the way I approached volunteering. I recruit and supervise volunteers as part of my role, so I have seen how valuable meaningful volunteering can be. At the same time, I knew many law students struggled to access pro bono opportunities because they often require fixed weekly commitments, which isn't always possible for students balancing work, family or other responsibilities.
+
+## How has The University of Law supported you?
+
+There are also two services I'd like to highlight. The first is the Students' Union. Compared to when I first studied at The University of Law, it has become much more visible and offers so many opportunities for students to develop both personally and professionally. Being involved in the Inter-Campus Mooting Competition reinforced my belief that I am on the right path, and helping students develop their legal skills has been one of the most rewarding parts of my university experience.
+
+The second is the Disability and Inclusion Service. The first time I studied the PGDL, I didn't know this support existed or that I could ask for help. When I returned, I was introduced to the service and supported with my DSA application and reasonable adjustments. Having those adjustments in place has made an enormous difference and has enabled me to achieve my academic goals while protecting my health.
+
+## Who has had the biggest impact on your time at The University of Law?
+
+Without question, Aruna Verma has had the biggest impact on my experience at the University, alongside Peter Goodchild and the PSL team. They supported me through some very difficult periods, both when I first started the conversion course and, perhaps even more importantly, during the years I was away from my studies. Since returning Aruna has continued to support me in this journey.
+
+Aruna gave an inspiring TED Talk and several messages resonated with me. The one that has stayed with me the most is: ""no one climbs alone."" That really struck a chord with me because, looking back, I don't think I would be where I am today without the people who encouraged me, challenged me, opened doors for me and believed in me when I struggled to believe in myself.
+
+It also made me reflect on the way we think about success. We often celebrate individual achievements, but behind every success there are people who have supported us along the way. I also really liked Aruna's message that we shouldn't just wait for opportunities to come our way; we should create them, not only for ourselves but for other people as well. To me, those two ideas go hand in hand.
+
+My fellow students have also been a constant source of inspiration and friendship, and returning to University has reminded me how much we can learn from one another.
+
+Finally, the pastoral support I have received has been exceptional. The Disability and Inclusion team, together with the PSL team, have gone above and beyond to ensure I had the support I needed to succeed. I also need to give a big thanks to all my lecturers but in particular my land law lecturer, Lisa Chivers. Last time I found the module incredibly difficult but this time, because of her enthusiasm and patience, I really enjoyed it.
+
+## How do you maintain work/life balance as a student and prioritise your health?
+
+I must be honest, it isn't easy, especially because unexpected things always happen. What made the biggest difference was preparing before I even started the course.
+
+I knew it was going to be an intense year, so I spoke to my employer to make sure I could prioritise my studies, particularly around assessments. Setting boundaries was essential. I also identified the busiest periods in advance, planned as much as I could, and built buffers into my days because life rarely goes exactly to plan.
+
+I also had to accept that I wouldn't always be productive or focused. Instead of feeling guilty, I learned to recognise when I needed to stop, take a break and recharge.
+
+I also ringfenced the weekends I spend with my stepson. Those are family days: no studying, no work and no side quests. Having that protected time has been incredibly important.
+
+Finally, I haven't done this alone. My study skills tutor, mental health mentor, coach, colleagues, family and friends have all played an important part in helping me reach this point.
+
+## What one piece of advice would you want someone reading your story to take away?
+
+Put yourself first. It's the only way you'll be able to be there for others. Celebrate every success, especially the small ones, because they are the ones that keep you moving forward.
+
+Be consistent, but don't confuse consistency with perfection. There will be days when you can't give 100%, and that's okay. Success comes from continuing to show up, adapting when you need to, and trusting that the small steps you take every day will eventually become something much bigger.
+
+Don't be afraid or ashamed to ask for help and take the time to build relationships with your classmates. They won't just be your classmates for a year. They'll become your future colleagues, and friends.
+
+## When you picture your future, what do you see?
+
+I will be taking a year out before starting the Bar Practice Course. This has been an incredibly busy year, and I want to focus on my professional development while continuing to look after my mental and physical health. I also want to prepare for the Bar in the same way I prepared for the PGDL: by giving myself the best possible chance of success.
+
+That means strengthening my CV for scholarship applications, filling any gaps in my experience and knowledge, and taking the time to do it properly. I also want to spend time with my family in Colombia.
+
+Ultimately, I hope to practise at the Bar, specialising in employment law. If that path takes longer than expected, I will continue doing what I already love: representing employees and advocating for disabled workers.
+
+Consider yourself a trailblazer? Explore our range of postgraduate law degrees today.
+
+blog University Life
+
+### Academically Speaking with Nigel Booth
+
+7 December 2026
+
+blog University Life
+
+### Meet our Trailblazers - Everton Sutherland-Adebiyi
+
+25 November 2026
+
+blog University Life
+
+### Meet our Trailblazers - Abdullahi Yussuf
+
+9 November 2026"
+2026-12-11,2026-12-11T20:01:21+00:00,mmu.ac.uk,https://mmu.ac.uk/digitalportfolio/ba-acting,ok,BA (Hons) Acting | Digital Portfolio | Manchester Metropolitan University Manchester Metropolitan University Facebook X YouTube LinkedIn Instagram TikTok Threads,698,"# BA (Hons) Acting
+
+Digital portfolio requirements for applicants
+
+## Audition information
+
+Applicants should apply through UCAS.
+
+Manchester Metropolitan University does not charge an audition fee for the BA (Hons) Acting programme.
+
+If you meet our minimum entry requirements, you will be asked to provide an audition video.
+
+You may then be invited to a second round recall audition in Manchester.
+
+You will be notified on the outcome of your audition through UCAS Track.
+
+### Audition information
+
+We aim to audition everyone that applies. Our audition process is composed of two rounds:
+
+- First Round
+
+All applicants will be invited to submit a first round audition. This will be by submitting a video recording as a web link (e.g. YouTube or Vimeo). Current applicants should submit their video by Friday 30 January 2026.
+
+- Final Round and Interview
+
+Applicants who meet our minimum entry requirements and are successful at the first-round audition stage will be invited to a recall audition on campus. Recall auditions will be held between the 26 November 2025 and the 4 March 2026. The final round audition for students who are overseas will be held online on the 13 February 2026.
+
+There are no audition fees for 2026 entry applications.
+
+#### First Round Audition
+
+Record your audition and upload the video to an online hosting platform, such as YouTube or Vimeo, which we can access through a web link. The video must not be longer than 10 minutes. In this video you should:
+
+- Briefly introduce yourself (no more than 2 minutes)
+- Perform two contrasting monologues, OR a monologue and a song, which you have rehearsed and memorised, each no longer than two minutes in duration.
+- Before each monologue, tell us the character, play or source and author, where appropriate.
+- The song must be from a Musical Theatre play.
+
+##### Video recording advice
+
+- Ensure the background you’re working with is as neutral as possible.
+- Make sure that you address the camera lens directly at some points of your delivery.
+- Try to avoid busy patterns or large logos on your clothing. Do some checks with the camera to see what works.
+- Don’t forget the light source in the room, don’t sit in front of a window; you will be a silhouette.
+- Remember to check the sound quality before you send it.
+- Please try not to edit the material. You may record the pieces separately and edit them together, but we would encourage you not to edit the individual pieces.
+
+NOTE: The online video should not be password protected, but you do not need to make it public (i.e. you can upload it to YouTube ‘unlisted’).
+
+##### What are we looking for at an audition?
+
+We seek creative and committed individuals who are versatile and enthusiastic. We are interested in how you approach learning opportunities to further expand your acting craft. During the audition process, we are looking for authenticity. Show us your unique interpretation of the material because we value originality and depth.
+
+Let your personality shine through in your performance!
+
+##### Useful tips
+
+- Choose materials that inspire and excite you.
+- Select characters you can relate to in some way, regardless of how different they may seem.
+- Familiarise yourself thoroughly with the play or song. If you are selecting a monologue from a larger play, read the entire play, not just the monologue. This will give you a broader understanding of the context surrounding your chosen moment.
+- Rehearse your monologues before your audition so that you feel confident and comfortable presenting them.
+
+##### How to submit your audition video
+
+Once you have uploaded your audition video to an online hosting platform, please provide us with the web link where we can view it using our Digital Portfolio submission site.
+
+- Submit your video link
+
+##### Students with disabilities
+
+Manchester Metropolitan University is committed to the promotion of equal opportunities in all aspects of employment and training. Manchester School of Theatre welcomes applications from candidates with disabilities.
+
+##### Getting your results
+
+You will be notified of the outcome of your audition including whether you need to attend a further audition through UCAS Track."
+2026-12-11,2026-12-11T20:01:22+00:00,mmu.ac.uk,https://mmu.ac.uk/individual-profile/ramial-aqeel,ok,Ramial Aqeel | Manchester Metropolitan University Manchester Metropolitan University Facebook X YouTube LinkedIn Instagram TikTok Threads,481,"# Ramial Aqeel
+
+BSc (Hons) Web Development, 2018
+
+## Ramial Aqeel content
+
+### About me
+
+- Founder of Rank Media Ltd
+- Studied: BSc (Hons) Web Development, 2018
+- Contact me on LinkedIn
+
+### About my career
+
+Manchester is home and staying in a city I knew made sense. Manchester Met stood out because the Web Development course was practical. I wanted to build real things, not just study the theory, and the course was set up for exactly that.
+
+My first job after graduating was as a PPC Executive at a digital marketing agency in 2018. I got into it almost by accident. I wanted a role with more strategy than pure development, so I applied and found that paid search mixed data, technical thinking and commercial sense. I haven’t looked back since.
+
+I’m the founder of Rank Media, a Manchester-based Google Ads agency I established in 2021 and run independently. I manage Google Ads for businesses across the UK, from private clinics to ecommerce brands, as well as local SEO and landing pages. That means strategy, campaign builds, tracking, reporting and client relationships. I’ve built my own AI systems so one person can do the work of a small team. I also speak at industry conferences and moderate The PPC Hub community. I was named one of the Top 100 Most Influential PPC Experts in 2026.
+
+Manchester Met gave me the technical foundation. Web Development taught me how websites really work: the code, the structure and how data moves. Most marketers don’t have that, and it has been my edge. I use it every day for conversion tracking, landing pages, scripts and, more recently, building my own AI tools to run the agency.
+
+The course also taught me to break a big problem into smaller ones and teach myself whatever I didn’t know yet. That habit matters more than any single language, because most of the tools I use now didn’t exist when I graduated.
+
+Since graduating, I have developed mostly through community, not classrooms. In my first year running Rank Media, I thought I knew it all and stopped learning. Joining The PPC Hub, a community of PPC specialists, fixed that. Speaking at four international conferences in 2026 has kept me sharp too.
+
+### My top tip for students
+
+Don’t wait for the perfect role. I took a PPC job by accident, and it became my career. Get good at one thing and keep learning after you think you’ve cracked it. Then share what you learn publicly. Most of my work comes from referrals and LinkedIn.
+
+### I’m inspired by
+
+People who back themselves when it would be easier not to.
+
+### Why I love Manchester Met
+
+I loved that the course was hands-on from the start, in my home city, which was fast becoming a hub for digital businesses.
+
+### Tell your story
+
+- Share your details"
+2026-12-11,2026-12-11T20:01:23+00:00,mmu.ac.uk,https://mmu.ac.uk/individual-profile/stephanie-ranson,ok,Stephanie Ranson | Manchester Metropolitan University Manchester Metropolitan University Facebook X YouTube LinkedIn Instagram TikTok Threads,342,"# Stephanie Ranson
+
+BA (Hons) Primary Education, 2016
+
+## Stephanie Ranson content
+
+### About me
+
+- Reading & Libraries Project Lead at People Plus
+- Studied: BA (Hons) Primary Education, 2016
+- Contact me on LinkedIn
+
+### About my career
+
+I knew Manchester Met was the best university for the course I wanted to complete, but I also had a family to consider. Although I was only 21 years old, I had a child, and being close to family was important.
+
+My first job after graduating was as a primary school teacher in Oldham. My degree was in Primary Education with QTS, so my motivation was to complete my NQT year and begin my teaching journey.
+
+I am now a Reading & Libraries Project Lead. I provide strategic leadership for reading development across prison education, ensuring high-quality, accessible reading opportunities are available to learners at all levels. I oversee the implementation of reading assessments, interventions, quality assurance processes and library services to support rehabilitation and educational achievement. I also lead the delivery and development of Second Chapter, a literacy intervention for emerging readers and writers in custody.
+
+My whole course has helped me get where I am today. The expert tuition I received at Manchester Met gave me a massive advantage over other graduates and an excellent starting point when I began my first teaching job.
+
+Since graduating, I have completed my National Award in Special Educational Needs Coordination and am currently undertaking an apprenticeship in project management.
+
+### My top tip for students
+
+Be open to opportunities. When I graduated, I thought I would teach for a few years, become a deputy head and then a headteacher. However, my education at Manchester Met has given me an array of career opportunities.
+
+### I’m inspired by
+
+The underdogs. I was told I would never go to university, and I proved people wrong. I now work with the most vulnerable underdogs, those in custody.
+
+### Why I love Manchester Met
+
+The support of my tutors.
+
+### Tell your story
+
+- Share your details"
+2026-12-11,2026-12-11T20:01:24+00:00,leepgroup.com,https://leepgroup.com/blog/leep-acquires-harriet-ellis-training-solutions,ok,Leep expands into Healthcare with acquisition of Harriet Ellis | News | Leep,709,"# Leep expands into Healthcare with acquisition of Harriet Ellis
+
+Dec 11, 2026 Leep Group 3 Minute Read
+
+# Expansion into Healthcare: Acquisition of leading Dental Apprenticeships Provider announced
+
+We're delighted to announce that we've expanded into the healthcare sector with the strategic acquisition of Harriet Ellis Training Solutions Ltd, a leading specialist provider of dental nursing training and apprenticeships.
+
+The acquisition represents a significant milestone in our continued growth and diversification strategy, establishing a platform for further expansion into the healthcare sector, where significant workforce and skills shortages continue to drive demand for specialist training.
+
+Established 20 years ago, Harriet Ellis supports more than 1,000 learners and employs 53 staff delivering specialist recruitment and training solutions to employers and individuals nationwide across the dental and wider healthcare sectors.
+
+Headquartered in Romford, Essex, the company works with dental practices and private hospitals across the UK. Its training programmes include dental nursing apprenticeships, the National Examination Board for Dental Nurses (NEBDN) Level 3 Diploma in Dental Nursing, and specialist post-qualification courses in Dental Radiography and Oral Health Education.
+
+The acquisition will take annual revenues at Stockport-headquartered Leep Group to more than £40 million, with over 500 employees collectively supporting more than 20,000 learners each year.
+
+Leep, formerly known as The B2W Group, has been backed by Palatine’s Impact Fund since October 2020. The acquisition of Harriet Ellis represents the Group’s fifth strategic acquisition since the investment.
+
+Hadley Silver, Founder and Chairman of Harriet Ellis Training Solutions, said:
+
+“Having founded Harriet Ellis over 20 years ago, it has been an incredibly rewarding journey, and I'm immensely proud of what we've built. Throughout that journey, I have had the privilege of working alongside colleagues whose commitment, dedication and passion have been instrumental in shaping the business and achieving its success.
+
+“When making the decision to sell Harriet Ellis, it was important to find a partner that shared the same vision, ethos and core values that have underpinned the company from the outset. I'm confident that Leep Group provides exactly that, and I'm delighted to see the business and its talented team move into such exciting hands.
+
+“I'm incredibly grateful to everyone who has contributed to Harriet Ellis's journey and excited about what lies ahead. With the additional support, expertise and opportunities that being part of Leep Group will bring, I look forward to seeing Harriet Ellis continue its excellent work, accelerate its growth and support even more students, apprentices and employers in the years to come.”
+
+James Guglia, Strategy & M&A Director at Entrepreneurs Hub Limited, commented:
+
+“At a time when apprenticeships are increasingly recognised as being central to addressing the UK's skills shortages and providing meaningful alternatives to traditional academic pathways, Harriet Ellis is a great example of what a high-quality specialist training provider can achieve.
+
+“Hadley and his team have built an exceptional business over the past 20 years, creating career opportunities for thousands of individuals. Leep represents an excellent strategic fit, providing a platform to build on that success, and we're delighted to have supported Hadley and his family in achieving this important milestone.”
+
+Luke Muscat, Co-Founder and CEO of Leep Group, said:
+
+“This acquisition represents an important milestone in the continued evolution of Leep Group and is very much aligned with our strategy of acquiring high-quality, sector-specialist training providers operating in markets with significant long-term skills needs.
+
+“Harriet Ellis has established an excellent reputation within the dental sector over the past 20 years, and we see significant opportunities to build on the strength of the business, supporting its continued growth and expanding our presence across the wider healthcare sector.""
+
+James Gregson, Impact Fund Partner at Palatine, added:
+
+“As a business dedicated to addressing critical skills gaps across the UK economy, expansion into the healthcare sector represents a natural next step for Leep Group.
+
+“We are delighted to support this latest strategic acquisition as Leep continues to grow, diversify its offering and increase its positive social impact by creating meaningful career opportunities for individuals and helping employers access the skilled workforce they need.”
+
+Harriet Ellis Training Solutions Ltd was advised by Entrepreneurs Hub on the sale to Leep Group.
+
+If you have any questions regarding this acquisition or are interested in hearing more, please reach out to us here."
+2026-12-11,2026-12-11T20:01:28+00:00,balticapprenticeships.com,https://www.balticapprenticeships.com/vacancy/j-014916/,ok,IT Apprenticeship - Baltic Apprenticeships,847,"Home / IT Apprenticeship
+
+# IT Apprenticeship
+
+Are you passionate about technology, enjoy problem-solving and looking to kick-start your career in IT? Liverpool Hope University has an exciting opportunity for an enthusiastic and motivated individual to join its team as an IT Support Apprentice. Liverpool Hope University is a well-established higher education institution with a rich history and a strong commitment to […]
+
+Apply Now
+
+- How can we help you?*
+
+- Full Name*
+
+- Job Title*
+
+- Work Email*
+
+- Mobile/Telephone*
+
+- Company Name*
+
+- What is the size of your company?*
+
+- Do you pay into the Apprenticeship Levy?*
+
+- Your company’s postcode*
+
+- How did you find us?*
+
+- Message
+
+Are you passionate about technology, enjoy problem-solving and looking to kick-start your career in IT? Liverpool Hope University has an exciting opportunity for an enthusiastic and motivated individual to join its team as an IT Support Apprentice.
+
+Liverpool Hope University is a well-established higher education institution with a rich history and a strong commitment to academic excellence, innovation and creating a supportive and inclusive environment for its students and staff.
+
+As an IT Support Apprentice, you will have the opportunity to gain valuable hands-on experience within a busy and varied IT environment, developing your technical knowledge and practical skills whilst supporting the university's technology infrastructure. You will work alongside experienced IT professionals, assisting with technical queries, troubleshooting hardware and software issues and providing high-quality IT support to staff and students.
+
+This is a fantastic opportunity for someone with a genuine interest in technology, a willingness to learn and a desire to build a successful career within the IT industry, all whilst working towards a recognised apprenticeship qualification.
+
+A Typical Day in the Job:
+
+- Provide first-line technical support via phone, email, or in-person, resolving user issues swiftly to agreed service levels.
+- Log, prioritise, and escalate support tickets in line with ITIL-aligned procedures.
+- Collaborate with IT teams and external vendors to deliver effective solutions.
+- Manage daily tasks including system updates, user resets, and equipment setups.
+- Analyse support trends and escalate systemic issues to aid long-term service improvement.
+- Educate users on software best practices and compile self-help content for knowledgebases.
+- Maintain support documentation and contribute to quality audits.
+
+Full training and support will be provided by your workplace mentor and from the Baltic team.
+
+Salary, Hours & Benefits:
+
+- £23,000 – £24,000 per annum
+- Monday – Friday (8am to 4pm or 9am to 5pm)
+- Competitive rates of pay defined using the HERA job evaluation scheme
+- Pension schemes with generous employer contributions
+- Staff development opportunities
+- Hope Park Sports fitness suite and classes with discounted membership
+- A range of food outlets with healthy eating options
+- Staff counselling service
+- Staff cycle scheme
+- Support with lifestyle changes
+- A range of social activities and groups
+- On-site chapel, multi-faith prayer room and Chaplaincy
+- Eye testing scheme
+- We also provide a variety of staff discounts ranging from reduced price Theatre tickets to discounts on beauty treatments.
+
+Desired Qualities, Skills and Knowledge:
+
+- Grade 4/C in GCSE Maths and 5/C in English
+- Excellent interpersonal, communication, and multitasking skills.
+- Strong documentation and self-learning orientation.
+- Strong interest in pursuing a career within IT.
+
+Your Training with Baltic:
+
+This apprenticeship provides the skills, qualification and experience you need to immerse yourself within an exciting, fast-moving industry and become an effective IT Technician.
+
+Next Steps:
+
+If this sounds like the role for you, send us an application! Once we receive your CV, one of our team will be in touch to help you with the next stage. The application process includes an informal chat with our recruitment team, followed by a more formal employer interview if shortlisted.
+
+Eligibility Criteria:
+
+You must have the right to work in the UK, and valid residency status to apply for this apprenticeship.
+
+INDIT
+
+### Vacancy Information
+
+Location
+
+Liverpool
+
+Postcode
+
+L16 9JD
+
+Programme
+
+ICT Support Technician - Level 3
+
+Salary
+
+£23,000 - £24,000
+
+Reference
+
+J-014916
+
+Apply Now
+
+## Similar Vacancies
+
+View All Vacancies
+
+#### IT Apprenticeship
+
+Location Bristol
+
+Salary £22,000 - £22,000
+
+Postcode BS16 7FL
+
+View this vacancy
+
+#### IT Apprenticeship
+
+Location Guildford
+
+Salary £16,158
+
+Postcode GU1 1JY
+
+View this vacancy
+
+#### IT Apprenticeship
+
+Location Reading
+
+Salary £18,000 - £20,000
+
+Postcode RG2 0TD
+
+View this vacancy
+
+#### IT Apprenticeship
+
+Location Telford
+
+Salary £15,600
+
+Postcode TF6 6RA
+
+View this vacancy
+
+#### IT Apprenticeship
+
+Location Milton Keynes
+
+Salary £15,969
+
+Postcode MK44 1JL
+
+View this vacancy
+
+#### IT Apprenticeship
+
+Location Rotherham
+
+Salary £15,392
+
+Postcode S65 1EG
+
+View this vacancy
+
+#### IT Apprenticeship
+
+Location Darlington
+
+Salary £20,000
+
+Postcode DL1 4WD
+
+View this vacancy
+
+#### IT Apprenticeship
+
+Location Peterborough
+
+Salary £15,600
+
+Postcode PE1 2TP
+
+View this vacancy
+
+#### IT Apprenticeship
+
+Location Lichfield
+
+Salary £15,600
+
+Postcode WS13 6HL
+
+View this vacancy
+
+#### IT Apprenticeship
+
+Location Brighton
+
+Salary £14,796 - £23,793
+
+Postcode BN1 3AT
+
+View this vacancy
+
+#### IT Apprenticeship
+
+Location Maidstone
+
+Salary £18,000
+
+Postcode ME17 3ND
+
+View this vacancy
+
+#### IT Apprenticeship
+
+Location Swindon
+
+Salary £22,500 - £26,500
+
+Postcode SN3 4ND
+
+View this vacancy
+
+View all vacancies"
+2026-12-11,2026-12-11T20:01:30+00:00,bpp.com,https://www.bpp.com/accountancy-and-tax/cima/finance-leadership-programme,ok,CIMA Finance Leadership Programme (FLP) - BPP,1041,"# CIMA Finance Leadership Programme (FLP)
+
+Achieve the CIMA Professional Qualification through the CIMA Finance Leadership Programme (FLP), a flexible online route to becoming a CGMA-qualified finance professional that fits around your work and life. Study at your own pace from anywhere, with dedicated support and guidance throughout your learning journey.
+
+Buy today
+
+Enquire now
+
+## A different way to get CIMA qualified
+
+The CIMA Finance Leadership Programme (FLP) is a self-paced, digital-first route to the CIMA Professional Qualification and Chartered Global Management Accountant (CGMA) status. Instead of sitting objective test exams throughout each level, you'll progress through online competency assessments within the FLP platform before completing the same case study exams taken by learners on the traditional route.
+
+Designed for busy professionals, FLP offers greater flexibility, allowing you to study when and where it suits you while working towards a globally-recognised qualification.
+
+### Start strong with special launch pricing
+
+Unlock 12 months of access for just £2,500+VAT* and maximise value from day one.
+
+The FLP route is ideal if you're a finance professional studying for a CIMA qualification alongside work or other commitments, an existing BPP CIMA learner or looking to return to study via a flexible qualification pathway.
+
+Price
+
+Online Live from £3,000.00
+Price includes VAT
+
+## Buy CIMA Finance Leadership Programme (FLP)
+
+#### Operational Level - FLP
+
+Provides a flexible online route to the CIMA Professional Qualification and CGMA status, designed to fit around work and life. Study at your own pace from anywhere, with dedicated support and guidance throughout.
+
+Mar 2027 to Mar 2027View timetables
+
+Integrated
+
+from £3,000.00
+
+Select & Buy
+
+Learning materials to help you complete the courses
+
+Integrated
+
+- No extra learning materials
+
+Start dates
+
+March and November 2027
+
+Duration
+
+12-month subscription
+
+Annual fee
+
+Launch offer: £2,500 + VAT
+
+*Prices exclude VAT and CIMA case study exam fees. Case study exam fees are paid directly to CIMA. Launch offer valid until 31 August 2027. Fees from 1 September 2027: £2,800.
+
+## Flexible learning. Structured support.
+
+The FLP platform provides the learning content. BPP provides the guidance, accountability and preparation that help you stay on track and succeed. Through a structured cohort experience, you'll be supported by expert tutors and a community of like-minded learners every step of the way, helping you progress towards your qualification with confidence.
+
+CIMA FLP platform access12 months' access to the CIMA FLP platform and learning resources, so you can study flexibly around work and life.
+
+Live induction and Course CompanionGet started with a live online induction and follow a structured learning roadmap to keep your studies on track.
+
+Collaborative learner communityConnect with fellow learners through a dedicated online community, with regular updates, discussion and support.
+
+Technical drop-insJoin live monthly sessions covering key technical skills, recorded and uploaded online so you can access them any time.
+
+Coaching and progress check-insGet 1 to 1 support with scheduled coaching conversations that help you maintain momentum and stay focused on your goals.
+
+Complete case study preparationAccess BPP's full case study course, marked mocks, learning resources and physical case study materials to prepare with confidence.
+
+## How it works
+
+Step 1
+
+### Join your cohort
+
+Attend your live induction and gain access to your learning resources.
+
+Step 2
+
+### Progress through FLP
+
+Work through competencies on the FLP platform while following the Course Companion and attending support sessions.
+
+Step 3
+
+### Receive ongoing support
+
+Access coaching, tutor guidance, technical drop-ins and community discussions.
+
+Step 4
+
+### Prepare for your case study
+
+Join a dedicated kick-off session and access BPP's case study preparation course.
+
+Step 5
+
+### Sit your case study exam
+
+Complete the same CIMA case study exam as learners on the traditional route.
+
+### FLP vs traditional CIMA route
+
+FLP route Traditional route
+
+Digital-first learning
+
+Structured course-based learning
+
+Continuous competency assessments
+
+Objective test exams at each level
+
+Self-paced progression
+
+Fixed exam progression
+
+Same CIMA case study exams
+
+## Available at every stage of your CIMA journey
+
+Because your subscription runs for 12 months, you may be able to progress through more than one level during your subscription period, depending on your pace of study.
+
+### CIMA Operational Level
+
+Gain the fundamental knowledge and skills needed for entry-level finance roles.
+
+### CIMA Management Level
+
+Equip yourself with the knowledge and skills to excel in mid-level and senior management accounting roles.
+
+### CIMA Strategic Level
+
+Enhance your professional recognition and career prospects with the final level of the CIMA CGMA qualification.
+
+## FAQs
+
+If you can't find the answer to a question, our helpful advisers will be happy to help.
+
+Yes. FLP leads to the same CIMA Professional Qualification and includes the same case study exams at each level.
+
+## Related articles
+
+### CIMA exam dates for 2027
+
+This guide sets out the full list of CIMA exam dates for 2027, alongside a breakdown of the CIMA exam structure. Whether you're just starting out or preparing for a case study, we've got everything you need to stay on track.
+Read more
+
+### CIMA exam fees (updated 2026)
+
+If you're planning to take the CIMA qualification, it's important to understand the fees involved. From registration to exam entries, the costs can add up, so having a clear picture early on helps with budgeting and planning. In this guide, we break down the main CIMA exam fees, including what to expect at each stage and tips for keeping costs manageable.
+Read more
+
+### CIMA careers
+
+If you’re ready to take control of your future and turn ambition into action, a CIMA qualification could be your next move. CIMA careers offer more than just financial stability – they open doors to influential roles, global opportunities and the kind of job satisfaction that comes from doing work that matters. Whether you’re planning your first career step or switching lanes, the CIMA career path is your launchpad to something bigger. Let’s explore what you can do with a CIMA CGMA qualification and the CIMA career opportunities waiting for you.
+Read more
+
+## Related courses
+
+Explore other CIMA CGMA qualification levels with BPP, the leading provider of accountancy and tax qualifications.
+
+Available courses
+
+PQ (Qualifications and Certifications)
+
+### CIMA Operational Level
+
+PQ (Qualifications and Certifications)
+
+### CIMA Management Level
+
+PQ (Qualifications and Certifications)
+
+### CIMA Strategic Level
+
+## Enquire about CMA FLP"

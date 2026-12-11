@@ -1,10 +1,12 @@
 {
-  "last_checked": "2026-12-10",
-  "last_checked_at": "2026-12-10T20:01+00:00",
-  "errors": [],
+  "last_checked": "2026-12-11",
+  "last_checked_at": "2026-12-11T20:00+00:00",
+  "errors": [
+    "https://paragonskills.co.uk/sitemap.xml: could not download https://paragonskills.co.uk/sitemap.xml (HTTP Error 415: Unsupported Media Type)"
+  ],
   "notices": [],
-  "pending": 34,
-  "pages_visited_last_run": 34,
+  "pending": 89,
+  "pages_visited_last_run": 14,
   "text_files": [
     "2026-11.csv",
     "2026-12.csv"
