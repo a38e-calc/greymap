@@ -5513,6 +5513,7 @@ https://www.barbri.com/legal
 https://www.barbri.com/mpre-prep
 https://www.barbri.com/mpre-prep/contact
 https://www.barbri.com/personal-study-plan
+https://www.barbri.com/preparing-law-firms-to-win-the-future
 https://www.barbri.com/privacy-policy
 https://www.barbri.com/professional-development
 https://www.barbri.com/professional-development/advisory-board
@@ -6532,6 +6533,7 @@ https://www.barbri.com/resources/reimagining-legal-training-in-the-middle-east-a
 https://www.barbri.com/resources/reinforce-your-readings-with-case-brief-videos
 https://www.barbri.com/resources/research-paper-vs-personal-statement-whats-the-difference
 https://www.barbri.com/resources/retaking-the-bar-exam-what-to-do-differently
+https://www.barbri.com/resources/retaking-the-bar-transition-to-nextgen
 https://www.barbri.com/resources/retaking-the-lsat-what-to-do-differently-to-raise-your-score
 https://www.barbri.com/resources/retaking-the-lsat-when-youve-seen-all-of-the-practice-questions
 https://www.barbri.com/resources/rethinking-how-lawyers-learn-from-one-size-fits-all-to-fit-for-purpose

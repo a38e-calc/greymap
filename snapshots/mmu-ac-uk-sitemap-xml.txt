@@ -761,6 +761,7 @@ https://mmu.ac.uk/business-services/innovation
 https://mmu.ac.uk/business-services/innovation/advanced-materials-and-manufacturing-innovation-centre
 https://mmu.ac.uk/business-services/innovation/advanced-materials-and-manufacturing-innovation-centre/interest
 https://mmu.ac.uk/business-services/innovation/challenge-ai-accelerator/interest
+https://mmu.ac.uk/business-services/innovation/innovation-and-commercialisation-academic-network
 https://mmu.ac.uk/business-services/innovation/innovation-research-development
 https://mmu.ac.uk/business-services/innovation/knowledge-transfer-partnerships
 https://mmu.ac.uk/business-services/jd-group
@@ -1081,6 +1082,7 @@ https://mmu.ac.uk/data-protection/privacy-notices/itt-bursary
 https://mmu.ac.uk/data-protection/privacy-notices/jobs4students
 https://mmu.ac.uk/data-protection/privacy-notices/library-service
 https://mmu.ac.uk/data-protection/privacy-notices/manchester-movement-unit
+https://mmu.ac.uk/data-protection/privacy-notices/mapping-educational-pathways-health-outcomes-children-social-emotional-mental-health-needs
 https://mmu.ac.uk/data-protection/privacy-notices/mentoring-scheme
 https://mmu.ac.uk/data-protection/privacy-notices/mmu_sport
 https://mmu.ac.uk/data-protection/privacy-notices/msa

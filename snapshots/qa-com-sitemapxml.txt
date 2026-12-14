@@ -1015,6 +1015,7 @@ https://www.qa.com/course-catalogue/courses/certified-ai-security-engineer-qasca
 https://www.qa.com/course-catalogue/courses/certified-ai-security-professional-qacaisp/
 https://www.qa.com/course-catalogue/courses/certified-c-and-web-application-security-qascanwa/
 https://www.qa.com/course-catalogue/courses/certified-cybersecurity-operations-analyst-ccoa-qaccoa/
+https://www.qa.com/course-catalogue/courses/certified-data-centre-audit-professional-cdcap-tpcdcap-f/
 https://www.qa.com/course-catalogue/courses/certified-data-centre-design-professional-cdcdp-tpcdcdp-f/
 https://www.qa.com/course-catalogue/courses/certified-data-centre-energy-professional-cdcep-tpcdcep-f/
 https://www.qa.com/course-catalogue/courses/certified-data-centre-management-professional-cdcmp-tpcdcmp-f/
@@ -1519,10 +1520,10 @@ https://www.qa.com/course-catalogue/courses/isoiec-20000-12018-internal-auditor-
 https://www.qa.com/course-catalogue/courses/isoiec-20000-12018-requirements-training-course-tpits01001enuk/
 https://www.qa.com/course-catalogue/courses/isqi-certified-selenium-webdriver-foundation-tester-tpsii/
 https://www.qa.com/course-catalogue/courses/istqb-advanced-technical-test-analyst-tptt/
+https://www.qa.com/course-catalogue/courses/istqb-certified-tester-advanced-level-agile-tester-ctal-at/
 https://www.qa.com/course-catalogue/courses/istqb-certified-tester-advanced-level-test-analyst-ctal-ta/
 https://www.qa.com/course-catalogue/courses/istqb-certified-tester-advanced-level-test-automation-engineer-ctal-tae/
 https://www.qa.com/course-catalogue/courses/istqb-certified-tester-advanced-level-test-management-ctal-tm/
-https://www.qa.com/course-catalogue/courses/istqb-certified-tester-foundation-level-agile-tester-qaatf/
 https://www.qa.com/course-catalogue/courses/istqb-certified-tester-foundation-level-v40-ctfl-4/
 https://www.qa.com/course-catalogue/courses/istqb-certified-tester-mobile-application-testing-tpct/
 https://www.qa.com/course-catalogue/courses/istqb-certified-tester-security-tester-course-tpts/
@@ -2703,9 +2704,11 @@ https://www.qa.com/resources/events/tech-paths-guiding-your-childs-digital-futur
 https://www.qa.com/resources/events/tech4futures-digital-marketing-workshop/
 https://www.qa.com/resources/events/tech4futures-introduction-to-data-analytics/
 https://www.qa.com/resources/events/tech4futures-software-development-workshop/
+https://www.qa.com/resources/events/the-art-of-data-storytelling-influencing-decisions-with-evidence/
 https://www.qa.com/resources/events/the-countdown-to-change-navigating-level-7-apprenticeship-funding-reform/
 https://www.qa.com/resources/events/the-data-engineers-blueprint/
 https://www.qa.com/resources/events/the-economics-of-ai-understanding-cost-value-and-roi/
+https://www.qa.com/resources/events/the-future-of-early-careers/
 https://www.qa.com/resources/events/the-future-skills-of-project-managers-meetup/
 https://www.qa.com/resources/events/the-product-manager-and-the-three-bears-session/
 https://www.qa.com/resources/events/thinking-critically-with-ai/
@@ -2825,4 +2828,5 @@ https://www.qa.com/solutions/public-sector/nhs-training-and-apprenticeships/
 https://www.qa.com/solutions/public-sector/public-sector-frameworks/
 https://www.qa.com/solutions/public-sector/public-sector-scotland/
 https://www.qa.com/solutions/public-sector/transforming-education-through-data-and-ai/
+https://www.qa.com/solutions/technology-integration-partners/
 https://www.qa.com/talent-solutions-for-rest-of-world/

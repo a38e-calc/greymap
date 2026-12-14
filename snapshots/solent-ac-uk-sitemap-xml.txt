@@ -563,7 +563,6 @@ https://www.solent.ac.uk/courses/postgraduate/software-engineering-msc
 https://www.solent.ac.uk/courses/postgraduate/sport-management-ma
 https://www.solent.ac.uk/courses/postgraduate/sports-broadcast-journalism-ma
 https://www.solent.ac.uk/courses/postgraduate/strength-and-conditioning-msc
-https://www.solent.ac.uk/courses/postgraduate/sustainable-building-design-msc
 https://www.solent.ac.uk/courses/postgraduate/sustainable-marine-craft-and-superyacht-design-msc
 https://www.solent.ac.uk/courses/postgraduate/user-experience-ux-design-msc
 https://www.solent.ac.uk/courses/postgraduate/virtual-production-ma
@@ -2040,6 +2039,7 @@ https://www.solent.ac.uk/media-hub/news/british-academy-fellowship-success-for-s
 https://www.solent.ac.uk/media-hub/news/broadcast-restrictions-at-world-cup-qatar-2022
 https://www.solent.ac.uk/media-hub/news/broadcaster-and-teentech-ceo-awarded-honorary-degree
 https://www.solent.ac.uk/media-hub/news/building-the-confidence-for-a-career-in-criminal-justice-and-rehabilitation
+https://www.solent.ac.uk/media-hub/news/business-law-and-technology-experts-join-universitys-impact-board
 https://www.solent.ac.uk/media-hub/news/business-lecturers-go-the-extra-mile-for-students-during-pandemic
 https://www.solent.ac.uk/media-hub/news/business-pitch-competition-final-announced
 https://www.solent.ac.uk/media-hub/news/business-school-secures-prestigious-accreditation
@@ -2060,6 +2060,7 @@ https://www.solent.ac.uk/media-hub/news/cgi-and-vfx-students-ready-for-the-futur
 https://www.solent.ac.uk/media-hub/news/championing-mental-health-support-for-young-people-in-ghana
 https://www.solent.ac.uk/media-hub/news/change-agents-students-informing-policing-practices
 https://www.solent.ac.uk/media-hub/news/charity-activist-awarded-honorary-degree
+https://www.solent.ac.uk/media-hub/news/childhood-dream-of-working-in-football-becomes-a-full-time-reality-for-graduate-at-cambridge-united
 https://www.solent.ac.uk/media-hub/news/chris-chibnall-on-pitching-producing-and-the-next-generation-of-storyteller
 https://www.solent.ac.uk/media-hub/news/church-leader-recognised-with-honorary-fellowship
 https://www.solent.ac.uk/media-hub/news/city-music-scene-gets-boost-from-solent-students-past-and-present
