@@ -725,7 +725,6 @@ https://www.law.ac.uk/resources/blog/competition-law/
 https://www.law.ac.uk/resources/blog/computer-science-is-changing-the-world/
 https://www.law.ac.uk/resources/blog/computer-science-paul-sant-interview/
 https://www.law.ac.uk/resources/blog/copyright-and-social-media/
-https://www.law.ac.uk/resources/blog/corporate-law/
 https://www.law.ac.uk/resources/blog/criminal-law/
 https://www.law.ac.uk/resources/blog/criminology-jess-ward/
 https://www.law.ac.uk/resources/blog/criminology-vs-criminal-justice/
@@ -740,6 +739,7 @@ https://www.law.ac.uk/resources/blog/dean-of-moorgate-caroline-carter/
 https://www.law.ac.uk/resources/blog/diana-wilson/
 https://www.law.ac.uk/resources/blog/difference-between-leadership-and-management/
 https://www.law.ac.uk/resources/blog/different-types-of-city-law-firms/
+https://www.law.ac.uk/resources/blog/digital-footprints-in-criminal-investigation/
 https://www.law.ac.uk/resources/blog/digital-hr-how-tech-is-helping-hr-departments/
 https://www.law.ac.uk/resources/blog/disability-advocate-jonathan-andrews/
 https://www.law.ac.uk/resources/blog/disability-pride-month/

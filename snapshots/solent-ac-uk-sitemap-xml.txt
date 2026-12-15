@@ -406,12 +406,6 @@ https://www.solent.ac.uk/about/our-policies-and-legal-information/public-informa
 https://www.solent.ac.uk/about/our-policies-and-legal-information/public-information/publication-scheme
 https://www.solent.ac.uk/about/our-policies-and-legal-information/public-information/wider-information-set
 https://www.solent.ac.uk/about/our-policies-and-legal-information/terms-conditions-undergraduate-and-postgraduate-courses
-https://www.solent.ac.uk/about/our-policies-and-legal-information/terms-conditions-undergraduate-and-postgraduate-courses/terms-conditions-ug-pg-taught-courses-2018-19
-https://www.solent.ac.uk/about/our-policies-and-legal-information/terms-conditions-undergraduate-and-postgraduate-courses/terms-conditions-ug-pg-taught-courses-2019-20
-https://www.solent.ac.uk/about/our-policies-and-legal-information/terms-conditions-undergraduate-and-postgraduate-courses/terms-conditions-ug-pg-taught-courses-2020-21
-https://www.solent.ac.uk/about/our-policies-and-legal-information/terms-conditions-undergraduate-and-postgraduate-courses/terms-conditions-ug-pg-taught-courses-2021-22
-https://www.solent.ac.uk/about/our-policies-and-legal-information/terms-conditions-undergraduate-and-postgraduate-courses/terms-conditions-ug-pg-taught-courses-2022-23
-https://www.solent.ac.uk/about/our-policies-and-legal-information/terms-conditions-undergraduate-and-postgraduate-courses/terms-conditions-ug-pg-taught-courses-2023-24
 https://www.solent.ac.uk/about/term-dates
 https://www.solent.ac.uk/about/working-at-solent
 https://www.solent.ac.uk/academic-departments-and-schools
@@ -2248,6 +2242,7 @@ https://www.solent.ac.uk/media-hub/news/lee-introduces-sea-ranger
 https://www.solent.ac.uk/media-hub/news/leonardo-da-vincis-helicopter-15th-century-flight-of-fancy-led-to-modern-aeronautics
 https://www.solent.ac.uk/media-hub/news/like-and-subscribe-how-videogame-streaming-has-turned-entertainment-on-its-head
 https://www.solent.ac.uk/media-hub/news/lithium-is-finite-but-clean-technology-relies-on-such-non-renewable-sources
+https://www.solent.ac.uk/media-hub/news/live-design-brief-brings-industry-experience-with-leading-london-studio
 https://www.solent.ac.uk/media-hub/news/local-partners-empower-students-at-solent-to-take-control-of-their-finances
 https://www.solent.ac.uk/media-hub/news/local-universities-collaborate-to-enrich-hampshires-film-industry
 https://www.solent.ac.uk/media-hub/news/londons-latin-community-given-a-place-to-call-home-in-final-major-project

@@ -494,7 +494,6 @@ https://www.qa.com/browse/certifications/bcs-certifications/bcs-business-analysi
 https://www.qa.com/browse/certifications/bcs-certifications/bcs-certificate-in-software-testing/
 https://www.qa.com/browse/certifications/bcs-certifications/bcs-certificates-in-enterprise-and-solutions-architecture/
 https://www.qa.com/browse/certifications/bcs-certifications/bcs-international-diploma-in-solutions-development/
-https://www.qa.com/browse/certifications/business-analysis-certifications/
 https://www.qa.com/browse/certifications/cisco-certifications/
 https://www.qa.com/browse/certifications/cisco-certifications/cisco-ccna/
 https://www.qa.com/browse/certifications/cisco-certifications/cisco-ccnp-collaboration/
@@ -1014,6 +1013,7 @@ https://www.qa.com/course-catalogue/courses/certified-ai-programme-manager-caipm
 https://www.qa.com/course-catalogue/courses/certified-ai-security-engineer-qascaaisec/
 https://www.qa.com/course-catalogue/courses/certified-ai-security-professional-qacaisp/
 https://www.qa.com/course-catalogue/courses/certified-c-and-web-application-security-qascanwa/
+https://www.qa.com/course-catalogue/courses/certified-cyber-threat-analyst-ccta-qaccta/
 https://www.qa.com/course-catalogue/courses/certified-cybersecurity-operations-analyst-ccoa-qaccoa/
 https://www.qa.com/course-catalogue/courses/certified-data-centre-audit-professional-cdcap-tpcdcap-f/
 https://www.qa.com/course-catalogue/courses/certified-data-centre-design-professional-cdcdp-tpcdcdp-f/
@@ -1033,6 +1033,7 @@ https://www.qa.com/course-catalogue/courses/certified-ethical-hacker-v13-ecceh13
 https://www.qa.com/course-catalogue/courses/certified-in-hacking-and-defending-the-cloud-qacloudha/
 https://www.qa.com/course-catalogue/courses/certified-in-risk-and-information-systems-control-crisc-qacrisc/
 https://www.qa.com/course-catalogue/courses/certified-in-the-governance-of-enterprise-it-cgeit-qacgeit/
+https://www.qa.com/course-catalogue/courses/certified-incident-responder-cir-qacybcir/
 https://www.qa.com/course-catalogue/courses/certified-information-privacy-manager-qacipm/
 https://www.qa.com/course-catalogue/courses/certified-information-privacy-professional-qacipp/
 https://www.qa.com/course-catalogue/courses/certified-information-privacy-technologist-qacipt/
@@ -1805,7 +1806,6 @@ https://www.qa.com/course-catalogue/courses/preparing-for-the-capm-certification
 https://www.qa.com/course-catalogue/courses/preparing-for-the-professional-cloud-architect-examination-gcpppcae/
 https://www.qa.com/course-catalogue/courses/preparing-for-the-professional-data-engineer-examination-gcppdee/
 https://www.qa.com/course-catalogue/courses/present-with-impact-mpdpwi/
-https://www.qa.com/course-catalogue/courses/prince2-7-foundation-and-practitioner-accelerated-qap27fpa/
 https://www.qa.com/course-catalogue/courses/prince2-7-foundation-and-practitioner-qap27fp/
 https://www.qa.com/course-catalogue/courses/prince2-7-foundation-qap27f/
 https://www.qa.com/course-catalogue/courses/prince2-7-practitioner-qap27p/
@@ -2058,7 +2058,7 @@ https://www.qa.com/course-catalogue/courses/vmware-vsphere-operate-scale-and-sec
 https://www.qa.com/course-catalogue/courses/vmware-vsphere-troubleshooting-v8-vmwarev8ts/
 https://www.qa.com/course-catalogue/courses/vmware-vsphere-whats-new-v8-vmwarewn8/
 https://www.qa.com/course-catalogue/courses/vmware-vsphere-with-tanzu-deploy-and-manage-v80-vmwvstdm8/
-https://www.qa.com/course-catalogue/courses/vsphere-kubernetes-service-design-deploy-and-operate-v90-vmwksddo9/
+https://www.qa.com/course-catalogue/courses/vsphere-kubernetes-service-design-deploy-and-operate-v91-vmwksddo91/
 https://www.qa.com/course-catalogue/courses/wcna-certification-for-wireshark-tpwcna/
 https://www.qa.com/course-catalogue/courses/web-development-fundamentals-html-and-css-qahtmlcss/
 https://www.qa.com/course-catalogue/courses/web-development-fundamentals-javascript-qajsfund/

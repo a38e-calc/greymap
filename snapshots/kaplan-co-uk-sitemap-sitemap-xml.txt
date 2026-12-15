@@ -310,6 +310,7 @@ https://kaplan.co.uk/blog/digital-skills/how-ai-can-help-you-learn
 https://kaplan.co.uk/blog/digital-skills/how-ai-champions-improve-ai-confidence-adoption-productivity
 https://kaplan.co.uk/blog/digital-skills/how-ai-enabled-data-engineers-improve-ai-readiness-and-roi
 https://kaplan.co.uk/blog/digital-skills/how-power-bi-can-transform-your-teams-efficiency
+https://kaplan.co.uk/blog/digital-skills/how-to-become-a-data-analyst
 https://kaplan.co.uk/blog/digital-skills/how-to-build-an-ai-champions-network
 https://kaplan.co.uk/blog/digital-skills/how-to-build-an-upskilling-strategy
 https://kaplan.co.uk/blog/digital-skills/how-to-choose-an-ai-training-provider
@@ -320,6 +321,7 @@ https://kaplan.co.uk/blog/digital-skills/introducing-analytics-in-power-bi-icaew
 https://kaplan.co.uk/blog/digital-skills/introducing-our-acca-finance-analyst-apprenticeship
 https://kaplan.co.uk/blog/digital-skills/is-microsoft-excel-still-relevant
 https://kaplan.co.uk/blog/digital-skills/kaplan-offers-data-and-tech-training
+https://kaplan.co.uk/blog/digital-skills/kaplan-power-bi-course-guide
 https://kaplan.co.uk/blog/digital-skills/manage-ai-risks-in-the-workplace
 https://kaplan.co.uk/blog/digital-skills/mastering-business-analyst-skills-ai-cant-replace
 https://kaplan.co.uk/blog/digital-skills/predictions-and-trends-for-2024
