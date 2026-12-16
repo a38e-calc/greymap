@@ -10,7 +10,6 @@ https://www.qa.com/about/careers/qas-military-family/
 https://www.qa.com/about/careers/return-to-work/
 https://www.qa.com/about/contact/
 https://www.qa.com/about/diversity-and-inclusion/
-https://www.qa.com/about/gender-pay-gap-report/
 https://www.qa.com/about/investor-relations/
 https://www.qa.com/about/news/
 https://www.qa.com/about/news/access-group-invests-levy-funding-to-boost-ai-skills/
@@ -1644,6 +1643,7 @@ https://www.qa.com/course-catalogue/courses/mastering-your-strategic-thinking-sk
 https://www.qa.com/course-catalogue/courses/mathematics-for-data-science-qamfds/
 https://www.qa.com/course-catalogue/courses/microsoft-365-administrator-ms102/
 https://www.qa.com/course-catalogue/courses/microsoft-365-copilot-and-excel-data-analysis-qa365copexd/
+https://www.qa.com/course-catalogue/courses/microsoft-365-copilot-champions-teach-back-qacopchtb/
 https://www.qa.com/course-catalogue/courses/microsoft-365-copilot-chat-reducing-digital-debt-webinars-qacopcddweb/
 https://www.qa.com/course-catalogue/courses/microsoft-365-copilot-early-adopter-workshop-qacopeaws/
 https://www.qa.com/course-catalogue/courses/microsoft-365-copilot-for-sales-and-marketing-qadmcpsma/
@@ -2262,8 +2262,6 @@ https://www.qa.com/legal-privacy/
 https://www.qa.com/legal-privacy/accessibility-statement/
 https://www.qa.com/legal-privacy/apm-self-paced-learning/
 https://www.qa.com/legal-privacy/apprenticeships-complaints-policy/
-https://www.qa.com/legal-privacy/apprenticeships-terms-and-conditions-scotland/
-https://www.qa.com/legal-privacy/apprenticeships-terms-and-conditions/
 https://www.qa.com/legal-privacy/candidate-privacy-notice/
 https://www.qa.com/legal-privacy/complaints-and-appeals-policy/
 https://www.qa.com/legal-privacy/cookie-notice/

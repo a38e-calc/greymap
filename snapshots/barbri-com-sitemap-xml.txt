@@ -698,7 +698,7 @@ https://www.barbri.com/course/professional-development/cle/allocating-patent-inf
 https://www.barbri.com/course/professional-development/cle/allocating-patent-ownership-in-joint-development-agreements_2022-07-28
 https://www.barbri.com/course/professional-development/cle/allocating-risk-in-real-estate-and-infrastructure-transactio_2024-10-24
 https://www.barbri.com/course/professional-development/cle/allocating-risk-in-real-estate-leases-contractual-indemnitie_2025-12-04
-https://www.barbri.com/course/professional-development/cle/allocating-risk-through-remedies-clauses-special-indirect-co_2025-03-04
+https://www.barbri.com/course/professional-development/cle/allocating-risk-through-remedies-clauses-special-indirect-an_2027-01-26
 https://www.barbri.com/course/professional-development/cle/allocation-of-liability-and-exhaustion-of-policy-limits-poli_2023-02-07
 https://www.barbri.com/course/professional-development/cle/allocation-of-liability-and-exhaustion-of-policy-limits-poli_2026-02-10
 https://www.barbri.com/course/professional-development/cle/alternative-assets-in-erisa-defined-contribution-plans-recen_2026-08-27
@@ -1099,9 +1099,11 @@ https://www.barbri.com/course/professional-development/cle/cms-interoperability-
 https://www.barbri.com/course/professional-development/cle/cms-longterm-care-surveyor-guidance-impact-of-key-changes-on_2026-09-17
 https://www.barbri.com/course/professional-development/cle/cms-nationwide-moratoria-on-new-hospice-and-home-health-medi_2026-07-08
 https://www.barbri.com/course/professional-development/cle/cms-new-final-rule-on-minimum-staffing-for-skilled-nursing-f_2024-07-10
+https://www.barbri.com/course/professional-development/cle/cms-proposed-rule-implementing-caa-medicare-provisions-new-o_2027-01-20
 https://www.barbri.com/course/professional-development/cle/cms-proposes-farreaching-changes-to-medicare-provider-enroll_2026-09-30
 https://www.barbri.com/course/professional-development/cle/cobranding-partnerships-and-joint-ventures-when-it-works-and_2024-05-30
 https://www.barbri.com/course/professional-development/cle/collaborative-construction-contracts-for-complex-and-interna_2023-03-07
+https://www.barbri.com/course/professional-development/cle/collaborative-family-law-case-fit-ground-rules-and-team-proc_2027-02-08
 https://www.barbri.com/course/professional-development/cle/collaborative-land-use-easements-resolving-conflicts-between_2022-11-17
 https://www.barbri.com/course/professional-development/cle/collateral-accounts-in-nav-and-subscription-facilities-contr_2024-04-18
 https://www.barbri.com/course/professional-development/cle/collateralizing-and-financing-fine-art-trends-loan-provision_2026-04-15
@@ -2432,6 +2434,7 @@ https://www.barbri.com/course/professional-development/cle/incorporation-by-refe
 https://www.barbri.com/course/professional-development/cle/incorporation-by-reference-of-terms-and-conditions-notice-ob_2025-07-08
 https://www.barbri.com/course/professional-development/cle/incourt-liability-management-transactions-the-serta-effect-i_2026-09-16
 https://www.barbri.com/course/professional-development/cle/increased-greenwashing-litigation-and-esg-claims-backlash-re_2023-11-07
+https://www.barbri.com/course/professional-development/cle/increased-state-scrutiny-of-pharmacy-benefit-managers-legisl_2027-01-07
 https://www.barbri.com/course/professional-development/cle/incremental-financing-and-syndicated-facilities-borrower-and_2025-04-03
 https://www.barbri.com/course/professional-development/cle/indemnification-recoveries-in-ma-drafting-tax-benefit-offset_2021-09-01
 https://www.barbri.com/course/professional-development/cle/independent-contractor-classification-navigating-the-new-dol_2024-03-20
@@ -3949,6 +3952,7 @@ https://www.barbri.com/course/professional-development/cle/schedule-iii-classifi
 https://www.barbri.com/course/professional-development/cle/scotus-on-arbitration-developments-and-trends-forcing-litiga_2023-10-24
 https://www.barbri.com/course/professional-development/cle/scotus-ruling-in-loper-bright-v-raimondo-impact-on-erisa-emp_2024-09-17
 https://www.barbri.com/course/professional-development/cle/scotus-west-virginia-v-epa-ruling-impact-on-renewable-energy_2022-09-22
+https://www.barbri.com/course/professional-development/cle/sec-2026-proposal-round-up-and-public-company-impacts-semian_2027-01-28
 https://www.barbri.com/course/professional-development/cle/sec-cybersecurity-enforcement-authority-after-solarwinds-rul_2024-10-09
 https://www.barbri.com/course/professional-development/cle/sec-enforcement-actions-after-jarkesy-restrictions-on-secs-p_2024-09-17
 https://www.barbri.com/course/professional-development/cle/sec-enforcement-priorities-for-2021-spacs-esg-disclosures-cy_2021-07-20
