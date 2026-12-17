@@ -1063,6 +1063,7 @@ https://www.qa.com/course-catalogue/courses/certified-network-cable-installer-fi
 https://www.qa.com/course-catalogue/courses/certified-network-infrastructure-technician-cnit-tpcnit-f/
 https://www.qa.com/course-catalogue/courses/certified-nis-2-directive-lead-implementer-qanisdli/
 https://www.qa.com/course-catalogue/courses/certified-nist-cybersecurity-lead-implementer-qanistcp/
+https://www.qa.com/course-catalogue/courses/certified-offensive-ai-security-professional-eccoasp/
 https://www.qa.com/course-catalogue/courses/certified-owasp-security-fundamentals-qaowaspf/
 https://www.qa.com/course-catalogue/courses/certified-responsible-ai-governance-ethics-professional-ecccrage/
 https://www.qa.com/course-catalogue/courses/certified-security-risk-manager-qacsrm/
@@ -1111,6 +1112,7 @@ https://www.qa.com/course-catalogue/courses/communicating-for-impact-mpdce/
 https://www.qa.com/course-catalogue/courses/comptia-ai-agent-essentials-comaiae/
 https://www.qa.com/course-catalogue/courses/comptia-aplus-core-1-comae25/
 https://www.qa.com/course-catalogue/courses/comptia-aplus-core-2-comap25/
+https://www.qa.com/course-catalogue/courses/comptia-autoops-plus-comao26/
 https://www.qa.com/course-catalogue/courses/comptia-cloud-essentialsplus-comce19/
 https://www.qa.com/course-catalogue/courses/comptia-cloudplus-cv0-004-comc24/
 https://www.qa.com/course-catalogue/courses/comptia-copilot-365-essentials-comc365e/
@@ -1118,6 +1120,7 @@ https://www.qa.com/course-catalogue/courses/comptia-cybersecurity-analyst-cysapl
 https://www.qa.com/course-catalogue/courses/comptia-dataplus-comdata/
 https://www.qa.com/course-catalogue/courses/comptia-linuxplus-comlx25/
 https://www.qa.com/course-catalogue/courses/comptia-secaiplus-comsecai/
+https://www.qa.com/course-catalogue/courses/comptia-secot-comsecot/
 https://www.qa.com/course-catalogue/courses/comptia-security-x-comsecx/
 https://www.qa.com/course-catalogue/courses/comptia-securityplus-comsec23/
 https://www.qa.com/course-catalogue/courses/comptia-securityplus-comsec26/
@@ -1341,7 +1344,6 @@ https://www.qa.com/course-catalogue/courses/google-cloud-platform-preparing-for-
 https://www.qa.com/course-catalogue/courses/google-workspace-sheets-advanced-qagsadv/
 https://www.qa.com/course-catalogue/courses/google-workspace-sheets-essentials-qagsint/
 https://www.qa.com/course-catalogue/courses/google-workspace-sheets-intermediate-qagsitm/
-https://www.qa.com/course-catalogue/courses/google-workspace-with-gemini-gcpggw/
 https://www.qa.com/course-catalogue/courses/grc-integrated-risk-management-irm-implementation-tpqasnirmimp/
 https://www.qa.com/course-catalogue/courses/greenops-fundamentals-qagreenf/
 https://www.qa.com/course-catalogue/courses/hands-off-hardware-hacking-qajghackn/
@@ -1923,6 +1925,7 @@ https://www.qa.com/course-catalogue/courses/salesforce-administration-fundamenta
 https://www.qa.com/course-catalogue/courses/salesforce-certified-platform-foundations-qasfaf/
 https://www.qa.com/course-catalogue/courses/scaled-empower-decision-makers-with-generative-ai-gcpedmgai/
 https://www.qa.com/course-catalogue/courses/scaled-generative-ai-leader-gcpgail/
+https://www.qa.com/course-catalogue/courses/scaled-google-workspace-with-gemini-gcpgwg/
 https://www.qa.com/course-catalogue/courses/scripting-in-servicenow-fundamentals-tpqasnsfun/
 https://www.qa.com/course-catalogue/courses/scrum-alliance-agile-coaching-skills-micro-credential-qasaacs/
 https://www.qa.com/course-catalogue/courses/scrum-alliance-agile-essentials-micro-credential-qasaae/
@@ -2157,8 +2160,11 @@ https://www.qa.com/course-catalogue/locations/qac-worthing-qa_864/
 https://www.qa.com/course-catalogue/locations/virtual-on-line-psp_120/
 https://www.qa.com/course-catalogue/micro/
 https://www.qa.com/course-catalogue/micro/agentic-security-identity-and-autonomy-qaasia-m/
+https://www.qa.com/course-catalogue/micro/break-work-into-ai-executable-tasks-that-deliver-with-github-copilot-qabwaitgc-m/
 https://www.qa.com/course-catalogue/micro/build-ai-agents-that-take-action-with-azure-ai-qabaiaaz-m/
 https://www.qa.com/course-catalogue/micro/build-and-run-an-end-to-end-ai-agent-factory-with-github-copilot-qabraifgc-m/
+https://www.qa.com/course-catalogue/micro/build-elite-ai-agent-teams-that-deliver-at-scale-with-github-copilot-qabaidsgc-m/
+https://www.qa.com/course-catalogue/micro/commercial-thinking-build-understanding-of-impact-and-value-qactbuiv-m/
 https://www.qa.com/course-catalogue/micro/defending-ai-systems-against-emerging-cyber-threats-qaaaisect-m/
 https://www.qa.com/course-catalogue/micro/designing-agentic-workflows-with-gemini-enterprise-agent-platform-not-just-code-qadawg-m/
 https://www.qa.com/course-catalogue/micro/designing-ai-agents-for-rapid-user-research-qadaiarur-m/
@@ -2167,6 +2173,8 @@ https://www.qa.com/course-catalogue/micro/from-code-to-intent-build-your-first-k
 https://www.qa.com/course-catalogue/micro/from-runaway-spend-to-financial-control-engineering-led-finops-on-aws-qarsfcfo-m/
 https://www.qa.com/course-catalogue/micro/guardrails-not-guesswork-governing-ai-agents-at-scale-with-amazon-bedrock-qagggasab-m/
 https://www.qa.com/course-catalogue/micro/how-to-stop-bad-data-from-ruining-your-ai-strategy-qasbdrais-m/
+https://www.qa.com/course-catalogue/micro/inclusive-thinking-for-the-future-of-work-build-fair-human-centred-ai-ready-decisions-qaitfow-m/
+https://www.qa.com/course-catalogue/micro/lead-high-performing-hybrid-ai-human-teams-qalhphait-m/
 https://www.qa.com/course-catalogue/micro/master-daily-ai-development-workflows-with-github-copilot-qamaidwgc-m/
 https://www.qa.com/course-catalogue/micro/mcp-security-architecture-and-attack-surface-qamcpaas-m/
 https://www.qa.com/course-catalogue/micro/mcp-security-defense-and-mitigations-qamcpdm-m/
@@ -2174,7 +2182,9 @@ https://www.qa.com/course-catalogue/micro/multi-agent-systems-with-gemini-enterp
 https://www.qa.com/course-catalogue/micro/prompting-workshop-bring-your-own-ai-qabyod-m/
 https://www.qa.com/course-catalogue/micro/run-ai-code-reviews-that-actually-improve-outcomes-with-github-copilot-qarariogc-m/
 https://www.qa.com/course-catalogue/micro/running-agile-teams-with-ai-agents-qarataia-m/
+https://www.qa.com/course-catalogue/micro/scale-ai-engineering-fast-with-github-copilot-qasaiefgc-m/
 https://www.qa.com/course-catalogue/micro/secure-ai-driven-development-without-slowing-down-with-github-copilot-qasadsdgc-m/
+https://www.qa.com/course-catalogue/micro/team-resilience-stay-aligned-and-sustain-performance-through-change-qasasptc-m/
 https://www.qa.com/course-catalogue/micro/turn-an-idea-into-a-functional-app-using-vibe-coding-qatifavbe-m/
 https://www.qa.com/course-catalogue/micro/turn-business-problems-into-ai-ready-specs-with-github-copilot-qatbpasgc-m/
 https://www.qa.com/course-catalogue/micro/why-people-push-back-on-change-and-what-to-do-about-it-qawppbc-m/
@@ -2357,6 +2367,7 @@ https://www.qa.com/resources/blog/exploring-apples-private-cloud-compute/
 https://www.qa.com/resources/blog/fine-tuned-vs-plain-model-ai/
 https://www.qa.com/resources/blog/five-steps-to-prevent-an-it-outage-through-project-management/
 https://www.qa.com/resources/blog/flask-vs-django/
+https://www.qa.com/resources/blog/forty-years-in-it-everything-has-changed-except-the-problem-we-re-trying-to-solve/
 https://www.qa.com/resources/blog/from-ai-adoption-to-supercharged-progress-the-skills-challenge-facing-britain/
 https://www.qa.com/resources/blog/funding-just-got-axed-for-l7-apprenticeships-here-s-what-it-means/
 https://www.qa.com/resources/blog/future-proof-manufacturing-for-the-digital-age/
@@ -2387,7 +2398,6 @@ https://www.qa.com/resources/blog/modern-data-strategy/
 https://www.qa.com/resources/blog/navigating-team-connectivity-during-holidays/
 https://www.qa.com/resources/blog/neurodiversity-in-tech/
 https://www.qa.com/resources/blog/our-complete-guide-to-microsoft-security-tools/
-https://www.qa.com/resources/blog/planning-poker/
 https://www.qa.com/resources/blog/problem-solving-skills/
 https://www.qa.com/resources/blog/purple-people-learning-and-development-for-business-oriented-technology/
 https://www.qa.com/resources/blog/purple-people-the-business-technology-hybrid/
@@ -2429,7 +2439,6 @@ https://www.qa.com/resources/blog/vr-vs-ar-vs-mr-what-s-the-difference/
 https://www.qa.com/resources/blog/we-must-create-opportunity-at-every-career-stage/
 https://www.qa.com/resources/blog/what-2026-taught-us-about-using-ai-well/
 https://www.qa.com/resources/blog/what-are-azure-blueprints/
-https://www.qa.com/resources/blog/what-are-iaas-paas-and-saas/
 https://www.qa.com/resources/blog/what-does-rachel-reeves-2026-budget-mean-for-skills/
 https://www.qa.com/resources/blog/what-happens-when-ai-finds-more-vulnerabilities-than-we-can-fix/
 https://www.qa.com/resources/blog/what-if-the-uk-government-ai-action-plan-actually-works/
@@ -2438,7 +2447,6 @@ https://www.qa.com/resources/blog/what-is-a-pmo/
 https://www.qa.com/resources/blog/what-is-a-product-roadmap/
 https://www.qa.com/resources/blog/what-is-amazon-rds-features-pricing-and-integration-with-postgresql/
 https://www.qa.com/resources/blog/what-is-cognito-in-aws/
-https://www.qa.com/resources/blog/what-is-docker/
 https://www.qa.com/resources/blog/what-is-ethical-hacking/
 https://www.qa.com/resources/blog/what-is-kubernetes/
 https://www.qa.com/resources/blog/what-is-the-best-programming-language-to-learn-in-2025/
@@ -2750,6 +2758,7 @@ https://www.qa.com/resources/guides/how-vocational-training-can-transform-your-b
 https://www.qa.com/resources/guides/learning-and-development/
 https://www.qa.com/resources/guides/microservices-architecture-challenge-advantage-drawback/
 https://www.qa.com/resources/guides/networking-skills/
+https://www.qa.com/resources/guides/planning-poker/
 https://www.qa.com/resources/guides/pmo-roles-explained/
 https://www.qa.com/resources/guides/prince2-vs-apm/
 https://www.qa.com/resources/guides/project-sponsor/
@@ -2759,11 +2768,13 @@ https://www.qa.com/resources/guides/top-10-cloud-storage-file-sharing-services/
 https://www.qa.com/resources/guides/types-of-ai-explained/
 https://www.qa.com/resources/guides/vmware-cloud-foundation-90-and-52/
 https://www.qa.com/resources/guides/web-hosting-vs-cloud-hosting-whats-the-difference/
+https://www.qa.com/resources/guides/what-are-iaas-paas-and-saas/
 https://www.qa.com/resources/guides/what-is-a-user-story/
 https://www.qa.com/resources/guides/what-is-agile/
 https://www.qa.com/resources/guides/what-is-ai-governance/
 https://www.qa.com/resources/guides/what-is-ansible/
 https://www.qa.com/resources/guides/what-is-azure-data-factory/
+https://www.qa.com/resources/guides/what-is-docker/
 https://www.qa.com/resources/guides/what-is-kanban/
 https://www.qa.com/resources/guides/what-is-microsoft-copilot/
 https://www.qa.com/resources/guides/what-is-scrum/

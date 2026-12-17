@@ -733,6 +733,7 @@ https://mmu.ac.uk/alumni/volunteering/opportunities
 https://mmu.ac.uk/alumni/volunteering/register
 https://mmu.ac.uk/alumni/volunteering/register-to-volunteer/thanks
 https://mmu.ac.uk/apply-online-unavailable
+https://mmu.ac.uk/apply-undergraduate-course
 https://mmu.ac.uk/apprentices-careers-information-hub
 https://mmu.ac.uk/apprenticeships/programme-overviews
 https://mmu.ac.uk/archive/study/international/study-abroad/offer-holders/tips-and-advice
@@ -4424,7 +4425,7 @@ https://mmu.ac.uk/research/groups/surface-engineering
 https://mmu.ac.uk/research/groups/sustainability-legal-geographies-lived-environment
 https://mmu.ac.uk/research/groups/sylvia-pankhurst-gender-diversity
 https://mmu.ac.uk/research/groups/sylvia-pankhurst-gender-diversity/growl
-https://mmu.ac.uk/research/groups/the-justice-project-sites-of-resistance
+https://mmu.ac.uk/research/groups/the-justice-project
 https://mmu.ac.uk/research/groups/transformative-sustainable-futures
 https://mmu.ac.uk/research/groups/transforming-places
 https://mmu.ac.uk/research/groups/urban-environments/w2rin
@@ -4887,6 +4888,8 @@ https://mmu.ac.uk/student-life/your-year-ahead/postgraduate
 https://mmu.ac.uk/student-life/your-year-ahead/second-year
 https://mmu.ac.uk/study
 https://mmu.ac.uk/study-an-mba
+https://mmu.ac.uk/study-an-mba/application
+https://mmu.ac.uk/study-an-mba/application/thanks
 https://mmu.ac.uk/study-an-mba/events
 https://mmu.ac.uk/study-an-mba/events/thanks
 https://mmu.ac.uk/study-an-mba/hybrid
