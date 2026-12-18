@@ -2079,6 +2079,7 @@ https://www.qa.com/course-catalogue/courses/windows-server-web-services-qaws25ii
 https://www.qa.com/course-catalogue/courses/wireshark-101-for-engineers-tpwireshark/
 https://www.qa.com/course-catalogue/courses/work-smarter-with-ai-ai-3025-a-mai3025/
 https://www.qa.com/course-catalogue/courses/work-smarter-with-copilot-in-microsoft-fabric-mdp3029/
+https://www.qa.com/course-catalogue/courses/working-safely-iosh-tphcnzd1/
 https://www.qa.com/course-catalogue/courses/working-smarter-with-microsoft-365-qaoff365eu/
 https://www.qa.com/course-catalogue/courses/workspace-one-deploy-and-manage-omws1dm22/
 https://www.qa.com/course-catalogue/courses/workspace-one-uem-administration-and-operations-omws1ao22/

@@ -522,6 +522,7 @@ https://www.law.ac.uk/graduation/terms-and-conditions/
 https://www.law.ac.uk/graduation/ticket-information/
 https://www.law.ac.uk/graduation/venue-information/
 https://www.law.ac.uk/landing/alum-of-the-year-shortlist/
+https://www.law.ac.uk/landing/awarding-gaps/
 https://www.law.ac.uk/landing/honorary-doctorates/
 https://www.law.ac.uk/landing/international-guides-old/
 https://www.law.ac.uk/landing/kickstart-academy/
@@ -1575,6 +1576,8 @@ https://www.law.ac.uk/study/legal-training/professional-skills-course/
 https://www.law.ac.uk/study/legal-training/professional-skills-package/
 https://www.law.ac.uk/study/legal-training/the-lead-in-house-lawyer/
 https://www.law.ac.uk/study/legal-training/trainee-litigation-programme/
+https://www.law.ac.uk/study/micro-credentials/
+https://www.law.ac.uk/study/micro-credentials/assessments/
 https://www.law.ac.uk/study/online/
 https://www.law.ac.uk/study/postgraduate/
 https://www.law.ac.uk/study/postgraduate/apply/

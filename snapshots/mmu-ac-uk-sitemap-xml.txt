@@ -885,7 +885,6 @@ https://mmu.ac.uk/careers/students/student-opportunities/student-ambassador-sche
 https://mmu.ac.uk/careers/students/week-6
 https://mmu.ac.uk/careers/the-work-in-progress-podcast
 https://mmu.ac.uk/centre-enterprise-newsletter
-https://mmu.ac.uk/change-course
 https://mmu.ac.uk/chat-with-us-unibuddy
 https://mmu.ac.uk/chatwithus
 https://mmu.ac.uk/chooselifesciences
@@ -1245,6 +1244,7 @@ https://mmu.ac.uk/drupal_dev/international/vedatya
 https://mmu.ac.uk/drupal_dev/it-students
 https://mmu.ac.uk/drupal_dev/itd-teams-collaboration-space
 https://mmu.ac.uk/drupal_dev/jennys-test-page
+https://mmu.ac.uk/drupal_dev/knowledge-platform-transformative-sustainable-futures-copy
 https://mmu.ac.uk/drupal_dev/kyri-page
 https://mmu.ac.uk/drupal_dev/leaders-network
 https://mmu.ac.uk/drupal_dev/leaving-legacy-gift-copy-tracy
@@ -1393,6 +1393,7 @@ https://mmu.ac.uk/drupal_dev/template-main-page
 https://mmu.ac.uk/drupal_dev/template-main-page/template-sub-page
 https://mmu.ac.uk/drupal_dev/test
 https://mmu.ac.uk/drupal_dev/test-degree-apprenticeship-clusters-page
+https://mmu.ac.uk/drupal_dev/test-marketo-international-college-contact-us-form-december-2026
 https://mmu.ac.uk/drupal_dev/think-manchester-met
 https://mmu.ac.uk/drupal_dev/utm-testing
 https://mmu.ac.uk/drupal_dev/visit-day/subpage
@@ -1417,6 +1418,7 @@ https://mmu.ac.uk/education/ske/subject-knowledge-enhancement
 https://mmu.ac.uk/email-disclaimer
 https://mmu.ac.uk/engineer-project
 https://mmu.ac.uk/enhanced-clinical-practitioner-employer-resources
+https://mmu.ac.uk/enhanced-clinical-practitioner-teaching-dates
 https://mmu.ac.uk/feeling-different-school
 https://mmu.ac.uk/finance-regulations
 https://mmu.ac.uk/foi
@@ -3917,7 +3919,6 @@ https://mmu.ac.uk/legal/policies-regulations-legal-notices
 https://mmu.ac.uk/legal/policies-regulations-legal-notices/weapons-campus-procedure
 https://mmu.ac.uk/legal/policies/Under-18s
 https://mmu.ac.uk/legal/policies/applicant-appeals-and-complaints
-https://mmu.ac.uk/legal/policies/asbestos-management-policy
 https://mmu.ac.uk/legal/policies/assessment-extensions-procedure-24-25
 https://mmu.ac.uk/legal/policies/cctv-policy
 https://mmu.ac.uk/legal/policies/degree-outcome-statement
@@ -5448,6 +5449,7 @@ https://mmu.ac.uk/study/open-days/undergraduate-guide-jun
 https://mmu.ac.uk/study/open-days/undergraduate-open-day-guides
 https://mmu.ac.uk/study/open-days/undergraduate-open-days-faqs
 https://mmu.ac.uk/study/open-days/undergraduate/applicant-visit-days
+https://mmu.ac.uk/study/open-days/undergraduate/applicant-visit-days-offer-holders
 https://mmu.ac.uk/study/open-days/undergraduate/applicant-visit-days/accommodation
 https://mmu.ac.uk/study/open-days/undergraduate/applicant-visit-days/booking
 https://mmu.ac.uk/study/open-days/undergraduate/applicant-visit-days/faqs
@@ -5687,6 +5689,7 @@ https://mmu.ac.uk/study/undergraduate/before-you-apply/university-study-skills
 https://mmu.ac.uk/study/undergraduate/before-you-apply/why-university
 https://mmu.ac.uk/study/undergraduate/cag
 https://mmu.ac.uk/study/undergraduate/cag/thank-you
+https://mmu.ac.uk/study/undergraduate/change-your-course
 https://mmu.ac.uk/study/undergraduate/funding-and-scholarships
 https://mmu.ac.uk/study/undergraduate/funding-your-studies
 https://mmu.ac.uk/study/undergraduate/funding-your-studies/living-costs
