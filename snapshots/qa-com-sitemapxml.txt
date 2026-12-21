@@ -161,7 +161,7 @@ https://www.qa.com/apprenticeships/degree-apprenticeships/
 https://www.qa.com/apprenticeships/degree-apprenticeships/bsc-hons-digital-technology-solutions/
 https://www.qa.com/apprenticeships/degree-apprenticeships/bsc-hons-project-management/
 https://www.qa.com/apprenticeships/digital-marketing/
-https://www.qa.com/apprenticeships/digital-marketing/multi-channel-marketer-level-3/
+https://www.qa.com/apprenticeships/digital-marketing/growth-marketer/
 https://www.qa.com/apprenticeships/it/
 https://www.qa.com/apprenticeships/it/aws-apprenticeships/
 https://www.qa.com/apprenticeships/it/aws-cloud-support-specialist-level-3/
@@ -1435,6 +1435,7 @@ https://www.qa.com/course-catalogue/courses/implementing-cisco-advanced-call-con
 https://www.qa.com/course-catalogue/courses/implementing-cisco-application-centric-infrastructure-advanced-dcacia-dcacia/
 https://www.qa.com/course-catalogue/courses/implementing-cisco-application-centric-infrastructure-dcaci/
 https://www.qa.com/course-catalogue/courses/implementing-cisco-collaboration-cloud-and-edge-solutions-clcei/
+https://www.qa.com/course-catalogue/courses/implementing-cisco-collaboration-hybrid-and-cloud-technologies-clhct/
 https://www.qa.com/course-catalogue/courses/implementing-cisco-converged-sdn-transport-solution-tpci-spsdntxp/
 https://www.qa.com/course-catalogue/courses/implementing-cisco-data-center-ai-infrastructure-ci-dcai/
 https://www.qa.com/course-catalogue/courses/implementing-cisco-enterprise-advanced-routing-and-services-enarsi/
