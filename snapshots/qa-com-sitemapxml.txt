@@ -209,6 +209,7 @@ https://www.qa.com/apprenticeships/what-is-an-apprenticeship/career-change-throu
 https://www.qa.com/apprenticeships/what-is-an-apprenticeship/do-apprentices-have-to-pay-tax/
 https://www.qa.com/apprenticeships/what-is-an-apprenticeship/employers-who-utilise-apprenticeships/
 https://www.qa.com/apprenticeships/what-is-an-apprenticeship/how-long-do-apprenticeships-last/
+https://www.qa.com/apprenticeships/what-is-an-apprenticeship/how-many-hours-should-an-apprentice-work/
 https://www.qa.com/apprenticeships/what-is-an-apprenticeship/how-much-do-you-have-to-pay-an-apprentice/
 https://www.qa.com/apprenticeships/what-is-an-apprenticeship/how-much-does-an-apprenticeship-costs-an-employer/
 https://www.qa.com/apprenticeships/what-is-an-apprenticeship/how-to-use-your-growth-and-skills-levy/
@@ -1107,6 +1108,7 @@ https://www.qa.com/course-catalogue/courses/cloud-sparks-writing-effective-promp
 https://www.qa.com/course-catalogue/courses/cmi-level-5-in-consultancy-cmil5c/
 https://www.qa.com/course-catalogue/courses/cmmc-foundations-qacmmcf/
 https://www.qa.com/course-catalogue/courses/coaching-for-results-mpdcfr/
+https://www.qa.com/course-catalogue/courses/cohesity-netbackup-administration-tpver_nb-a/
 https://www.qa.com/course-catalogue/courses/commercial-awareness-for-project-management-qacapfm/
 https://www.qa.com/course-catalogue/courses/communicating-for-impact-mpdce/
 https://www.qa.com/course-catalogue/courses/comptia-ai-agent-essentials-comaiae/
@@ -1972,7 +1974,6 @@ https://www.qa.com/course-catalogue/courses/statistics-for-data-analysis-in-r-qa
 https://www.qa.com/course-catalogue/courses/stepping-up-to-management-mpdsutm2/
 https://www.qa.com/course-catalogue/courses/storage-management-administration-exploitation-tpmsae/
 https://www.qa.com/course-catalogue/courses/strategy-cascade-7mp-tools-masterclass-tplssmbbsc/
-https://www.qa.com/course-catalogue/courses/supporting-and-troubleshooting-macos-macosst/
 https://www.qa.com/course-catalogue/courses/supporting-apple-in-the-enterprise-qasappent/
 https://www.qa.com/course-catalogue/courses/tableau-for-technical-users-qatabtech/
 https://www.qa.com/course-catalogue/courses/tacl-programming-tpu4199s/
@@ -2037,6 +2038,7 @@ https://www.qa.com/course-catalogue/courses/using-racf-with-cics-tpracs/
 https://www.qa.com/course-catalogue/courses/using-vendor-invoice-management-for-sap-solutions-invoice-automation-tp73416/
 https://www.qa.com/course-catalogue/courses/using-zos-assembler-tpas/
 https://www.qa.com/course-catalogue/courses/value-stream-management-foundation-doivsmf/
+https://www.qa.com/course-catalogue/courses/veritas-netbackup-advanced-administration-tpver_nb-aa/
 https://www.qa.com/course-catalogue/courses/vertex-ai-agent-builder-gcpvaiab/
 https://www.qa.com/course-catalogue/courses/vmware-aria-automation-install-configure-manage-v817-vmaaicm817/
 https://www.qa.com/course-catalogue/courses/vmware-aria-operations-install-configure-manage-v817-vmaolicm817/
@@ -2312,7 +2314,6 @@ https://www.qa.com/resources/blog/adversarial-ai-threatens-our-financial-service
 https://www.qa.com/resources/blog/agentic-ai-becomes-cloud-native/
 https://www.qa.com/resources/blog/agile-2023-a-scottish-agile-coachs-first-international-speaking-experience/
 https://www.qa.com/resources/blog/agile-in-an-ai-driven-world-what-s-really-changing/
-https://www.qa.com/resources/blog/agile-sprints/
 https://www.qa.com/resources/blog/ai-acceleration-demands-skills-at-high-velocity/
 https://www.qa.com/resources/blog/ai-enabled-software-engineer-evolution-of-the-role-not-its-replacement/
 https://www.qa.com/resources/blog/ai-governance-cant-wait-for-regulation-leaders-cant-either/
@@ -2336,7 +2337,6 @@ https://www.qa.com/resources/blog/as-ai-adoption-accelerates-governance-lags-beh
 https://www.qa.com/resources/blog/avoiding-a-culture-war-a-cyber-security-battle-we-can-t-afford-to-lose/
 https://www.qa.com/resources/blog/aws-ec2-instance-types-explained/
 https://www.qa.com/resources/blog/aws-global-infrastructure/
-https://www.qa.com/resources/blog/azure-cloud-shell-overview/
 https://www.qa.com/resources/blog/azure-kubernetes-service-aks-what-is-it-and-why-do-we-use-it/
 https://www.qa.com/resources/blog/azure-sql-databases-overview/
 https://www.qa.com/resources/blog/azure-storage-service-overview/
@@ -2381,7 +2381,6 @@ https://www.qa.com/resources/blog/how-do-you-know-you-haven-t-already-been-compr
 https://www.qa.com/resources/blog/how-the-new-tariff-wars-will-affect-cyber-security/
 https://www.qa.com/resources/blog/how-to-balance-ai-innovation-with-governance/
 https://www.qa.com/resources/blog/how-to-be-a-great-change-agent/
-https://www.qa.com/resources/blog/how-to-become-a-change-manager/
 https://www.qa.com/resources/blog/how-to-combine-the-ai-strengths-of-tableau-and-gcp-effectively/
 https://www.qa.com/resources/blog/how-to-get-more-from-generative-ai-retrieval-augmented-generation/
 https://www.qa.com/resources/blog/how-to-manage-user-identity-in-a-hybrid-cloud-structure/
@@ -2447,9 +2446,7 @@ https://www.qa.com/resources/blog/what-if-the-uk-government-ai-action-plan-actua
 https://www.qa.com/resources/blog/what-is-a-ddos-attack/
 https://www.qa.com/resources/blog/what-is-a-pmo/
 https://www.qa.com/resources/blog/what-is-a-product-roadmap/
-https://www.qa.com/resources/blog/what-is-amazon-rds-features-pricing-and-integration-with-postgresql/
 https://www.qa.com/resources/blog/what-is-cognito-in-aws/
-https://www.qa.com/resources/blog/what-is-ethical-hacking/
 https://www.qa.com/resources/blog/what-is-kubernetes/
 https://www.qa.com/resources/blog/what-is-the-best-programming-language-to-learn-in-2025/
 https://www.qa.com/resources/blog/what-is-virtualisation/
@@ -2746,9 +2743,11 @@ https://www.qa.com/resources/faqs/virtual-learning/
 https://www.qa.com/resources/guides/
 https://www.qa.com/resources/guides/10-benefits-of-using-cloud-storage/
 https://www.qa.com/resources/guides/agentic-ai/
+https://www.qa.com/resources/guides/agile-sprints/
 https://www.qa.com/resources/guides/amazon-rds-vs-dynamodb-12-differences/
 https://www.qa.com/resources/guides/amazon-s3-essentials-definition-features-and-more/
 https://www.qa.com/resources/guides/aws-cloudformation-overview/
+https://www.qa.com/resources/guides/azure-cloud-shell-overview/
 https://www.qa.com/resources/guides/building-a-change-agent-network/
 https://www.qa.com/resources/guides/business-cases/
 https://www.qa.com/resources/guides/corporate-training/
@@ -2756,6 +2755,7 @@ https://www.qa.com/resources/guides/disadvantages-of-cloud-computing/
 https://www.qa.com/resources/guides/docker-vs-virtual-machines-differences-you-should-know/
 https://www.qa.com/resources/guides/employee-training/
 https://www.qa.com/resources/guides/face-to-face-training/
+https://www.qa.com/resources/guides/how-to-become-a-change-manager/
 https://www.qa.com/resources/guides/how-vocational-training-can-transform-your-business/
 https://www.qa.com/resources/guides/learning-and-development/
 https://www.qa.com/resources/guides/microservices-architecture-challenge-advantage-drawback/
@@ -2774,9 +2774,11 @@ https://www.qa.com/resources/guides/what-are-iaas-paas-and-saas/
 https://www.qa.com/resources/guides/what-is-a-user-story/
 https://www.qa.com/resources/guides/what-is-agile/
 https://www.qa.com/resources/guides/what-is-ai-governance/
+https://www.qa.com/resources/guides/what-is-amazon-rds-features-pricing-and-integration-with-postgresql/
 https://www.qa.com/resources/guides/what-is-ansible/
 https://www.qa.com/resources/guides/what-is-azure-data-factory/
 https://www.qa.com/resources/guides/what-is-docker/
+https://www.qa.com/resources/guides/what-is-ethical-hacking/
 https://www.qa.com/resources/guides/what-is-kanban/
 https://www.qa.com/resources/guides/what-is-microsoft-copilot/
 https://www.qa.com/resources/guides/what-is-scrum/

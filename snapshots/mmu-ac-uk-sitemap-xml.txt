@@ -1315,6 +1315,10 @@ https://mmu.ac.uk/drupal_dev/proxy-link-test
 https://mmu.ac.uk/drupal_dev/representation-diversity-and-equity-copy-testing-b
 https://mmu.ac.uk/drupal_dev/research
 https://mmu.ac.uk/drupal_dev/research-culture
+https://mmu.ac.uk/drupal_dev/research/groups/transformative-sustainable-futures/alternative-futures-organisation
+https://mmu.ac.uk/drupal_dev/research/groups/transformative-sustainable-futures/learning-transformation-sustainability
+https://mmu.ac.uk/drupal_dev/research/groups/transformative-sustainable-futures/more-human-kinship
+https://mmu.ac.uk/drupal_dev/research/groups/transformative-sustainable-futures/social-ecological-justice
 https://mmu.ac.uk/drupal_dev/research/mssm/experiment
 https://mmu.ac.uk/drupal_dev/research/research-centres/history/projects/ancient-history-contemporary-belonging
 https://mmu.ac.uk/drupal_dev/research/research-centres/msarc/hub-page-template
@@ -2663,7 +2667,6 @@ https://mmu.ac.uk/individual-profile/alex-chappell
 https://mmu.ac.uk/individual-profile/alex-collier
 https://mmu.ac.uk/individual-profile/alex-petru-pirnog
 https://mmu.ac.uk/individual-profile/alexander-feeney
-https://mmu.ac.uk/individual-profile/alexandros-orfanos
 https://mmu.ac.uk/individual-profile/alicia-denby
 https://mmu.ac.uk/individual-profile/aliyyah-poyser
 https://mmu.ac.uk/individual-profile/allan-gray
@@ -2738,7 +2741,6 @@ https://mmu.ac.uk/individual-profile/assad-zaman
 https://mmu.ac.uk/individual-profile/assad-zaman-0
 https://mmu.ac.uk/individual-profile/astrazeneca
 https://mmu.ac.uk/individual-profile/atif-mehmood
-https://mmu.ac.uk/individual-profile/audrey-albert
 https://mmu.ac.uk/individual-profile/augustina-gabriela-bujor
 https://mmu.ac.uk/individual-profile/ava
 https://mmu.ac.uk/individual-profile/ava-irving
@@ -2769,7 +2771,6 @@ https://mmu.ac.uk/individual-profile/beth-fitton
 https://mmu.ac.uk/individual-profile/beth-leahey-bsc-criminology-quantitative-methods
 https://mmu.ac.uk/individual-profile/beth-lily-banks
 https://mmu.ac.uk/individual-profile/bethany-kershaw
-https://mmu.ac.uk/individual-profile/bethany-wade
 https://mmu.ac.uk/individual-profile/betty-ching
 https://mmu.ac.uk/individual-profile/bilal-ahmed-alumni-ba-hons-accounting-and-finance
 https://mmu.ac.uk/individual-profile/bill-liddy
@@ -2835,7 +2836,6 @@ https://mmu.ac.uk/individual-profile/cindy
 https://mmu.ac.uk/individual-profile/claire-abbott
 https://mmu.ac.uk/individual-profile/claire-and-shaun
 https://mmu.ac.uk/individual-profile/claire-bellamy
-https://mmu.ac.uk/individual-profile/claire-connolly
 https://mmu.ac.uk/individual-profile/claire-gamble
 https://mmu.ac.uk/individual-profile/claire-scott
 https://mmu.ac.uk/individual-profile/clare-wheatley
@@ -2865,7 +2865,6 @@ https://mmu.ac.uk/individual-profile/danny-luswili
 https://mmu.ac.uk/individual-profile/danny-rahim
 https://mmu.ac.uk/individual-profile/danny-spilsbury
 https://mmu.ac.uk/individual-profile/darren-mccoll
-https://mmu.ac.uk/individual-profile/dauda-shaibu
 https://mmu.ac.uk/individual-profile/dave-sinclair
 https://mmu.ac.uk/individual-profile/dave-smith
 https://mmu.ac.uk/individual-profile/david-levene
@@ -3222,7 +3221,6 @@ https://mmu.ac.uk/individual-profile/kalman-dean-richards
 https://mmu.ac.uk/individual-profile/kamen-heung
 https://mmu.ac.uk/individual-profile/kaminy-chowdhury
 https://mmu.ac.uk/individual-profile/kamran-karim
-https://mmu.ac.uk/individual-profile/kanokporn-leelartapin
 https://mmu.ac.uk/individual-profile/karen-capper
 https://mmu.ac.uk/individual-profile/karen-moore
 https://mmu.ac.uk/individual-profile/karis-macaulay
@@ -3242,7 +3240,6 @@ https://mmu.ac.uk/individual-profile/kathryn-walmsley
 https://mmu.ac.uk/individual-profile/katie-carlile
 https://mmu.ac.uk/individual-profile/katie-fletcher
 https://mmu.ac.uk/individual-profile/katie-mcnulty
-https://mmu.ac.uk/individual-profile/katie-owens
 https://mmu.ac.uk/individual-profile/katie-willocks
 https://mmu.ac.uk/individual-profile/katrina-lazurinaite
 https://mmu.ac.uk/individual-profile/kaynat
@@ -3281,7 +3278,6 @@ https://mmu.ac.uk/individual-profile/leehee-rothschild
 https://mmu.ac.uk/individual-profile/leigh-titshall
 https://mmu.ac.uk/individual-profile/leon-elwood-neary
 https://mmu.ac.uk/individual-profile/leon-lloyd
-https://mmu.ac.uk/individual-profile/lesley-thomson
 https://mmu.ac.uk/individual-profile/letitia-jones
 https://mmu.ac.uk/individual-profile/lewis-fowles
 https://mmu.ac.uk/individual-profile/liam-bluer
@@ -3348,7 +3344,6 @@ https://mmu.ac.uk/individual-profile/mark-lippmann
 https://mmu.ac.uk/individual-profile/mark-mclachlan
 https://mmu.ac.uk/individual-profile/marley-brown
 https://mmu.ac.uk/individual-profile/maryam
-https://mmu.ac.uk/individual-profile/maryam-alsaei
 https://mmu.ac.uk/individual-profile/mathilda-gilbert
 https://mmu.ac.uk/individual-profile/matilda-brown
 https://mmu.ac.uk/individual-profile/matt-ball
@@ -3406,7 +3401,6 @@ https://mmu.ac.uk/individual-profile/nafisa-hassan
 https://mmu.ac.uk/individual-profile/nanakojo-adade
 https://mmu.ac.uk/individual-profile/naomi-adel
 https://mmu.ac.uk/individual-profile/naomi-ricci
-https://mmu.ac.uk/individual-profile/naomi-stanley
 https://mmu.ac.uk/individual-profile/natalie-bottova
 https://mmu.ac.uk/individual-profile/natalie-brooks
 https://mmu.ac.uk/individual-profile/natalie-raben
@@ -3423,7 +3417,6 @@ https://mmu.ac.uk/individual-profile/niamh-hill
 https://mmu.ac.uk/individual-profile/nick-manifold
 https://mmu.ac.uk/individual-profile/nick-owen
 https://mmu.ac.uk/individual-profile/nick-read
-https://mmu.ac.uk/individual-profile/nick-zorzovilis
 https://mmu.ac.uk/individual-profile/nicky-smith
 https://mmu.ac.uk/individual-profile/nicola-bolton
 https://mmu.ac.uk/individual-profile/nicola-edwards
@@ -3602,7 +3595,6 @@ https://mmu.ac.uk/individual-profile/saber-salem
 https://mmu.ac.uk/individual-profile/sadiq-sid-shafiq
 https://mmu.ac.uk/individual-profile/saeed-atcha-mbe-dl
 https://mmu.ac.uk/individual-profile/saeed-atcha-mbe-dl-0
-https://mmu.ac.uk/individual-profile/saeid-jamali
 https://mmu.ac.uk/individual-profile/sagal-yusuf
 https://mmu.ac.uk/individual-profile/saghar-sodagar
 https://mmu.ac.uk/individual-profile/sallu-dawo
@@ -3619,7 +3611,6 @@ https://mmu.ac.uk/individual-profile/samantha
 https://mmu.ac.uk/individual-profile/sammy-weaver
 https://mmu.ac.uk/individual-profile/samuel-bates
 https://mmu.ac.uk/individual-profile/samuel-coath
-https://mmu.ac.uk/individual-profile/samuel-okoh
 https://mmu.ac.uk/individual-profile/samuel-thomas
 https://mmu.ac.uk/individual-profile/samuel-tweats
 https://mmu.ac.uk/individual-profile/sankalp-mohanty
@@ -3667,7 +3658,6 @@ https://mmu.ac.uk/individual-profile/silvestre-correia
 https://mmu.ac.uk/individual-profile/silvia-hernandez
 https://mmu.ac.uk/individual-profile/simon-duffy
 https://mmu.ac.uk/individual-profile/simon-rutter
-https://mmu.ac.uk/individual-profile/siobhan-crombleholme
 https://mmu.ac.uk/individual-profile/sir-alex-ferguson-and-sir-bobby-charlton-scholarships
 https://mmu.ac.uk/individual-profile/sofiana-sopian
 https://mmu.ac.uk/individual-profile/sophia-jackson
@@ -3676,7 +3666,6 @@ https://mmu.ac.uk/individual-profile/sophie-leigh
 https://mmu.ac.uk/individual-profile/sophie-oneill
 https://mmu.ac.uk/individual-profile/sophie-parkes-nield
 https://mmu.ac.uk/individual-profile/spencer-mason
-https://mmu.ac.uk/individual-profile/stacey-ray
 https://mmu.ac.uk/individual-profile/stacy-burrows
 https://mmu.ac.uk/individual-profile/stacy-procter
 https://mmu.ac.uk/individual-profile/stanley-lam

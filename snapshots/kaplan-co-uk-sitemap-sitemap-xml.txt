@@ -300,6 +300,7 @@ https://kaplan.co.uk/blog/digital-skills/data-and-technology-trends-shaping-2027
 https://kaplan.co.uk/blog/digital-skills/data-and-technology-trends-to-watch-for-2026
 https://kaplan.co.uk/blog/digital-skills/data-skills-for-business
 https://kaplan.co.uk/blog/digital-skills/data-technology-apprenticeships-professional-services
+https://kaplan.co.uk/blog/digital-skills/develop-skills-data-technology-training
 https://kaplan.co.uk/blog/digital-skills/employees-want-ai-training
 https://kaplan.co.uk/blog/digital-skills/empowering-your-team-data-user-apprenticeships
 https://kaplan.co.uk/blog/digital-skills/evolving-data-professional-ai-driven-world
@@ -723,7 +724,6 @@ https://kaplan.co.uk/blog/transformations/data-technology-audit-saffery
 https://kaplan.co.uk/blog/transformations/edward-foxhall-global-finance-career-imc
 https://kaplan.co.uk/blog/transformations/fabiana-apprenticeship-data-skills
 https://kaplan.co.uk/blog/transformations/failed-final-acca-exam-hannah-taylor-resilience-resit-success
-https://kaplan.co.uk/blog/transformations/finance-and-data-with-nasir-hussain
 https://kaplan.co.uk/blog/transformations/finding-a-career-path-that-helps-make-a-difference
 https://kaplan.co.uk/blog/transformations/finding-direction-in-finance-tom-aat-bursary-journey-kaplan
 https://kaplan.co.uk/blog/transformations/first-in-the-world-for-aca-bpi-hannah-ferrett
@@ -918,8 +918,6 @@ https://kaplan.co.uk/courses/capital-markets-programme
 https://kaplan.co.uk/courses/capital-markets-programme/buy
 https://kaplan.co.uk/courses/cfa
 https://kaplan.co.uk/courses/cfa-institute-sustainable-investing-certificate
-https://kaplan.co.uk/courses/cfa-institute-sustainable-investing-certificate/buy
-https://kaplan.co.uk/courses/cfa-institute-sustainable-investing-certificate/free-trial
 https://kaplan.co.uk/courses/cfa/buy
 https://kaplan.co.uk/courses/cfa/core-elements
 https://kaplan.co.uk/courses/cfa/failed-with-another-provider
