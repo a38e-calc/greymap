@@ -799,6 +799,7 @@ https://www.qa.com/course-catalogue/bundles/itil5-transformation-elearning-with-
 https://www.qa.com/course-catalogue/bundles/managing-successful-programmes-foundation-elearning-and-online-exam-qamsp5folb/
 https://www.qa.com/course-catalogue/bundles/managing-successful-programmes-practitioner-elearning-and-online-exam-qamsp5polb/
 https://www.qa.com/course-catalogue/courses/
+https://www.qa.com/course-catalogue/courses/5g-roaming-architecture-protocols-and-signalling-flow-qa5graps/
 https://www.qa.com/course-catalogue/courses/accelerated-sql-server-integration-services-lsqlssis/
 https://www.qa.com/course-catalogue/courses/administer-active-directory-domain-services-applied-skills-workshop-maz1008/
 https://www.qa.com/course-catalogue/courses/administer-microsoft-365-and-ai-services-ab-650-mab650/
@@ -1059,6 +1060,7 @@ https://www.qa.com/course-catalogue/courses/certified-lead-crisis-manager-qaclcm
 https://www.qa.com/course-catalogue/courses/certified-lead-disaster-recovery-manager-qacldrm/
 https://www.qa.com/course-catalogue/courses/certified-lead-operational-resilience-manager-qaclorm/
 https://www.qa.com/course-catalogue/courses/certified-lead-scada-security-manager-qascada/
+https://www.qa.com/course-catalogue/courses/certified-ncsc-cyber-assessment-framework-caf-lead-implementer-qaccafli/
 https://www.qa.com/course-catalogue/courses/certified-network-cable-installer-copper-cabling-tpcpr/
 https://www.qa.com/course-catalogue/courses/certified-network-cable-installer-fibre-optic-cabling-tpfbr/
 https://www.qa.com/course-catalogue/courses/certified-network-infrastructure-technician-cnit-tpcnit-f/
@@ -1264,6 +1266,7 @@ https://www.qa.com/course-catalogue/courses/devops-engineering-on-aws-amwsde/
 https://www.qa.com/course-catalogue/courses/devops-foundations-the-core-principles-and-practices-maz2008/
 https://www.qa.com/course-catalogue/courses/devops-practitioner-qadevoprac3/
 https://www.qa.com/course-catalogue/courses/devsecops-qadevsecops/
+https://www.qa.com/course-catalogue/courses/diameter-in-3gpp-networks-qad3gppn/
 https://www.qa.com/course-catalogue/courses/digital-transformation-for-executives-data-enabled-organisations-qadlddl/
 https://www.qa.com/course-catalogue/courses/dimensional-modelling-qadimmod/
 https://www.qa.com/course-catalogue/courses/draft-analyze-and-present-with-microsoft-365-copilot-ms4018/

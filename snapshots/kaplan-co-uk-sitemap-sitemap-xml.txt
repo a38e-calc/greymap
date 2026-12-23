@@ -779,6 +779,7 @@ https://kaplan.co.uk/blog/transformations/the-kaplan-king-from-aat-to-cima-and-f
 https://kaplan.co.uk/blog/transformations/the-kaplan-siblings-an-aat-family-trait
 https://kaplan.co.uk/blog/transformations/the-lockdown-global-prizewinner-for-acca-apm
 https://kaplan.co.uk/blog/transformations/thomas-draggon-cima-success
+https://kaplan.co.uk/blog/transformations/thomas-musgrave-business-analyst-apprentice
 https://kaplan.co.uk/blog/transformations/tony-norman-talks-all-things-ICT
 https://kaplan.co.uk/blog/transformations/top-scores-for-aat-foundation-student-while-pregnant-and-in-lockdown
 https://kaplan.co.uk/blog/transformations/top-tips-from-kaplan-apprentices
@@ -946,14 +947,12 @@ https://kaplan.co.uk/courses/data-technology
 https://kaplan.co.uk/courses/data-technology/ai-leadership-ai-adoption-governance-for-business-course
 https://kaplan.co.uk/courses/data-technology/ai-leadership-ai-delivery-for-business-course
 https://kaplan.co.uk/courses/data-technology/ai-leadership-ai-strategy-for-business-course
-https://kaplan.co.uk/courses/data-technology/analyst
 https://kaplan.co.uk/courses/data-technology/analytics-power-bi
 https://kaplan.co.uk/courses/data-technology/buy
 https://kaplan.co.uk/courses/data-technology/in-house-training
 https://kaplan.co.uk/courses/data-technology/in-house-training/artificial-intelligence
 https://kaplan.co.uk/courses/data-technology/in-house-training/business-analysis
 https://kaplan.co.uk/courses/data-technology/in-house-training/data-skills
-https://kaplan.co.uk/courses/data-technology/management
 https://kaplan.co.uk/courses/data-technology/resource-library
 https://kaplan.co.uk/courses/free-trials
 https://kaplan.co.uk/courses/free-trials/aat
