@@ -97,7 +97,6 @@ https://www.bpp.com/accountancy-and-tax/att
 https://www.bpp.com/accountancy-and-tax/better-forecasting-and-budgeting
 https://www.bpp.com/accountancy-and-tax/bsc-accounting-and-finance
 https://www.bpp.com/accountancy-and-tax/cfo-of-the-future
-https://www.bpp.com/accountancy-and-tax/charities-sorp-accounting-reporting-by-charities
 https://www.bpp.com/accountancy-and-tax/charity-financial-reporting-update
 https://www.bpp.com/accountancy-and-tax/cima
 https://www.bpp.com/accountancy-and-tax/cima/certificate-business-accounting
@@ -121,7 +120,6 @@ https://www.bpp.com/accountancy-and-tax/cta/cta-exams
 https://www.bpp.com/accountancy-and-tax/cta/what-is-a-chartered-tax-adviser
 https://www.bpp.com/accountancy-and-tax/esg-an-awareness
 https://www.bpp.com/accountancy-and-tax/esg-decision-making-management-reporting
-https://www.bpp.com/accountancy-and-tax/esg-sustainability-reporting
 https://www.bpp.com/accountancy-and-tax/essential-tax-update-for-the-accountant
 https://www.bpp.com/accountancy-and-tax/excel-vba-for-creative-problem-solving
 https://www.bpp.com/accountancy-and-tax/financial-accounting-vs-management-accounting
@@ -138,7 +136,6 @@ https://www.bpp.com/accountancy-and-tax/icas
 https://www.bpp.com/accountancy-and-tax/icas/accounting-and-business-professional-qualification
 https://www.bpp.com/accountancy-and-tax/ifrs-refresher-modular-programme
 https://www.bpp.com/accountancy-and-tax/income-tax-refresher-and-update
-https://www.bpp.com/accountancy-and-tax/international-vat-and-customs-duties
 https://www.bpp.com/accountancy-and-tax/introduction-to-derivatives
 https://www.bpp.com/accountancy-and-tax/management-accountant-to-finance-director
 https://www.bpp.com/accountancy-and-tax/mastering-the-frs-102-second-review
@@ -149,9 +146,7 @@ https://www.bpp.com/accountancy-and-tax/payroll-refresher-and-update
 https://www.bpp.com/accountancy-and-tax/pricing-strategies-and-tactics
 https://www.bpp.com/accountancy-and-tax/tax-advice-masterclass
 https://www.bpp.com/accountancy-and-tax/tax-research-masterclass
-https://www.bpp.com/accountancy-and-tax/technical-update-for-busy-accountants
 https://www.bpp.com/accountancy-and-tax/the-strategically-focused-accountant
-https://www.bpp.com/accountancy-and-tax/transfer-pricing
 https://www.bpp.com/accountancy-and-tax/uk-taxation-of-groups
 https://www.bpp.com/accountancy-and-tax/understanding-tax-in-company-accounts
 https://www.bpp.com/accountancy-and-tax/vat-refresher-and-update
